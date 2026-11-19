@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_training_pipeline google_vertex_ai_training_pipeline}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_training_pipeline google_vertex_ai_training_pipeline}.
 type VertexAiTrainingPipeline interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -786,7 +786,7 @@ func (j *jsiiProxy_VertexAiTrainingPipeline) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_training_pipeline google_vertex_ai_training_pipeline} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_training_pipeline google_vertex_ai_training_pipeline} Resource.
 func NewVertexAiTrainingPipeline(scope constructs.Construct, id *string, config *VertexAiTrainingPipelineConfig) VertexAiTrainingPipeline {
 	_init_.Initialize()
 
@@ -804,7 +804,7 @@ func NewVertexAiTrainingPipeline(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_training_pipeline google_vertex_ai_training_pipeline} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_training_pipeline google_vertex_ai_training_pipeline} Resource.
 func NewVertexAiTrainingPipeline_Override(v VertexAiTrainingPipeline, scope constructs.Construct, id *string, config *VertexAiTrainingPipelineConfig) {
 	_init_.Initialize()
 

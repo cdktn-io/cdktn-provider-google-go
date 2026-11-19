@@ -47,6 +47,10 @@ func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputRef
 	return nil
 }
 
+func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference) validatePutRequestHeadersParameters(value interface{}) error {
+	return nil
+}
+
 func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

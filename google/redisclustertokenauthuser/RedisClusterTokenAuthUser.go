@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/redis_cluster_token_auth_user google_redis_cluster_token_auth_user}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/redis_cluster_token_auth_user google_redis_cluster_token_auth_user}.
 type RedisClusterTokenAuthUser interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -532,7 +532,7 @@ func (j *jsiiProxy_RedisClusterTokenAuthUser) UserIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/redis_cluster_token_auth_user google_redis_cluster_token_auth_user} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/redis_cluster_token_auth_user google_redis_cluster_token_auth_user} Resource.
 func NewRedisClusterTokenAuthUser(scope constructs.Construct, id *string, config *RedisClusterTokenAuthUserConfig) RedisClusterTokenAuthUser {
 	_init_.Initialize()
 
@@ -550,7 +550,7 @@ func NewRedisClusterTokenAuthUser(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/redis_cluster_token_auth_user google_redis_cluster_token_auth_user} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/redis_cluster_token_auth_user google_redis_cluster_token_auth_user} Resource.
 func NewRedisClusterTokenAuthUser_Override(r RedisClusterTokenAuthUser, scope constructs.Construct, id *string, config *RedisClusterTokenAuthUserConfig) {
 	_init_.Initialize()
 

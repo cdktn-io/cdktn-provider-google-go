@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/discovery_engine_project_provision google_discovery_engine_project_provision}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_project_provision google_discovery_engine_project_provision}.
 type DiscoveryEngineProjectProvision interface {
 	cdktn.TerraformResource
 	AcceptDataUseTerms() interface{}
@@ -68,6 +68,9 @@ type DiscoveryEngineProjectProvision interface {
 	Provisioners() *[]interface{}
 	// Experimental.
 	SetProvisioners(val *[]interface{})
+	ProvisionIntent() *string
+	SetProvisionIntent(val *string)
+	ProvisionIntentInput() *string
 	// Experimental.
 	RawOverrides() interface{}
 	SaasParams() DiscoveryEngineProjectProvisionSaasParamsOutputReference
@@ -182,6 +185,7 @@ type DiscoveryEngineProjectProvision interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetProvisionIntent()
 	ResetSaasParams()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
@@ -431,6 +435,26 @@ func (j *jsiiProxy_DiscoveryEngineProjectProvision) Provisioners() *[]interface{
 	return returns
 }
 
+func (j *jsiiProxy_DiscoveryEngineProjectProvision) ProvisionIntent() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"provisionIntent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DiscoveryEngineProjectProvision) ProvisionIntentInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"provisionIntentInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DiscoveryEngineProjectProvision) RawOverrides() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -512,7 +536,7 @@ func (j *jsiiProxy_DiscoveryEngineProjectProvision) TimeoutsInput() interface{} 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/discovery_engine_project_provision google_discovery_engine_project_provision} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_project_provision google_discovery_engine_project_provision} Resource.
 func NewDiscoveryEngineProjectProvision(scope constructs.Construct, id *string, config *DiscoveryEngineProjectProvisionConfig) DiscoveryEngineProjectProvision {
 	_init_.Initialize()
 
@@ -530,7 +554,7 @@ func NewDiscoveryEngineProjectProvision(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/discovery_engine_project_provision google_discovery_engine_project_provision} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/discovery_engine_project_provision google_discovery_engine_project_provision} Resource.
 func NewDiscoveryEngineProjectProvision_Override(d DiscoveryEngineProjectProvision, scope constructs.Construct, id *string, config *DiscoveryEngineProjectProvisionConfig) {
 	_init_.Initialize()
 
@@ -660,6 +684,17 @@ func (j *jsiiProxy_DiscoveryEngineProjectProvision)SetProvisioners(val *[]interf
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DiscoveryEngineProjectProvision)SetProvisionIntent(val *string) {
+	if err := j.validateSetProvisionIntentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"provisionIntent",
 		val,
 	)
 }
@@ -1110,6 +1145,14 @@ func (d *jsiiProxy_DiscoveryEngineProjectProvision) ResetProject() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DiscoveryEngineProjectProvision) ResetProvisionIntent() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetProvisionIntent",
 		nil, // no parameters
 	)
 }

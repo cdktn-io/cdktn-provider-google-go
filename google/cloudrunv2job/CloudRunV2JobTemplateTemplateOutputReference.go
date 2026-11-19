@@ -48,6 +48,8 @@ type CloudRunV2JobTemplateTemplateOutputReference interface {
 	MaxRetriesInput() *float64
 	NodeSelector() CloudRunV2JobTemplateTemplateNodeSelectorOutputReference
 	NodeSelectorInput() *CloudRunV2JobTemplateTemplateNodeSelector
+	Sandboxes() CloudRunV2JobTemplateTemplateSandboxesOutputReference
+	SandboxesInput() *CloudRunV2JobTemplateTemplateSandboxes
 	ServiceAccount() *string
 	SetServiceAccount(val *string)
 	ServiceAccountInput() *string
@@ -92,6 +94,7 @@ type CloudRunV2JobTemplateTemplateOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutContainers(value interface{})
 	PutNodeSelector(value *CloudRunV2JobTemplateTemplateNodeSelector)
+	PutSandboxes(value *CloudRunV2JobTemplateTemplateSandboxes)
 	PutVolumes(value interface{})
 	PutVpcAccess(value *CloudRunV2JobTemplateTemplateVpcAccess)
 	ResetContainers()
@@ -100,6 +103,7 @@ type CloudRunV2JobTemplateTemplateOutputReference interface {
 	ResetGpuZonalRedundancyDisabled()
 	ResetMaxRetries()
 	ResetNodeSelector()
+	ResetSandboxes()
 	ResetServiceAccount()
 	ResetTimeout()
 	ResetVolumes()
@@ -284,6 +288,26 @@ func (j *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) NodeSelectorInp
 	_jsii_.Get(
 		j,
 		"nodeSelectorInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) Sandboxes() CloudRunV2JobTemplateTemplateSandboxesOutputReference {
+	var returns CloudRunV2JobTemplateTemplateSandboxesOutputReference
+	_jsii_.Get(
+		j,
+		"sandboxes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) SandboxesInput() *CloudRunV2JobTemplateTemplateSandboxes {
+	var returns *CloudRunV2JobTemplateTemplateSandboxes
+	_jsii_.Get(
+		j,
+		"sandboxesInput",
 		&returns,
 	)
 	return returns
@@ -746,6 +770,17 @@ func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) PutNodeSelector
 	)
 }
 
+func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) PutSandboxes(value *CloudRunV2JobTemplateTemplateSandboxes) {
+	if err := c.validatePutSandboxesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putSandboxes",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) PutVolumes(value interface{}) {
 	if err := c.validatePutVolumesParameters(value); err != nil {
 		panic(err)
@@ -812,6 +847,14 @@ func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) ResetNodeSelect
 	_jsii_.InvokeVoid(
 		c,
 		"resetNodeSelector",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2JobTemplateTemplateOutputReference) ResetSandboxes() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSandboxes",
 		nil, // no parameters
 	)
 }

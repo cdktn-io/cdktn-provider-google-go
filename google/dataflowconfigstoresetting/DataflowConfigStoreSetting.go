@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataflow_config_store_setting google_dataflow_config_store_setting}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataflow_config_store_setting google_dataflow_config_store_setting}.
 type DataflowConfigStoreSetting interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -519,7 +519,7 @@ func (j *jsiiProxy_DataflowConfigStoreSetting) ValueInput() *DataflowConfigStore
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataflow_config_store_setting google_dataflow_config_store_setting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataflow_config_store_setting google_dataflow_config_store_setting} Resource.
 func NewDataflowConfigStoreSetting(scope constructs.Construct, id *string, config *DataflowConfigStoreSettingConfig) DataflowConfigStoreSetting {
 	_init_.Initialize()
 
@@ -537,7 +537,7 @@ func NewDataflowConfigStoreSetting(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataflow_config_store_setting google_dataflow_config_store_setting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataflow_config_store_setting google_dataflow_config_store_setting} Resource.
 func NewDataflowConfigStoreSetting_Override(d DataflowConfigStoreSetting, scope constructs.Construct, id *string, config *DataflowConfigStoreSettingConfig) {
 	_init_.Initialize()
 

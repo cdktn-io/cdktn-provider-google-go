@@ -83,6 +83,10 @@ func (c *jsiiProxy_CloudRunV2Instance) validatePutContainersParameters(value int
 	return nil
 }
 
+func (c *jsiiProxy_CloudRunV2Instance) validatePutSandboxesParameters(value *CloudRunV2InstanceSandboxes) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunV2Instance) validatePutTimeoutsParameters(value *CloudRunV2InstanceTimeouts) error {
 	return nil
 }

@@ -12,9 +12,12 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/compute_global_forwarding_rule google_compute_global_forwarding_rule}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_global_forwarding_rule google_compute_global_forwarding_rule}.
 type ComputeGlobalForwardingRule interface {
 	cdktn.TerraformResource
+	BackendService() *string
+	SetBackendService(val *string)
+	BackendServiceInput() *string
 	BaseForwardingRule() *string
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
@@ -59,6 +62,9 @@ type ComputeGlobalForwardingRule interface {
 	IdInput() *string
 	IpAddress() *string
 	SetIpAddress(val *string)
+	IpAddresses() *[]*string
+	SetIpAddresses(val *[]*string)
+	IpAddressesInput() *[]*string
 	IpAddressInput() *string
 	IpProtocol() *string
 	SetIpProtocol(val *string)
@@ -227,12 +233,14 @@ type ComputeGlobalForwardingRule interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetBackendService()
 	ResetDeletionPolicy()
 	ResetDescription()
 	ResetExternalManagedBackendBucketMigrationState()
 	ResetExternalManagedBackendBucketMigrationTestingPercentage()
 	ResetId()
 	ResetIpAddress()
+	ResetIpAddresses()
 	ResetIpProtocol()
 	ResetIpVersion()
 	ResetLabels()
@@ -249,6 +257,7 @@ type ComputeGlobalForwardingRule interface {
 	ResetServiceDirectoryRegistrations()
 	ResetSourceIpRanges()
 	ResetSubnetwork()
+	ResetTarget()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -275,6 +284,26 @@ type ComputeGlobalForwardingRule interface {
 // The jsii proxy struct for ComputeGlobalForwardingRule
 type jsiiProxy_ComputeGlobalForwardingRule struct {
 	internal.Type__cdktnTerraformResource
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule) BackendService() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"backendService",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule) BackendServiceInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"backendServiceInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_ComputeGlobalForwardingRule) BaseForwardingRule() *string {
@@ -492,6 +521,26 @@ func (j *jsiiProxy_ComputeGlobalForwardingRule) IpAddress() *string {
 	_jsii_.Get(
 		j,
 		"ipAddress",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule) IpAddresses() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"ipAddresses",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule) IpAddressesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"ipAddressesInput",
 		&returns,
 	)
 	return returns
@@ -958,7 +1007,7 @@ func (j *jsiiProxy_ComputeGlobalForwardingRule) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/compute_global_forwarding_rule google_compute_global_forwarding_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_global_forwarding_rule google_compute_global_forwarding_rule} Resource.
 func NewComputeGlobalForwardingRule(scope constructs.Construct, id *string, config *ComputeGlobalForwardingRuleConfig) ComputeGlobalForwardingRule {
 	_init_.Initialize()
 
@@ -976,7 +1025,7 @@ func NewComputeGlobalForwardingRule(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/compute_global_forwarding_rule google_compute_global_forwarding_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/compute_global_forwarding_rule google_compute_global_forwarding_rule} Resource.
 func NewComputeGlobalForwardingRule_Override(c ComputeGlobalForwardingRule, scope constructs.Construct, id *string, config *ComputeGlobalForwardingRuleConfig) {
 	_init_.Initialize()
 
@@ -984,6 +1033,17 @@ func NewComputeGlobalForwardingRule_Override(c ComputeGlobalForwardingRule, scop
 		"@cdktn/provider-google.computeGlobalForwardingRule.ComputeGlobalForwardingRule",
 		[]interface{}{scope, id, config},
 		c,
+	)
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule)SetBackendService(val *string) {
+	if err := j.validateSetBackendServiceParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"backendService",
+		val,
 	)
 }
 
@@ -1087,6 +1147,17 @@ func (j *jsiiProxy_ComputeGlobalForwardingRule)SetIpAddress(val *string) {
 	_jsii_.Set(
 		j,
 		"ipAddress",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ComputeGlobalForwardingRule)SetIpAddresses(val *[]*string) {
+	if err := j.validateSetIpAddressesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ipAddresses",
 		val,
 	)
 }
@@ -1677,6 +1748,14 @@ func (c *jsiiProxy_ComputeGlobalForwardingRule) RegisterProviderFeatureUsage(fea
 	)
 }
 
+func (c *jsiiProxy_ComputeGlobalForwardingRule) ResetBackendService() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetBackendService",
+		nil, // no parameters
+	)
+}
+
 func (c *jsiiProxy_ComputeGlobalForwardingRule) ResetDeletionPolicy() {
 	_jsii_.InvokeVoid(
 		c,
@@ -1721,6 +1800,14 @@ func (c *jsiiProxy_ComputeGlobalForwardingRule) ResetIpAddress() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetIpAddress",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeGlobalForwardingRule) ResetIpAddresses() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetIpAddresses",
 		nil, // no parameters
 	)
 }
@@ -1833,6 +1920,14 @@ func (c *jsiiProxy_ComputeGlobalForwardingRule) ResetSubnetwork() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetSubnetwork",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_ComputeGlobalForwardingRule) ResetTarget() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetTarget",
 		nil, // no parameters
 	)
 }

@@ -12,9 +12,12 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider}.
 type IamWorkloadIdentityPoolProvider interface {
 	cdktn.TerraformResource
+	ActorProviders() *[]*string
+	SetActorProviders(val *[]*string)
+	ActorProvidersInput() *[]*string
 	AttributeCondition() *string
 	SetAttributeCondition(val *string)
 	AttributeConditionInput() *string
@@ -200,6 +203,7 @@ type IamWorkloadIdentityPoolProvider interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetActorProviders()
 	ResetAttributeCondition()
 	ResetAttributeMapping()
 	ResetAws()
@@ -241,6 +245,26 @@ type IamWorkloadIdentityPoolProvider interface {
 // The jsii proxy struct for IamWorkloadIdentityPoolProvider
 type jsiiProxy_IamWorkloadIdentityPoolProvider struct {
 	internal.Type__cdktnTerraformResource
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) ActorProviders() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"actorProviders",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) ActorProvidersInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"actorProvidersInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) AttributeCondition() *string {
@@ -724,7 +748,7 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) X509Input() *IamWorkloadIden
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Resource.
 func NewIamWorkloadIdentityPoolProvider(scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolProviderConfig) IamWorkloadIdentityPoolProvider {
 	_init_.Initialize()
 
@@ -742,7 +766,7 @@ func NewIamWorkloadIdentityPoolProvider(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/iam_workload_identity_pool_provider google_iam_workload_identity_pool_provider} Resource.
 func NewIamWorkloadIdentityPoolProvider_Override(i IamWorkloadIdentityPoolProvider, scope constructs.Construct, id *string, config *IamWorkloadIdentityPoolProviderConfig) {
 	_init_.Initialize()
 
@@ -750,6 +774,17 @@ func NewIamWorkloadIdentityPoolProvider_Override(i IamWorkloadIdentityPoolProvid
 		"@cdktn/provider-google.iamWorkloadIdentityPoolProvider.IamWorkloadIdentityPoolProvider",
 		[]interface{}{scope, id, config},
 		i,
+	)
+}
+
+func (j *jsiiProxy_IamWorkloadIdentityPoolProvider)SetActorProviders(val *[]*string) {
+	if err := j.validateSetActorProvidersParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"actorProviders",
+		val,
 	)
 }
 
@@ -1363,6 +1398,14 @@ func (i *jsiiProxy_IamWorkloadIdentityPoolProvider) RegisterProviderFeatureUsage
 		i,
 		"registerProviderFeatureUsage",
 		[]interface{}{feature},
+	)
+}
+
+func (i *jsiiProxy_IamWorkloadIdentityPoolProvider) ResetActorProviders() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetActorProviders",
+		nil, // no parameters
 	)
 }
 

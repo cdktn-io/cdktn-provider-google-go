@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/secret_manager_regional_secret_managed_rotation google_secret_manager_regional_secret_managed_rotation}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/secret_manager_regional_secret_managed_rotation google_secret_manager_regional_secret_managed_rotation}.
 type SecretManagerRegionalSecretManagedRotation interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -496,7 +496,7 @@ func (j *jsiiProxy_SecretManagerRegionalSecretManagedRotation) TimeoutsInput() i
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/secret_manager_regional_secret_managed_rotation google_secret_manager_regional_secret_managed_rotation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/secret_manager_regional_secret_managed_rotation google_secret_manager_regional_secret_managed_rotation} Resource.
 func NewSecretManagerRegionalSecretManagedRotation(scope constructs.Construct, id *string, config *SecretManagerRegionalSecretManagedRotationConfig) SecretManagerRegionalSecretManagedRotation {
 	_init_.Initialize()
 
@@ -514,7 +514,7 @@ func NewSecretManagerRegionalSecretManagedRotation(scope constructs.Construct, i
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/secret_manager_regional_secret_managed_rotation google_secret_manager_regional_secret_managed_rotation} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/secret_manager_regional_secret_managed_rotation google_secret_manager_regional_secret_managed_rotation} Resource.
 func NewSecretManagerRegionalSecretManagedRotation_Override(s SecretManagerRegionalSecretManagedRotation, scope constructs.Construct, id *string, config *SecretManagerRegionalSecretManagedRotationConfig) {
 	_init_.Initialize()
 

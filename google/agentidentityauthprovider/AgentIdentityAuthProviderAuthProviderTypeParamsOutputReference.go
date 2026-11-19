@@ -25,6 +25,8 @@ type AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	ConnectorReferenceAuthProvider() AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProviderOutputReference
+	ConnectorReferenceAuthProviderInput() *AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -47,6 +49,8 @@ type AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference interface {
 	ThreeLeggedOauthInput() *AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth
 	TwoLeggedOauth() AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauthOutputReference
 	TwoLeggedOauthInput() *AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth
+	XaaAuthProvider() AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderOutputReference
+	XaaAuthProviderInput() *AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -72,11 +76,15 @@ type AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutApiKey(value *AgentIdentityAuthProviderAuthProviderTypeParamsApiKey)
+	PutConnectorReferenceAuthProvider(value *AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider)
 	PutThreeLeggedOauth(value *AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth)
 	PutTwoLeggedOauth(value *AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth)
+	PutXaaAuthProvider(value *AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider)
 	ResetApiKey()
+	ResetConnectorReferenceAuthProvider()
 	ResetThreeLeggedOauth()
 	ResetTwoLeggedOauth()
+	ResetXaaAuthProvider()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -127,6 +135,26 @@ func (j *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) ConnectorReferenceAuthProvider() AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProviderOutputReference {
+	var returns AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProviderOutputReference
+	_jsii_.Get(
+		j,
+		"connectorReferenceAuthProvider",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) ConnectorReferenceAuthProviderInput() *AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider {
+	var returns *AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider
+	_jsii_.Get(
+		j,
+		"connectorReferenceAuthProviderInput",
 		&returns,
 	)
 	return returns
@@ -227,6 +255,26 @@ func (j *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 	_jsii_.Get(
 		j,
 		"twoLeggedOauthInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) XaaAuthProvider() AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderOutputReference {
+	var returns AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProviderOutputReference
+	_jsii_.Get(
+		j,
+		"xaaAuthProvider",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) XaaAuthProviderInput() *AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider {
+	var returns *AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider
+	_jsii_.Get(
+		j,
+		"xaaAuthProviderInput",
 		&returns,
 	)
 	return returns
@@ -512,6 +560,17 @@ func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 	)
 }
 
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) PutConnectorReferenceAuthProvider(value *AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider) {
+	if err := a.validatePutConnectorReferenceAuthProviderParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putConnectorReferenceAuthProvider",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) PutThreeLeggedOauth(value *AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth) {
 	if err := a.validatePutThreeLeggedOauthParameters(value); err != nil {
 		panic(err)
@@ -534,10 +593,29 @@ func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 	)
 }
 
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) PutXaaAuthProvider(value *AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider) {
+	if err := a.validatePutXaaAuthProviderParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putXaaAuthProvider",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) ResetApiKey() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetApiKey",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) ResetConnectorReferenceAuthProvider() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetConnectorReferenceAuthProvider",
 		nil, // no parameters
 	)
 }
@@ -554,6 +632,14 @@ func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 	_jsii_.InvokeVoid(
 		a,
 		"resetTwoLeggedOauth",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) ResetXaaAuthProvider() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetXaaAuthProvider",
 		nil, // no parameters
 	)
 }

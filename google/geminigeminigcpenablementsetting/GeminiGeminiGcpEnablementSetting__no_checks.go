@@ -123,6 +123,10 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetEnableCustomerDa
 	return nil
 }
 
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetGcsBucketParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateSetGeminiEnterpriseProjectParameters(val *string) error {
 	return nil
 }

@@ -51,11 +51,19 @@ func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 	return nil
 }
 
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutConnectorReferenceAuthProviderParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider) error {
+	return nil
+}
+
 func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutThreeLeggedOauthParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth) error {
 	return nil
 }
 
 func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutTwoLeggedOauthParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth) error {
+	return nil
+}
+
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutXaaAuthProviderParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider) error {
 	return nil
 }
 

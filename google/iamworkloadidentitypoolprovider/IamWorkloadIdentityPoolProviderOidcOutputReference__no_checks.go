@@ -63,6 +63,10 @@ func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) validateS
 	return nil
 }
 
+func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) validateSetDiscoveryUriParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_IamWorkloadIdentityPoolProviderOidcOutputReference) validateSetInternalValueParameters(val *IamWorkloadIdentityPoolProviderOidc) error {
 	return nil
 }

@@ -83,11 +83,31 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetEnableWeb
 	return nil
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetExperimentParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetExperimentRunParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetInternalValueParameters(val *VertexAiCustomJobJobSpec) error {
 	return nil
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetModelsParameters(val *[]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetNetworkParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetPersistentResourceIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetProtectedArtifactLocationIdParameters(val *string) error {
 	return nil
 }
 

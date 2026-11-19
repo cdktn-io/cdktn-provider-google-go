@@ -37,6 +37,9 @@ type SqlDatabaseInstanceBlueGreenDeploymentOutputReference interface {
 	DeploymentName() *string
 	SetDeploymentName(val *string)
 	DeploymentNameInput() *string
+	Description() *string
+	SetDescription(val *string)
+	DescriptionInput() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() *SqlDatabaseInstanceBlueGreenDeployment
@@ -83,6 +86,7 @@ type SqlDatabaseInstanceBlueGreenDeploymentOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetActiveEnvironment()
 	ResetDeleteOldSourceOnDestroy()
+	ResetDescription()
 	ResetTargetDatabaseVersion()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -184,6 +188,26 @@ func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) Deploy
 	_jsii_.Get(
 		j,
 		"deploymentNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) DescriptionInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"descriptionInput",
 		&returns,
 	)
 	return returns
@@ -378,6 +402,17 @@ func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference)SetDepl
 	_jsii_.Set(
 		j,
 		"deploymentName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference)SetDescription(val *string) {
+	if err := j.validateSetDescriptionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"description",
 		val,
 	)
 }
@@ -624,6 +659,14 @@ func (s *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) ResetD
 	_jsii_.InvokeVoid(
 		s,
 		"resetDeleteOldSourceOnDestroy",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) ResetDescription() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetDescription",
 		nil, // no parameters
 	)
 }

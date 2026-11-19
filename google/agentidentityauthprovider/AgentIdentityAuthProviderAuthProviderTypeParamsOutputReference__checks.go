@@ -104,6 +104,17 @@ func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 	return nil
 }
 
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutConnectorReferenceAuthProviderParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsConnectorReferenceAuthProvider) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutThreeLeggedOauthParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsThreeLeggedOauth) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -116,6 +127,17 @@ func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReferenc
 }
 
 func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutTwoLeggedOauthParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsTwoLeggedOauth) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (a *jsiiProxy_AgentIdentityAuthProviderAuthProviderTypeParamsOutputReference) validatePutXaaAuthProviderParameters(value *AgentIdentityAuthProviderAuthProviderTypeParamsXaaAuthProvider) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}

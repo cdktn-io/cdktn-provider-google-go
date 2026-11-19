@@ -29,6 +29,7 @@ type DataGoogleIamWorkloadIdentityPoolProviderOidcOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DiscoveryUri() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DataGoogleIamWorkloadIdentityPoolProviderOidc
@@ -117,6 +118,16 @@ func (j *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProviderOidcOutputReference)
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProviderOidcOutputReference) DiscoveryUri() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"discoveryUri",
 		&returns,
 	)
 	return returns

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dialogflow_companion_agent google_dialogflow_companion_agent}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent google_dialogflow_companion_agent}.
 type DialogflowCompanionAgent interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -639,7 +639,7 @@ func (j *jsiiProxy_DialogflowCompanionAgent) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dialogflow_companion_agent google_dialogflow_companion_agent} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent google_dialogflow_companion_agent} Resource.
 func NewDialogflowCompanionAgent(scope constructs.Construct, id *string, config *DialogflowCompanionAgentConfig) DialogflowCompanionAgent {
 	_init_.Initialize()
 
@@ -657,7 +657,7 @@ func NewDialogflowCompanionAgent(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dialogflow_companion_agent google_dialogflow_companion_agent} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dialogflow_companion_agent google_dialogflow_companion_agent} Resource.
 func NewDialogflowCompanionAgent_Override(d DialogflowCompanionAgent, scope constructs.Construct, id *string, config *DialogflowCompanionAgentConfig) {
 	_init_.Initialize()
 

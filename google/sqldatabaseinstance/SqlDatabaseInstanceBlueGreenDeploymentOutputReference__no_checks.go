@@ -71,6 +71,10 @@ func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) valida
 	return nil
 }
 
+func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) validateSetDescriptionParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SqlDatabaseInstanceBlueGreenDeploymentOutputReference) validateSetInternalValueParameters(val *SqlDatabaseInstanceBlueGreenDeployment) error {
 	return nil
 }

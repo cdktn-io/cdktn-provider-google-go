@@ -44,6 +44,9 @@ type CesAppLoggingSettingsOutputReference interface {
 	MetricAnalysisSettingsInput() *CesAppLoggingSettingsMetricAnalysisSettings
 	RedactionConfig() CesAppLoggingSettingsRedactionConfigOutputReference
 	RedactionConfigInput() *CesAppLoggingSettingsRedactionConfig
+	RequiredRecordingConsent() interface{}
+	SetRequiredRecordingConsent(val interface{})
+	RequiredRecordingConsentInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -88,6 +91,7 @@ type CesAppLoggingSettingsOutputReference interface {
 	ResetConversationLoggingSettings()
 	ResetMetricAnalysisSettings()
 	ResetRedactionConfig()
+	ResetRequiredRecordingConsent()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -273,6 +277,26 @@ func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) RedactionConfigInput() 
 	return returns
 }
 
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) RequiredRecordingConsent() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"requiredRecordingConsent",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) RequiredRecordingConsentInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"requiredRecordingConsentInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -350,6 +374,17 @@ func (j *jsiiProxy_CesAppLoggingSettingsOutputReference)SetInternalValue(val *Ce
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference)SetRequiredRecordingConsent(val interface{}) {
+	if err := j.validateSetRequiredRecordingConsentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"requiredRecordingConsent",
 		val,
 	)
 }
@@ -672,6 +707,14 @@ func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) ResetRedactionConfig() 
 	_jsii_.InvokeVoid(
 		c,
 		"resetRedactionConfig",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CesAppLoggingSettingsOutputReference) ResetRequiredRecordingConsent() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetRequiredRecordingConsent",
 		nil, // no parameters
 	)
 }

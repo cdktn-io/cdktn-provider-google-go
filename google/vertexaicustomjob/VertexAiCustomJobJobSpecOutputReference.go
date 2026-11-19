@@ -36,13 +36,28 @@ type VertexAiCustomJobJobSpecOutputReference interface {
 	EnableWebAccess() interface{}
 	SetEnableWebAccess(val interface{})
 	EnableWebAccessInput() interface{}
+	Experiment() *string
+	SetExperiment(val *string)
+	ExperimentInput() *string
+	ExperimentRun() *string
+	SetExperimentRun(val *string)
+	ExperimentRunInput() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() *VertexAiCustomJobJobSpec
 	SetInternalValue(val *VertexAiCustomJobJobSpec)
+	Models() *[]*string
+	SetModels(val *[]*string)
+	ModelsInput() *[]*string
 	Network() *string
 	SetNetwork(val *string)
 	NetworkInput() *string
+	PersistentResourceId() *string
+	SetPersistentResourceId(val *string)
+	PersistentResourceIdInput() *string
+	ProtectedArtifactLocationId() *string
+	SetProtectedArtifactLocationId(val *string)
+	ProtectedArtifactLocationIdInput() *string
 	PscInterfaceConfig() VertexAiCustomJobJobSpecPscInterfaceConfigOutputReference
 	PscInterfaceConfigInput() *VertexAiCustomJobJobSpecPscInterfaceConfig
 	ReservedIpRanges() *[]*string
@@ -97,7 +112,12 @@ type VertexAiCustomJobJobSpecOutputReference interface {
 	ResetBaseOutputDirectory()
 	ResetEnableDashboardAccess()
 	ResetEnableWebAccess()
+	ResetExperiment()
+	ResetExperimentRun()
+	ResetModels()
 	ResetNetwork()
+	ResetPersistentResourceId()
+	ResetProtectedArtifactLocationId()
 	ResetPscInterfaceConfig()
 	ResetReservedIpRanges()
 	ResetScheduling()
@@ -208,6 +228,46 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) EnableWebAccessInput
 	return returns
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) Experiment() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"experiment",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ExperimentInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"experimentInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ExperimentRun() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"experimentRun",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ExperimentRunInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"experimentRunInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -228,6 +288,26 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) InternalValue() *Ver
 	return returns
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) Models() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"models",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ModelsInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"modelsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) Network() *string {
 	var returns *string
 	_jsii_.Get(
@@ -243,6 +323,46 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) NetworkInput() *stri
 	_jsii_.Get(
 		j,
 		"networkInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) PersistentResourceId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"persistentResourceId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) PersistentResourceIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"persistentResourceIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ProtectedArtifactLocationId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"protectedArtifactLocationId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ProtectedArtifactLocationIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"protectedArtifactLocationIdInput",
 		&returns,
 	)
 	return returns
@@ -460,6 +580,28 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetEnableWebAccess(va
 	)
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetExperiment(val *string) {
+	if err := j.validateSetExperimentParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"experiment",
+		val,
+	)
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetExperimentRun(val *string) {
+	if err := j.validateSetExperimentRunParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"experimentRun",
+		val,
+	)
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetInternalValue(val *VertexAiCustomJobJobSpec) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
@@ -471,6 +613,17 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetInternalValue(val 
 	)
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetModels(val *[]*string) {
+	if err := j.validateSetModelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"models",
+		val,
+	)
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetNetwork(val *string) {
 	if err := j.validateSetNetworkParameters(val); err != nil {
 		panic(err)
@@ -478,6 +631,28 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetNetwork(val *strin
 	_jsii_.Set(
 		j,
 		"network",
+		val,
+	)
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetPersistentResourceId(val *string) {
+	if err := j.validateSetPersistentResourceIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"persistentResourceId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference)SetProtectedArtifactLocationId(val *string) {
+	if err := j.validateSetProtectedArtifactLocationIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"protectedArtifactLocationId",
 		val,
 	)
 }
@@ -791,10 +966,50 @@ func (v *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ResetEnableWebAccess
 	)
 }
 
+func (v *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ResetExperiment() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetExperiment",
+		nil, // no parameters
+	)
+}
+
+func (v *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ResetExperimentRun() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetExperimentRun",
+		nil, // no parameters
+	)
+}
+
+func (v *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ResetModels() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetModels",
+		nil, // no parameters
+	)
+}
+
 func (v *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ResetNetwork() {
 	_jsii_.InvokeVoid(
 		v,
 		"resetNetwork",
+		nil, // no parameters
+	)
+}
+
+func (v *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ResetPersistentResourceId() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetPersistentResourceId",
+		nil, // no parameters
+	)
+}
+
+func (v *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) ResetProtectedArtifactLocationId() {
+	_jsii_.InvokeVoid(
+		v,
+		"resetProtectedArtifactLocationId",
 		nil, // no parameters
 	)
 }

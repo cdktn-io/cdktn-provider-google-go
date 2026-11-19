@@ -62,6 +62,8 @@ type AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference interfa
 	Prompt() *string
 	SetPrompt(val *string)
 	PromptInput() *string
+	RequestHeaders() AgenticApplicationsAnalystAgentPersonaMcpDataSourcesRequestHeadersList
+	RequestHeadersInput() interface{}
 	ServerUrl() *string
 	SetServerUrl(val *string)
 	ServerUrlInput() *string
@@ -103,6 +105,7 @@ type AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference interfa
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutRequestHeaders(value interface{})
 	ResetApiKey()
 	ResetApiKeyHeader()
 	ResetApiKeyName()
@@ -110,6 +113,7 @@ type AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference interfa
 	ResetClientSecret()
 	ResetOauthTokenUrl()
 	ResetPrompt()
+	ResetRequestHeaders()
 	ResetSessionIdHeader()
 	ResetTaskIdHeader()
 	// Produce the Token's value at resolution time.
@@ -372,6 +376,26 @@ func (j *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputRef
 	_jsii_.Get(
 		j,
 		"promptInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference) RequestHeaders() AgenticApplicationsAnalystAgentPersonaMcpDataSourcesRequestHeadersList {
+	var returns AgenticApplicationsAnalystAgentPersonaMcpDataSourcesRequestHeadersList
+	_jsii_.Get(
+		j,
+		"requestHeaders",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference) RequestHeadersInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"requestHeadersInput",
 		&returns,
 	)
 	return returns
@@ -869,6 +893,17 @@ func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputRef
 	return returns
 }
 
+func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference) PutRequestHeaders(value interface{}) {
+	if err := a.validatePutRequestHeadersParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putRequestHeaders",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference) ResetApiKey() {
 	_jsii_.InvokeVoid(
 		a,
@@ -921,6 +956,14 @@ func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputRef
 	_jsii_.InvokeVoid(
 		a,
 		"resetPrompt",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AgenticApplicationsAnalystAgentPersonaMcpDataSourcesOutputReference) ResetRequestHeaders() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetRequestHeaders",
 		nil, // no parameters
 	)
 }

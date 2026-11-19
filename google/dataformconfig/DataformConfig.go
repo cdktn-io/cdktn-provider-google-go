@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_config google_dataform_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_config google_dataform_config}.
 type DataformConfig interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -463,7 +463,7 @@ func (j *jsiiProxy_DataformConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_config google_dataform_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_config google_dataform_config} Resource.
 func NewDataformConfig(scope constructs.Construct, id *string, config *DataformConfigConfig) DataformConfig {
 	_init_.Initialize()
 
@@ -481,7 +481,7 @@ func NewDataformConfig(scope constructs.Construct, id *string, config *DataformC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_config google_dataform_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_config google_dataform_config} Resource.
 func NewDataformConfig_Override(d DataformConfig, scope constructs.Construct, id *string, config *DataformConfigConfig) {
 	_init_.Initialize()
 

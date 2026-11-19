@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_repository_workflow_config google_dataform_repository_workflow_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_repository_workflow_config google_dataform_repository_workflow_config}.
 type DataformRepositoryWorkflowConfig interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -641,7 +641,7 @@ func (j *jsiiProxy_DataformRepositoryWorkflowConfig) TimeZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_repository_workflow_config google_dataform_repository_workflow_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_repository_workflow_config google_dataform_repository_workflow_config} Resource.
 func NewDataformRepositoryWorkflowConfig(scope constructs.Construct, id *string, config *DataformRepositoryWorkflowConfigConfig) DataformRepositoryWorkflowConfig {
 	_init_.Initialize()
 
@@ -659,7 +659,7 @@ func NewDataformRepositoryWorkflowConfig(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_repository_workflow_config google_dataform_repository_workflow_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_repository_workflow_config google_dataform_repository_workflow_config} Resource.
 func NewDataformRepositoryWorkflowConfig_Override(d DataformRepositoryWorkflowConfig, scope constructs.Construct, id *string, config *DataformRepositoryWorkflowConfigConfig) {
 	_init_.Initialize()
 

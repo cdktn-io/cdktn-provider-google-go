@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/cloud_run_v2_instance google_cloud_run_v2_instance}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_instance google_cloud_run_v2_instance}.
 type CloudRunV2Instance interface {
 	cdktn.TerraformResource
 	Annotations() *map[string]*string
@@ -122,6 +122,8 @@ type CloudRunV2Instance interface {
 	RestartPolicy() *string
 	SetRestartPolicy(val *string)
 	RestartPolicyInput() *string
+	Sandboxes() CloudRunV2InstanceSandboxesOutputReference
+	SandboxesInput() *CloudRunV2InstanceSandboxes
 	SatisfiesPzs() cdktn.IResolvable
 	ServiceAccount() *string
 	SetServiceAccount(val *string)
@@ -221,6 +223,7 @@ type CloudRunV2Instance interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutContainers(value interface{})
+	PutSandboxes(value *CloudRunV2InstanceSandboxes)
 	PutTimeouts(value *CloudRunV2InstanceTimeouts)
 	PutVolumes(value interface{})
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
@@ -254,6 +257,7 @@ type CloudRunV2Instance interface {
 	ResetOverrideLogicalId()
 	ResetProject()
 	ResetRestartPolicy()
+	ResetSandboxes()
 	ResetServiceAccount()
 	ResetTimeouts()
 	ResetVolumes()
@@ -914,6 +918,26 @@ func (j *jsiiProxy_CloudRunV2Instance) RestartPolicyInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_CloudRunV2Instance) Sandboxes() CloudRunV2InstanceSandboxesOutputReference {
+	var returns CloudRunV2InstanceSandboxesOutputReference
+	_jsii_.Get(
+		j,
+		"sandboxes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CloudRunV2Instance) SandboxesInput() *CloudRunV2InstanceSandboxes {
+	var returns *CloudRunV2InstanceSandboxes
+	_jsii_.Get(
+		j,
+		"sandboxesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_CloudRunV2Instance) SatisfiesPzs() cdktn.IResolvable {
 	var returns cdktn.IResolvable
 	_jsii_.Get(
@@ -1065,7 +1089,7 @@ func (j *jsiiProxy_CloudRunV2Instance) VolumesInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/cloud_run_v2_instance google_cloud_run_v2_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_instance google_cloud_run_v2_instance} Resource.
 func NewCloudRunV2Instance(scope constructs.Construct, id *string, config *CloudRunV2InstanceConfig) CloudRunV2Instance {
 	_init_.Initialize()
 
@@ -1083,7 +1107,7 @@ func NewCloudRunV2Instance(scope constructs.Construct, id *string, config *Cloud
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/cloud_run_v2_instance google_cloud_run_v2_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/cloud_run_v2_instance google_cloud_run_v2_instance} Resource.
 func NewCloudRunV2Instance_Override(c CloudRunV2Instance, scope constructs.Construct, id *string, config *CloudRunV2InstanceConfig) {
 	_init_.Initialize()
 
@@ -1740,6 +1764,17 @@ func (c *jsiiProxy_CloudRunV2Instance) PutContainers(value interface{}) {
 	)
 }
 
+func (c *jsiiProxy_CloudRunV2Instance) PutSandboxes(value *CloudRunV2InstanceSandboxes) {
+	if err := c.validatePutSandboxesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		c,
+		"putSandboxes",
+		[]interface{}{value},
+	)
+}
+
 func (c *jsiiProxy_CloudRunV2Instance) PutTimeouts(value *CloudRunV2InstanceTimeouts) {
 	if err := c.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1897,6 +1932,14 @@ func (c *jsiiProxy_CloudRunV2Instance) ResetRestartPolicy() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetRestartPolicy",
+		nil, // no parameters
+	)
+}
+
+func (c *jsiiProxy_CloudRunV2Instance) ResetSandboxes() {
+	_jsii_.InvokeVoid(
+		c,
+		"resetSandboxes",
 		nil, // no parameters
 	)
 }

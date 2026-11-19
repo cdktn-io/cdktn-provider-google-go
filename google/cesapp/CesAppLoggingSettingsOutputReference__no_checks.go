@@ -87,6 +87,10 @@ func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) validateSetInternalValu
 	return nil
 }
 
+func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) validateSetRequiredRecordingConsentParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CesAppLoggingSettingsOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

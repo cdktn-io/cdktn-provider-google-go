@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting}.
 type GeminiGeminiGcpEnablementSetting interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -50,6 +50,9 @@ type GeminiGeminiGcpEnablementSetting interface {
 	Fqn() *string
 	// Experimental.
 	FriendlyUniqueId() *string
+	GcsBucket() *string
+	SetGcsBucket(val *string)
+	GcsBucketInput() *string
 	GeminiEnterpriseProject() *string
 	SetGeminiEnterpriseProject(val *string)
 	GeminiEnterpriseProjectInput() *string
@@ -203,6 +206,7 @@ type GeminiGeminiGcpEnablementSetting interface {
 	ResetDeletionPolicy()
 	ResetDisableWebGrounding()
 	ResetEnableCustomerDataSharing()
+	ResetGcsBucket()
 	ResetGeminiEnterpriseProject()
 	ResetHasCustomInstructions()
 	ResetId()
@@ -397,6 +401,26 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) FriendlyUniqueId() *string 
 	_jsii_.Get(
 		j,
 		"friendlyUniqueId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GcsBucket() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gcsBucket",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) GcsBucketInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"gcsBucketInput",
 		&returns,
 	)
 	return returns
@@ -733,7 +757,7 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting) WebGroundingTypeInput() *st
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
 func NewGeminiGeminiGcpEnablementSetting(scope constructs.Construct, id *string, config *GeminiGeminiGcpEnablementSettingConfig) GeminiGeminiGcpEnablementSetting {
 	_init_.Initialize()
 
@@ -751,7 +775,7 @@ func NewGeminiGeminiGcpEnablementSetting(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gemini_gemini_gcp_enablement_setting google_gemini_gemini_gcp_enablement_setting} Resource.
 func NewGeminiGeminiGcpEnablementSetting_Override(g GeminiGeminiGcpEnablementSetting, scope constructs.Construct, id *string, config *GeminiGeminiGcpEnablementSettingConfig) {
 	_init_.Initialize()
 
@@ -829,6 +853,17 @@ func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetForEach(val cdktn.ITerraf
 	_jsii_.Set(
 		j,
 		"forEach",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GeminiGeminiGcpEnablementSetting)SetGcsBucket(val *string) {
+	if err := j.validateSetGcsBucketParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"gcsBucket",
 		val,
 	)
 }
@@ -1384,6 +1419,14 @@ func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetEnableCustomerDataShar
 	_jsii_.InvokeVoid(
 		g,
 		"resetEnableCustomerDataSharing",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) ResetGcsBucket() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetGcsBucket",
 		nil, // no parameters
 	)
 }

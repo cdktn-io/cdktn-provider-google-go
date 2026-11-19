@@ -43,6 +43,7 @@ type DataGoogleCloudRunV2WorkerPoolTemplateOutputReference interface {
 	Labels() cdktn.StringMap
 	NodeSelector() DataGoogleCloudRunV2WorkerPoolTemplateNodeSelectorList
 	Revision() *string
+	Sandboxes() DataGoogleCloudRunV2WorkerPoolTemplateSandboxesList
 	ServiceAccount() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -248,6 +249,16 @@ func (j *jsiiProxy_DataGoogleCloudRunV2WorkerPoolTemplateOutputReference) Revisi
 	_jsii_.Get(
 		j,
 		"revision",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleCloudRunV2WorkerPoolTemplateOutputReference) Sandboxes() DataGoogleCloudRunV2WorkerPoolTemplateSandboxesList {
+	var returns DataGoogleCloudRunV2WorkerPoolTemplateSandboxesList
+	_jsii_.Get(
+		j,
+		"sandboxes",
 		&returns,
 	)
 	return returns

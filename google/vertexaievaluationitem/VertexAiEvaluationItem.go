@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_evaluation_item google_vertex_ai_evaluation_item}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_evaluation_item google_vertex_ai_evaluation_item}.
 type VertexAiEvaluationItem interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -671,7 +671,7 @@ func (j *jsiiProxy_VertexAiEvaluationItem) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_evaluation_item google_vertex_ai_evaluation_item} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_evaluation_item google_vertex_ai_evaluation_item} Resource.
 func NewVertexAiEvaluationItem(scope constructs.Construct, id *string, config *VertexAiEvaluationItemConfig) VertexAiEvaluationItem {
 	_init_.Initialize()
 
@@ -689,7 +689,7 @@ func NewVertexAiEvaluationItem(scope constructs.Construct, id *string, config *V
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_evaluation_item google_vertex_ai_evaluation_item} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_evaluation_item google_vertex_ai_evaluation_item} Resource.
 func NewVertexAiEvaluationItem_Override(v VertexAiEvaluationItem, scope constructs.Construct, id *string, config *VertexAiEvaluationItemConfig) {
 	_init_.Initialize()
 

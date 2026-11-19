@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_cache_config google_vertex_ai_cache_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_cache_config google_vertex_ai_cache_config}.
 type VertexAiCacheConfig interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -474,7 +474,7 @@ func (j *jsiiProxy_VertexAiCacheConfig) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
 func NewVertexAiCacheConfig(scope constructs.Construct, id *string, config *VertexAiCacheConfigConfig) VertexAiCacheConfig {
 	_init_.Initialize()
 
@@ -492,7 +492,7 @@ func NewVertexAiCacheConfig(scope constructs.Construct, id *string, config *Vert
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/vertex_ai_cache_config google_vertex_ai_cache_config} Resource.
 func NewVertexAiCacheConfig_Override(v VertexAiCacheConfig, scope constructs.Construct, id *string, config *VertexAiCacheConfigConfig) {
 	_init_.Initialize()
 

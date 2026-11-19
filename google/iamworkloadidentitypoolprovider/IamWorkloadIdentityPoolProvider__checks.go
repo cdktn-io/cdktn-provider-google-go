@@ -318,6 +318,14 @@ func validateIamWorkloadIdentityPoolProvider_IsTerraformResourceParameters(x int
 	return nil
 }
 
+func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) validateSetActorProvidersParameters(val *[]*string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) validateSetAttributeConditionParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

@@ -119,6 +119,10 @@ func validateIamWorkloadIdentityPoolProvider_IsTerraformResourceParameters(x int
 	return nil
 }
 
+func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) validateSetActorProvidersParameters(val *[]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_IamWorkloadIdentityPoolProvider) validateSetAttributeConditionParameters(val *string) error {
 	return nil
 }

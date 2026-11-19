@@ -249,6 +249,79 @@ func init() {
 			return &j
 		},
 	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigCustomVoiceSamples",
+		reflect.TypeOf((*CesAppAudioProcessingConfigCustomVoiceSamples)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigCustomVoiceSamplesList",
+		reflect.TypeOf((*CesAppAudioProcessingConfigCustomVoiceSamplesList)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "allWithMapKey", GoMethod: "AllWithMapKey"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "get", GoMethod: "Get"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberProperty{JsiiProperty: "wrapsSet", GoGetter: "WrapsSet"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CesAppAudioProcessingConfigCustomVoiceSamplesList{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexList)
+			return &j
+		},
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigCustomVoiceSamplesOutputReference",
+		reflect.TypeOf((*CesAppAudioProcessingConfigCustomVoiceSamplesOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "consentAudioGcsUri", GoGetter: "ConsentAudioGcsUri"},
+			_jsii_.MemberProperty{JsiiProperty: "consentAudioGcsUriInput", GoGetter: "ConsentAudioGcsUriInput"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "nameInput", GoGetter: "NameInput"},
+			_jsii_.MemberProperty{JsiiProperty: "previewText", GoGetter: "PreviewText"},
+			_jsii_.MemberProperty{JsiiProperty: "previewTextInput", GoGetter: "PreviewTextInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resetConsentAudioGcsUri", GoMethod: "ResetConsentAudioGcsUri"},
+			_jsii_.MemberMethod{JsiiMethod: "resetName", GoMethod: "ResetName"},
+			_jsii_.MemberMethod{JsiiMethod: "resetPreviewText", GoMethod: "ResetPreviewText"},
+			_jsii_.MemberMethod{JsiiMethod: "resetVoiceInstruction", GoMethod: "ResetVoiceInstruction"},
+			_jsii_.MemberMethod{JsiiMethod: "resetVoiceSampleGcsUri", GoMethod: "ResetVoiceSampleGcsUri"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberProperty{JsiiProperty: "voiceInstruction", GoGetter: "VoiceInstruction"},
+			_jsii_.MemberProperty{JsiiProperty: "voiceInstructionInput", GoGetter: "VoiceInstructionInput"},
+			_jsii_.MemberProperty{JsiiProperty: "voiceSampleGcsUri", GoGetter: "VoiceSampleGcsUri"},
+			_jsii_.MemberProperty{JsiiProperty: "voiceSampleGcsUriInput", GoGetter: "VoiceSampleGcsUriInput"},
+		},
+		func() interface{} {
+			j := jsiiProxy_CesAppAudioProcessingConfigCustomVoiceSamplesOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
+	)
 	_jsii_.RegisterClass(
 		"@cdktn/provider-google.cesApp.CesAppAudioProcessingConfigOutputReference",
 		reflect.TypeOf((*CesAppAudioProcessingConfigOutputReference)(nil)).Elem(),
@@ -261,6 +334,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
 			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "customVoiceSamples", GoGetter: "CustomVoiceSamples"},
+			_jsii_.MemberProperty{JsiiProperty: "customVoiceSamplesInput", GoGetter: "CustomVoiceSamplesInput"},
 			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
 			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
 			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
@@ -278,9 +353,11 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberMethod{JsiiMethod: "putAmbientSoundConfig", GoMethod: "PutAmbientSoundConfig"},
 			_jsii_.MemberMethod{JsiiMethod: "putBargeInConfig", GoMethod: "PutBargeInConfig"},
+			_jsii_.MemberMethod{JsiiMethod: "putCustomVoiceSamples", GoMethod: "PutCustomVoiceSamples"},
 			_jsii_.MemberMethod{JsiiMethod: "putSynthesizeSpeechConfigs", GoMethod: "PutSynthesizeSpeechConfigs"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAmbientSoundConfig", GoMethod: "ResetAmbientSoundConfig"},
 			_jsii_.MemberMethod{JsiiMethod: "resetBargeInConfig", GoMethod: "ResetBargeInConfig"},
+			_jsii_.MemberMethod{JsiiMethod: "resetCustomVoiceSamples", GoMethod: "ResetCustomVoiceSamples"},
 			_jsii_.MemberMethod{JsiiMethod: "resetInactivityTimeout", GoMethod: "ResetInactivityTimeout"},
 			_jsii_.MemberMethod{JsiiMethod: "resetSynthesizeSpeechConfigs", GoMethod: "ResetSynthesizeSpeechConfigs"},
 			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
@@ -1396,12 +1473,15 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "putRedactionConfig", GoMethod: "PutRedactionConfig"},
 			_jsii_.MemberProperty{JsiiProperty: "redactionConfig", GoGetter: "RedactionConfig"},
 			_jsii_.MemberProperty{JsiiProperty: "redactionConfigInput", GoGetter: "RedactionConfigInput"},
+			_jsii_.MemberProperty{JsiiProperty: "requiredRecordingConsent", GoGetter: "RequiredRecordingConsent"},
+			_jsii_.MemberProperty{JsiiProperty: "requiredRecordingConsentInput", GoGetter: "RequiredRecordingConsentInput"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAudioRecordingConfig", GoMethod: "ResetAudioRecordingConfig"},
 			_jsii_.MemberMethod{JsiiMethod: "resetBigqueryExportSettings", GoMethod: "ResetBigqueryExportSettings"},
 			_jsii_.MemberMethod{JsiiMethod: "resetCloudLoggingSettings", GoMethod: "ResetCloudLoggingSettings"},
 			_jsii_.MemberMethod{JsiiMethod: "resetConversationLoggingSettings", GoMethod: "ResetConversationLoggingSettings"},
 			_jsii_.MemberMethod{JsiiMethod: "resetMetricAnalysisSettings", GoMethod: "ResetMetricAnalysisSettings"},
 			_jsii_.MemberMethod{JsiiMethod: "resetRedactionConfig", GoMethod: "ResetRedactionConfig"},
+			_jsii_.MemberMethod{JsiiMethod: "resetRequiredRecordingConsent", GoMethod: "ResetRequiredRecordingConsent"},
 			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
 			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},

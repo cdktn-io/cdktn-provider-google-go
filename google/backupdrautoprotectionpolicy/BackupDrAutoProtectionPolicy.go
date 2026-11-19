@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/backup_dr_auto_protection_policy google_backup_dr_auto_protection_policy}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy google_backup_dr_auto_protection_policy}.
 type BackupDrAutoProtectionPolicy interface {
 	cdktn.TerraformResource
 	AutoProtectionPolicyId() *string
@@ -633,7 +633,7 @@ func (j *jsiiProxy_BackupDrAutoProtectionPolicy) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/backup_dr_auto_protection_policy google_backup_dr_auto_protection_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy google_backup_dr_auto_protection_policy} Resource.
 func NewBackupDrAutoProtectionPolicy(scope constructs.Construct, id *string, config *BackupDrAutoProtectionPolicyConfig) BackupDrAutoProtectionPolicy {
 	_init_.Initialize()
 
@@ -651,7 +651,7 @@ func NewBackupDrAutoProtectionPolicy(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/backup_dr_auto_protection_policy google_backup_dr_auto_protection_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/backup_dr_auto_protection_policy google_backup_dr_auto_protection_policy} Resource.
 func NewBackupDrAutoProtectionPolicy_Override(b BackupDrAutoProtectionPolicy, scope constructs.Construct, id *string, config *BackupDrAutoProtectionPolicyConfig) {
 	_init_.Initialize()
 

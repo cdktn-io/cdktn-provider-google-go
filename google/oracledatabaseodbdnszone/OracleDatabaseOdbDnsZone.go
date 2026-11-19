@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/oracle_database_odb_dns_zone google_oracle_database_odb_dns_zone}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_odb_dns_zone google_oracle_database_odb_dns_zone}.
 type OracleDatabaseOdbDnsZone interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -635,7 +635,7 @@ func (j *jsiiProxy_OracleDatabaseOdbDnsZone) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/oracle_database_odb_dns_zone google_oracle_database_odb_dns_zone} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_odb_dns_zone google_oracle_database_odb_dns_zone} Resource.
 func NewOracleDatabaseOdbDnsZone(scope constructs.Construct, id *string, config *OracleDatabaseOdbDnsZoneConfig) OracleDatabaseOdbDnsZone {
 	_init_.Initialize()
 
@@ -653,7 +653,7 @@ func NewOracleDatabaseOdbDnsZone(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/oracle_database_odb_dns_zone google_oracle_database_odb_dns_zone} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/oracle_database_odb_dns_zone google_oracle_database_odb_dns_zone} Resource.
 func NewOracleDatabaseOdbDnsZone_Override(o OracleDatabaseOdbDnsZone, scope constructs.Construct, id *string, config *OracleDatabaseOdbDnsZoneConfig) {
 	_init_.Initialize()
 

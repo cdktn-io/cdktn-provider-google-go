@@ -135,6 +135,17 @@ func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validatePutNodeS
 	return nil
 }
 
+func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validatePutSandboxesParameters(value *CloudRunV2WorkerPoolTemplateSandboxes) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunV2WorkerPoolTemplateOutputReference) validatePutVolumesParameters(value interface{}) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

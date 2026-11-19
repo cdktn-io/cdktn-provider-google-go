@@ -481,6 +481,14 @@ func (j *jsiiProxy_DiscoveryEngineProjectProvision) validateSetProvisionersParam
 	return nil
 }
 
+func (j *jsiiProxy_DiscoveryEngineProjectProvision) validateSetProvisionIntentParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func validateNewDiscoveryEngineProjectProvisionParameters(scope constructs.Construct, id *string, config *DiscoveryEngineProjectProvisionConfig) error {
 	if scope == nil {
 		return fmt.Errorf("parameter scope is required, but nil was provided")

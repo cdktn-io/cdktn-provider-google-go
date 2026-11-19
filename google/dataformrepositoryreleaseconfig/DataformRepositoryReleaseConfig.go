@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_repository_release_config google_dataform_repository_release_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_repository_release_config google_dataform_repository_release_config}.
 type DataformRepositoryReleaseConfig interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -641,7 +641,7 @@ func (j *jsiiProxy_DataformRepositoryReleaseConfig) TimeZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_repository_release_config google_dataform_repository_release_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_repository_release_config google_dataform_repository_release_config} Resource.
 func NewDataformRepositoryReleaseConfig(scope constructs.Construct, id *string, config *DataformRepositoryReleaseConfigConfig) DataformRepositoryReleaseConfig {
 	_init_.Initialize()
 
@@ -659,7 +659,7 @@ func NewDataformRepositoryReleaseConfig(scope constructs.Construct, id *string, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/dataform_repository_release_config google_dataform_repository_release_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/dataform_repository_release_config google_dataform_repository_release_config} Resource.
 func NewDataformRepositoryReleaseConfig_Override(d DataformRepositoryReleaseConfig, scope constructs.Construct, id *string, config *DataformRepositoryReleaseConfigConfig) {
 	_init_.Initialize()
 

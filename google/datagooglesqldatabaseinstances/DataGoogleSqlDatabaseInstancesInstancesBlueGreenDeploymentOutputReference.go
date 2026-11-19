@@ -31,6 +31,7 @@ type DataGoogleSqlDatabaseInstancesInstancesBlueGreenDeploymentOutputReference i
 	CreationStack() *[]*string
 	DeleteOldSourceOnDestroy() cdktn.IResolvable
 	DeploymentName() *string
+	Description() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DataGoogleSqlDatabaseInstancesInstancesBlueGreenDeployment
@@ -143,6 +144,16 @@ func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesBlueGreenDeploymentOut
 	_jsii_.Get(
 		j,
 		"deploymentName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataGoogleSqlDatabaseInstancesInstancesBlueGreenDeploymentOutputReference) Description() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"description",
 		&returns,
 	)
 	return returns

@@ -79,6 +79,10 @@ func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validateOverrideLogical
 	return nil
 }
 
+func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validatePutResponseTypeParameters(value *IdentityPlatformTenantOauthIdpConfigResponseType) error {
+	return nil
+}
+
 func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) validatePutTimeoutsParameters(value *IdentityPlatformTenantOauthIdpConfigTimeouts) error {
 	return nil
 }

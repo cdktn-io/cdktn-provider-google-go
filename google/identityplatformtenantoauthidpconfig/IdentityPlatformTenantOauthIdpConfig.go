@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config}.
 type IdentityPlatformTenantOauthIdpConfig interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -82,6 +82,8 @@ type IdentityPlatformTenantOauthIdpConfig interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	ResponseType() IdentityPlatformTenantOauthIdpConfigResponseTypeOutputReference
+	ResponseTypeInput() *IdentityPlatformTenantOauthIdpConfigResponseType
 	Tenant() *string
 	SetTenant(val *string)
 	TenantInput() *string
@@ -172,6 +174,7 @@ type IdentityPlatformTenantOauthIdpConfig interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutResponseType(value *IdentityPlatformTenantOauthIdpConfigResponseType)
 	PutTimeouts(value *IdentityPlatformTenantOauthIdpConfigTimeouts)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
@@ -194,6 +197,7 @@ type IdentityPlatformTenantOauthIdpConfig interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProject()
+	ResetResponseType()
 	ResetTimeouts()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -532,6 +536,26 @@ func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) RawOverrides() interfac
 	return returns
 }
 
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResponseType() IdentityPlatformTenantOauthIdpConfigResponseTypeOutputReference {
+	var returns IdentityPlatformTenantOauthIdpConfigResponseTypeOutputReference
+	_jsii_.Get(
+		j,
+		"responseType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResponseTypeInput() *IdentityPlatformTenantOauthIdpConfigResponseType {
+	var returns *IdentityPlatformTenantOauthIdpConfigResponseType
+	_jsii_.Get(
+		j,
+		"responseTypeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) Tenant() *string {
 	var returns *string
 	_jsii_.Get(
@@ -603,7 +627,7 @@ func (j *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) TimeoutsInput() interfa
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
 func NewIdentityPlatformTenantOauthIdpConfig(scope constructs.Construct, id *string, config *IdentityPlatformTenantOauthIdpConfigConfig) IdentityPlatformTenantOauthIdpConfig {
 	_init_.Initialize()
 
@@ -621,7 +645,7 @@ func NewIdentityPlatformTenantOauthIdpConfig(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_tenant_oauth_idp_config google_identity_platform_tenant_oauth_idp_config} Resource.
 func NewIdentityPlatformTenantOauthIdpConfig_Override(i IdentityPlatformTenantOauthIdpConfig, scope constructs.Construct, id *string, config *IdentityPlatformTenantOauthIdpConfigConfig) {
 	_init_.Initialize()
 
@@ -1179,6 +1203,17 @@ func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) OverrideLogicalId(newLo
 	)
 }
 
+func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) PutResponseType(value *IdentityPlatformTenantOauthIdpConfigResponseType) {
+	if err := i.validatePutResponseTypeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		i,
+		"putResponseType",
+		[]interface{}{value},
+	)
+}
+
 func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) PutTimeouts(value *IdentityPlatformTenantOauthIdpConfigTimeouts) {
 	if err := i.validatePutTimeoutsParameters(value); err != nil {
 		panic(err)
@@ -1245,6 +1280,14 @@ func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResetProject() {
 	_jsii_.InvokeVoid(
 		i,
 		"resetProject",
+		nil, // no parameters
+	)
+}
+
+func (i *jsiiProxy_IdentityPlatformTenantOauthIdpConfig) ResetResponseType() {
+	_jsii_.InvokeVoid(
+		i,
+		"resetResponseType",
 		nil, // no parameters
 	)
 }

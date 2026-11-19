@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/managed_kafka_acl_binding google_managed_kafka_acl_binding}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/managed_kafka_acl_binding google_managed_kafka_acl_binding}.
 type ManagedKafkaAclBinding interface {
 	cdktn.TerraformResource
 	AclId() *string
@@ -603,7 +603,7 @@ func (j *jsiiProxy_ManagedKafkaAclBinding) TimeoutsInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/managed_kafka_acl_binding google_managed_kafka_acl_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/managed_kafka_acl_binding google_managed_kafka_acl_binding} Resource.
 func NewManagedKafkaAclBinding(scope constructs.Construct, id *string, config *ManagedKafkaAclBindingConfig) ManagedKafkaAclBinding {
 	_init_.Initialize()
 
@@ -621,7 +621,7 @@ func NewManagedKafkaAclBinding(scope constructs.Construct, id *string, config *M
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs/resources/managed_kafka_acl_binding google_managed_kafka_acl_binding} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/managed_kafka_acl_binding google_managed_kafka_acl_binding} Resource.
 func NewManagedKafkaAclBinding_Override(m ManagedKafkaAclBinding, scope constructs.Construct, id *string, config *ManagedKafkaAclBindingConfig) {
 	_init_.Initialize()
 

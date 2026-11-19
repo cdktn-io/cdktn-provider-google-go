@@ -103,6 +103,10 @@ func (j *jsiiProxy_CloudRunV2InstanceContainersOutputReference) validateSetNameP
 	return nil
 }
 
+func (j *jsiiProxy_CloudRunV2InstanceContainersOutputReference) validateSetSandboxLauncherParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_CloudRunV2InstanceContainersOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

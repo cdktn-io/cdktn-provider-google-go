@@ -143,6 +143,10 @@ func (j *jsiiProxy_DiscoveryEngineProjectProvision) validateSetProvisionersParam
 	return nil
 }
 
+func (j *jsiiProxy_DiscoveryEngineProjectProvision) validateSetProvisionIntentParameters(val *string) error {
+	return nil
+}
+
 func validateNewDiscoveryEngineProjectProvisionParameters(scope constructs.Construct, id *string, config *DiscoveryEngineProjectProvisionConfig) error {
 	return nil
 }

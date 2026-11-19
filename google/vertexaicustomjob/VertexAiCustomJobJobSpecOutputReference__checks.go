@@ -270,6 +270,22 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetEnableWeb
 	return nil
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetExperimentParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetExperimentRunParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetInternalValueParameters(val *VertexAiCustomJobJobSpec) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err
@@ -278,7 +294,31 @@ func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetInternalV
 	return nil
 }
 
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetModelsParameters(val *[]*string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetNetworkParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetPersistentResourceIdParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiCustomJobJobSpecOutputReference) validateSetProtectedArtifactLocationIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

@@ -13,7 +13,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs google}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs google}.
 type GoogleProvider interface {
 	cdktn.TerraformProvider
 	AccessApprovalCustomEndpoint() *string
@@ -275,6 +275,9 @@ type GoogleProvider interface {
 	DeploymentManagerCustomEndpoint() *string
 	SetDeploymentManagerCustomEndpoint(val *string)
 	DeploymentManagerCustomEndpointInput() *string
+	DesignCenterCustomEndpoint() *string
+	SetDesignCenterCustomEndpoint(val *string)
+	DesignCenterCustomEndpointInput() *string
 	DeveloperConnectCustomEndpoint() *string
 	SetDeveloperConnectCustomEndpoint(val *string)
 	DeveloperConnectCustomEndpointInput() *string
@@ -539,6 +542,9 @@ type GoogleProvider interface {
 	ResourceManagerV3CustomEndpoint() *string
 	SetResourceManagerV3CustomEndpoint(val *string)
 	ResourceManagerV3CustomEndpointInput() *string
+	SaasRuntimeCustomEndpoint() *string
+	SetSaasRuntimeCustomEndpoint(val *string)
+	SaasRuntimeCustomEndpointInput() *string
 	Scopes() *[]*string
 	SetScopes(val *[]*string)
 	ScopesInput() *[]*string
@@ -759,6 +765,7 @@ type GoogleProvider interface {
 	ResetDefaultLabels()
 	ResetDeletionPolicy()
 	ResetDeploymentManagerCustomEndpoint()
+	ResetDesignCenterCustomEndpoint()
 	ResetDeveloperConnectCustomEndpoint()
 	ResetDialogflowCustomEndpoint()
 	ResetDialogflowCxCustomEndpoint()
@@ -846,6 +853,7 @@ type GoogleProvider interface {
 	ResetResourceManager3CustomEndpoint()
 	ResetResourceManagerCustomEndpoint()
 	ResetResourceManagerV3CustomEndpoint()
+	ResetSaasRuntimeCustomEndpoint()
 	ResetScopes()
 	ResetSecretManagerCustomEndpoint()
 	ResetSecretManagerRegionalCustomEndpoint()
@@ -2630,6 +2638,26 @@ func (j *jsiiProxy_GoogleProvider) DeploymentManagerCustomEndpointInput() *strin
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) DesignCenterCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"designCenterCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) DesignCenterCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"designCenterCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) DeveloperConnectCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -4370,6 +4398,26 @@ func (j *jsiiProxy_GoogleProvider) ResourceManagerV3CustomEndpointInput() *strin
 	return returns
 }
 
+func (j *jsiiProxy_GoogleProvider) SaasRuntimeCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"saasRuntimeCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GoogleProvider) SaasRuntimeCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"saasRuntimeCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_GoogleProvider) Scopes() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -5141,7 +5189,7 @@ func (j *jsiiProxy_GoogleProvider) ZoneInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs google} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs google} Resource.
 func NewGoogleProvider(scope constructs.Construct, id *string, config *GoogleProviderConfig) GoogleProvider {
 	_init_.Initialize()
 
@@ -5159,7 +5207,7 @@ func NewGoogleProvider(scope constructs.Construct, id *string, config *GooglePro
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.11.0/docs google} Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs google} Resource.
 func NewGoogleProvider_Override(g GoogleProvider, scope constructs.Construct, id *string, config *GoogleProviderConfig) {
 	_init_.Initialize()
 
@@ -5856,6 +5904,14 @@ func (j *jsiiProxy_GoogleProvider)SetDeploymentManagerCustomEndpoint(val *string
 	)
 }
 
+func (j *jsiiProxy_GoogleProvider)SetDesignCenterCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"designCenterCustomEndpoint",
+		val,
+	)
+}
+
 func (j *jsiiProxy_GoogleProvider)SetDeveloperConnectCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
@@ -6533,6 +6589,14 @@ func (j *jsiiProxy_GoogleProvider)SetResourceManagerV3CustomEndpoint(val *string
 	_jsii_.Set(
 		j,
 		"resourceManagerV3CustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_GoogleProvider)SetSaasRuntimeCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"saasRuntimeCustomEndpoint",
 		val,
 	)
 }
@@ -7652,6 +7716,14 @@ func (g *jsiiProxy_GoogleProvider) ResetDeploymentManagerCustomEndpoint() {
 	)
 }
 
+func (g *jsiiProxy_GoogleProvider) ResetDesignCenterCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetDesignCenterCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (g *jsiiProxy_GoogleProvider) ResetDeveloperConnectCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
@@ -8328,6 +8400,14 @@ func (g *jsiiProxy_GoogleProvider) ResetResourceManagerV3CustomEndpoint() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetResourceManagerV3CustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GoogleProvider) ResetSaasRuntimeCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetSaasRuntimeCustomEndpoint",
 		nil, // no parameters
 	)
 }
