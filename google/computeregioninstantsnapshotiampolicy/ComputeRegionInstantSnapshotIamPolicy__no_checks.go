@@ -7,6 +7,10 @@ package computeregioninstantsnapshotiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionInstantSnapshotIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionInstantSnapshotIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionInstantSnapshotIamPolicy) validateGetStringMapAt
 }
 
 func (c *jsiiProxy_ComputeRegionInstantSnapshotIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionInstantSnapshotIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

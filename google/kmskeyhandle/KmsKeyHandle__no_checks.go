@@ -7,6 +7,10 @@ package kmskeyhandle
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KmsKeyHandle) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KmsKeyHandle) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KmsKeyHandle) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (k *jsiiProxy_KmsKeyHandle) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KmsKeyHandle) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

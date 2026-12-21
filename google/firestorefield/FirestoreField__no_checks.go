@@ -7,6 +7,10 @@ package firestorefield
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirestoreField) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirestoreField) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirestoreField) validateGetStringMapAttributeParameters(terra
 }
 
 func (f *jsiiProxy_FirestoreField) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirestoreField) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

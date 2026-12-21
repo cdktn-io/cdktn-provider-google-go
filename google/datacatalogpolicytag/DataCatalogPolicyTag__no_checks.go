@@ -7,6 +7,10 @@ package datacatalogpolicytag
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataCatalogPolicyTag) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataCatalogPolicyTag) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataCatalogPolicyTag) validateGetStringMapAttributeParameters
 }
 
 func (d *jsiiProxy_DataCatalogPolicyTag) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataCatalogPolicyTag) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

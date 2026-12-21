@@ -7,6 +7,10 @@ package securesourcemanagerhook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecureSourceManagerHook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecureSourceManagerHook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecureSourceManagerHook) validateGetStringMapAttributeParamet
 }
 
 func (s *jsiiProxy_SecureSourceManagerHook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecureSourceManagerHook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

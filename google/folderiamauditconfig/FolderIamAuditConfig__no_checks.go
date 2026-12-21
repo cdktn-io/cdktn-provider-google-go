@@ -7,6 +7,10 @@ package folderiamauditconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FolderIamAuditConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FolderIamAuditConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FolderIamAuditConfig) validateGetStringMapAttributeParameters
 }
 
 func (f *jsiiProxy_FolderIamAuditConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FolderIamAuditConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

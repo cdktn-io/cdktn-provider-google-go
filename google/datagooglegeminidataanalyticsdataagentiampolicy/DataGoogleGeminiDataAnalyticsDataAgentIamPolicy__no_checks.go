@@ -7,6 +7,10 @@ package datagooglegeminidataanalyticsdataagentiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleGeminiDataAnalyticsDataAgentIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleGeminiDataAnalyticsDataAgentIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleGeminiDataAnalyticsDataAgentIamPolicy) validateGetS
 }
 
 func (d *jsiiProxy_DataGoogleGeminiDataAnalyticsDataAgentIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleGeminiDataAnalyticsDataAgentIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

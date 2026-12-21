@@ -7,6 +7,10 @@ package datastreamconnectionprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatastreamConnectionProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatastreamConnectionProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatastreamConnectionProfile) validateGetStringMapAttributePar
 }
 
 func (d *jsiiProxy_DatastreamConnectionProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatastreamConnectionProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package osconfigpatchdeployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OsConfigPatchDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OsConfigPatchDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OsConfigPatchDeployment) validateGetStringMapAttributeParamet
 }
 
 func (o *jsiiProxy_OsConfigPatchDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OsConfigPatchDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

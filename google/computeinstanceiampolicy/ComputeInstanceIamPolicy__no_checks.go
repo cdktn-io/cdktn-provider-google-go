@@ -7,6 +7,10 @@ package computeinstanceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeInstanceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInstanceIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeInstanceIamPolicy) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_ComputeInstanceIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeInstanceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

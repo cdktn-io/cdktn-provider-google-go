@@ -7,6 +7,10 @@ package assuredworkloadsworkload
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AssuredWorkloadsWorkload) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AssuredWorkloadsWorkload) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AssuredWorkloadsWorkload) validateGetStringMapAttributeParame
 }
 
 func (a *jsiiProxy_AssuredWorkloadsWorkload) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AssuredWorkloadsWorkload) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

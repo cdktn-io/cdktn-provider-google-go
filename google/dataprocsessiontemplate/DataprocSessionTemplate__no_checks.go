@@ -7,6 +7,10 @@ package dataprocsessiontemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocSessionTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocSessionTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocSessionTemplate) validateGetStringMapAttributeParamet
 }
 
 func (d *jsiiProxy_DataprocSessionTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocSessionTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

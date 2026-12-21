@@ -7,6 +7,10 @@ package datagoogledataprocmetastoretableiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleDataprocMetastoreTableIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleDataprocMetastoreTableIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleDataprocMetastoreTableIamPolicy) validateGetStringA
 }
 
 func (d *jsiiProxy_DataGoogleDataprocMetastoreTableIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleDataprocMetastoreTableIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagoogleoracledatabaseautonomousdatabase
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleOracleDatabaseAutonomousDatabase) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleOracleDatabaseAutonomousDatabase) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleOracleDatabaseAutonomousDatabase) validateGetString
 }
 
 func (d *jsiiProxy_DataGoogleOracleDatabaseAutonomousDatabase) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleOracleDatabaseAutonomousDatabase) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

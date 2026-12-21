@@ -7,6 +7,10 @@ package datagooglesecretmanagersecretiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleSecretManagerSecretIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleSecretManagerSecretIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleSecretManagerSecretIamPolicy) validateGetStringAttr
 }
 
 func (d *jsiiProxy_DataGoogleSecretManagerSecretIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleSecretManagerSecretIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

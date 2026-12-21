@@ -7,6 +7,10 @@ package networkconnectivityspoke
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectivitySpoke) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivitySpoke) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectivitySpoke) validateGetStringMapAttributeParame
 }
 
 func (n *jsiiProxy_NetworkConnectivitySpoke) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectivitySpoke) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

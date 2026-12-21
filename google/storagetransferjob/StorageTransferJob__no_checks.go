@@ -7,6 +7,10 @@ package storagetransferjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageTransferJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageTransferJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageTransferJob) validateGetStringMapAttributeParameters(t
 }
 
 func (s *jsiiProxy_StorageTransferJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageTransferJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

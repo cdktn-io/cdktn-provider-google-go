@@ -7,6 +7,10 @@ package computeprojectdefaultnetworktier
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeProjectDefaultNetworkTier) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeProjectDefaultNetworkTier) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeProjectDefaultNetworkTier) validateGetStringMapAttribu
 }
 
 func (c *jsiiProxy_ComputeProjectDefaultNetworkTier) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeProjectDefaultNetworkTier) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

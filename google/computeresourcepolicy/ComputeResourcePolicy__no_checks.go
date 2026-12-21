@@ -7,6 +7,10 @@ package computeresourcepolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeResourcePolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeResourcePolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeResourcePolicy) validateGetStringMapAttributeParameter
 }
 
 func (c *jsiiProxy_ComputeResourcePolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeResourcePolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

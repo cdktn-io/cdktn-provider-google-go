@@ -7,6 +7,10 @@ package identityplatformoauthidpconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IdentityPlatformOauthIdpConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IdentityPlatformOauthIdpConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IdentityPlatformOauthIdpConfig) validateGetStringMapAttribute
 }
 
 func (i *jsiiProxy_IdentityPlatformOauthIdpConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IdentityPlatformOauthIdpConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

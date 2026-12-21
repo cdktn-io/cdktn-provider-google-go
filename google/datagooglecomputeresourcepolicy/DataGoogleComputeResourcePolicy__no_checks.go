@@ -7,6 +7,10 @@ package datagooglecomputeresourcepolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeResourcePolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeResourcePolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeResourcePolicy) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataGoogleComputeResourcePolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeResourcePolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

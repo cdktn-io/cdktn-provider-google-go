@@ -7,6 +7,10 @@ package iapwebforwardingruleserviceiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapWebForwardingRuleServiceIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapWebForwardingRuleServiceIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapWebForwardingRuleServiceIamBinding) validateGetStringMapAt
 }
 
 func (i *jsiiProxy_IapWebForwardingRuleServiceIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapWebForwardingRuleServiceIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

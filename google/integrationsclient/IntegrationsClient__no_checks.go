@@ -7,6 +7,10 @@ package integrationsclient
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationsClient) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationsClient) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationsClient) validateGetStringMapAttributeParameters(t
 }
 
 func (i *jsiiProxy_IntegrationsClient) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationsClient) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

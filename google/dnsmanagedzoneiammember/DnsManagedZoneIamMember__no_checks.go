@@ -7,6 +7,10 @@ package dnsmanagedzoneiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DnsManagedZoneIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DnsManagedZoneIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DnsManagedZoneIamMember) validateGetStringMapAttributeParamet
 }
 
 func (d *jsiiProxy_DnsManagedZoneIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DnsManagedZoneIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

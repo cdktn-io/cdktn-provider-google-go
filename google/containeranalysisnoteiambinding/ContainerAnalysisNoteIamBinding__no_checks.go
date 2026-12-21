@@ -7,6 +7,10 @@ package containeranalysisnoteiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAnalysisNoteIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAnalysisNoteIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAnalysisNoteIamBinding) validateGetStringMapAttribut
 }
 
 func (c *jsiiProxy_ContainerAnalysisNoteIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAnalysisNoteIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

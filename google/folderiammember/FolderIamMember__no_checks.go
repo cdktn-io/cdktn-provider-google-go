@@ -7,6 +7,10 @@ package folderiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FolderIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FolderIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FolderIamMember) validateGetStringMapAttributeParameters(terr
 }
 
 func (f *jsiiProxy_FolderIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FolderIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

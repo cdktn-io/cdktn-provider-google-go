@@ -7,6 +7,10 @@ package cloudrunserviceiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudRunServiceIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunServiceIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudRunServiceIamMember) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_CloudRunServiceIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunServiceIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

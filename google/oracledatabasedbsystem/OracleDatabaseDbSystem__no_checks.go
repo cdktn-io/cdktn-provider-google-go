@@ -7,6 +7,10 @@ package oracledatabasedbsystem
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleDatabaseDbSystem) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleDatabaseDbSystem) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleDatabaseDbSystem) validateGetStringMapAttributeParamete
 }
 
 func (o *jsiiProxy_OracleDatabaseDbSystem) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleDatabaseDbSystem) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

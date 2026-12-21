@@ -7,6 +7,10 @@ package kmssecretciphertext
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KmsSecretCiphertext) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KmsSecretCiphertext) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KmsSecretCiphertext) validateGetStringMapAttributeParameters(
 }
 
 func (k *jsiiProxy_KmsSecretCiphertext) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KmsSecretCiphertext) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

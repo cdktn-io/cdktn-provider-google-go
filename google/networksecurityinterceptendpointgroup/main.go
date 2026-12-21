@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.networkSecurityInterceptEndpointGroup.NetworkSecurityInterceptEndpointGroup",
 		reflect.TypeOf((*NetworkSecurityInterceptEndpointGroup)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "associations", GoGetter: "Associations"},
@@ -45,6 +46,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "interceptDeploymentGroup", GoGetter: "InterceptDeploymentGroup"},
 			_jsii_.MemberProperty{JsiiProperty: "interceptDeploymentGroupInput", GoGetter: "InterceptDeploymentGroupInput"},
 			_jsii_.MemberProperty{JsiiProperty: "interceptEndpointGroupId", GoGetter: "InterceptEndpointGroupId"},

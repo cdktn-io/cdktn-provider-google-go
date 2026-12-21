@@ -7,6 +7,10 @@ package loggingorganizationbucketconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingOrganizationBucketConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingOrganizationBucketConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingOrganizationBucketConfig) validateGetStringMapAttribut
 }
 
 func (l *jsiiProxy_LoggingOrganizationBucketConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingOrganizationBucketConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

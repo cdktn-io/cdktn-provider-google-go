@@ -7,6 +7,10 @@ package computeimage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeImage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeImage) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeImage) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (c *jsiiProxy_ComputeImage) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeImage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

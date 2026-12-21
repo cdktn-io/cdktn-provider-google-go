@@ -7,6 +7,10 @@ package datagoogleoracledatabasecloudvmcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) validateGetStringAttr
 }
 
 func (d *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleOracleDatabaseCloudVmCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

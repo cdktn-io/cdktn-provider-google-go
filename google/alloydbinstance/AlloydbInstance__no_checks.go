@@ -7,6 +7,10 @@ package alloydbinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AlloydbInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AlloydbInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AlloydbInstance) validateGetStringMapAttributeParameters(terr
 }
 
 func (a *jsiiProxy_AlloydbInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AlloydbInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package pubsubtopic
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PubsubTopic) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PubsubTopic) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PubsubTopic) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (p *jsiiProxy_PubsubTopic) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PubsubTopic) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

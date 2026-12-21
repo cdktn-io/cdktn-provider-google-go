@@ -7,6 +7,10 @@ package folderorganizationpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FolderOrganizationPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FolderOrganizationPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FolderOrganizationPolicy) validateGetStringMapAttributeParame
 }
 
 func (f *jsiiProxy_FolderOrganizationPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FolderOrganizationPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

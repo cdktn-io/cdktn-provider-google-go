@@ -7,6 +7,10 @@ package osconfigv2policyorchestrator
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OsConfigV2PolicyOrchestrator) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OsConfigV2PolicyOrchestrator) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OsConfigV2PolicyOrchestrator) validateGetStringMapAttributePa
 }
 
 func (o *jsiiProxy_OsConfigV2PolicyOrchestrator) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OsConfigV2PolicyOrchestrator) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

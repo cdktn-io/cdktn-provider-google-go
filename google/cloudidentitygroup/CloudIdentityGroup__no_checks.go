@@ -7,6 +7,10 @@ package cloudidentitygroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudIdentityGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudIdentityGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudIdentityGroup) validateGetStringMapAttributeParameters(t
 }
 
 func (c *jsiiProxy_CloudIdentityGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudIdentityGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

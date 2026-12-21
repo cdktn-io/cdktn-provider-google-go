@@ -7,6 +7,10 @@ package backupdrbackupplanassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BackupDrBackupPlanAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BackupDrBackupPlanAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BackupDrBackupPlanAssociation) validateGetStringMapAttributeP
 }
 
 func (b *jsiiProxy_BackupDrBackupPlanAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BackupDrBackupPlanAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

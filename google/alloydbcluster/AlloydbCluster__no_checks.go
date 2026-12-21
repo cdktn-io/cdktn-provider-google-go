@@ -7,6 +7,10 @@ package alloydbcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AlloydbCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AlloydbCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AlloydbCluster) validateGetStringMapAttributeParameters(terra
 }
 
 func (a *jsiiProxy_AlloydbCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AlloydbCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

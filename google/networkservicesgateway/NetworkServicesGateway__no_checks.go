@@ -7,6 +7,10 @@ package networkservicesgateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesGateway) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesGateway) validateGetStringMapAttributeParamete
 }
 
 func (n *jsiiProxy_NetworkServicesGateway) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

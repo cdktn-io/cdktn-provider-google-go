@@ -7,6 +7,10 @@ package datagooglestoragemanagedfolderiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleStorageManagedFolderIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleStorageManagedFolderIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleStorageManagedFolderIamPolicy) validateGetStringAtt
 }
 
 func (d *jsiiProxy_DataGoogleStorageManagedFolderIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleStorageManagedFolderIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

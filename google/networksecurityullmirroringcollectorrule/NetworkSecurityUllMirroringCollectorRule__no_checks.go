@@ -7,6 +7,10 @@ package networksecurityullmirroringcollectorrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityUllMirroringCollectorRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityUllMirroringCollectorRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityUllMirroringCollectorRule) validateGetStringMa
 }
 
 func (n *jsiiProxy_NetworkSecurityUllMirroringCollectorRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityUllMirroringCollectorRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

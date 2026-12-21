@@ -7,6 +7,10 @@ package containerazurenodepool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAzureNodePool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAzureNodePool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAzureNodePool) validateGetStringMapAttributeParamete
 }
 
 func (c *jsiiProxy_ContainerAzureNodePool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAzureNodePool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

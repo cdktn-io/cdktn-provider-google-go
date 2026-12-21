@@ -7,6 +7,10 @@ package datacatalogtaxonomyiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataCatalogTaxonomyIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataCatalogTaxonomyIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataCatalogTaxonomyIamMember) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DataCatalogTaxonomyIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataCatalogTaxonomyIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

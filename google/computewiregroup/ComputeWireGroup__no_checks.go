@@ -7,6 +7,10 @@ package computewiregroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeWireGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeWireGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeWireGroup) validateGetStringMapAttributeParameters(ter
 }
 
 func (c *jsiiProxy_ComputeWireGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeWireGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

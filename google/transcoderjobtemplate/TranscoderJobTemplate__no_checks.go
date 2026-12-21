@@ -7,6 +7,10 @@ package transcoderjobtemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TranscoderJobTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TranscoderJobTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TranscoderJobTemplate) validateGetStringMapAttributeParameter
 }
 
 func (t *jsiiProxy_TranscoderJobTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TranscoderJobTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

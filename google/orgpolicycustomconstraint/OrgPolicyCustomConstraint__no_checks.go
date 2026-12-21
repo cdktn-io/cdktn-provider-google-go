@@ -7,6 +7,10 @@ package orgpolicycustomconstraint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OrgPolicyCustomConstraint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OrgPolicyCustomConstraint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OrgPolicyCustomConstraint) validateGetStringMapAttributeParam
 }
 
 func (o *jsiiProxy_OrgPolicyCustomConstraint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OrgPolicyCustomConstraint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagoogleartifactregistrypackages
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleArtifactRegistryPackages) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleArtifactRegistryPackages) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleArtifactRegistryPackages) validateGetStringAttribut
 }
 
 func (d *jsiiProxy_DataGoogleArtifactRegistryPackages) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleArtifactRegistryPackages) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package computeregioninstancetemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionInstanceTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionInstanceTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionInstanceTemplate) validateGetStringMapAttributeP
 }
 
 func (c *jsiiProxy_ComputeRegionInstanceTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionInstanceTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

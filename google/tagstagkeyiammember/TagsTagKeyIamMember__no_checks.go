@@ -7,6 +7,10 @@ package tagstagkeyiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TagsTagKeyIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TagsTagKeyIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TagsTagKeyIamMember) validateGetStringMapAttributeParameters(
 }
 
 func (t *jsiiProxy_TagsTagKeyIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TagsTagKeyIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

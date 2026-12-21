@@ -7,6 +7,10 @@ package dataplexglossaryterm
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataplexGlossaryTerm) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataplexGlossaryTerm) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataplexGlossaryTerm) validateGetStringMapAttributeParameters
 }
 
 func (d *jsiiProxy_DataplexGlossaryTerm) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataplexGlossaryTerm) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

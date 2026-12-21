@@ -7,6 +7,10 @@ package datagooglednsmanagedzoneiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleDnsManagedZoneIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleDnsManagedZoneIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleDnsManagedZoneIamPolicy) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataGoogleDnsManagedZoneIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleDnsManagedZoneIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

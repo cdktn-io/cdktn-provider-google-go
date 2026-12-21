@@ -7,6 +7,10 @@ package computeautoscaler
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeAutoscaler) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeAutoscaler) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeAutoscaler) validateGetStringMapAttributeParameters(te
 }
 
 func (c *jsiiProxy_ComputeAutoscaler) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeAutoscaler) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

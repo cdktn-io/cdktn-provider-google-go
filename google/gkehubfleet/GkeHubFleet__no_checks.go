@@ -7,6 +7,10 @@ package gkehubfleet
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GkeHubFleet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GkeHubFleet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GkeHubFleet) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (g *jsiiProxy_GkeHubFleet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GkeHubFleet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

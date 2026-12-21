@@ -7,6 +7,10 @@ package computevpntunnel
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeVpnTunnel) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeVpnTunnel) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeVpnTunnel) validateGetStringMapAttributeParameters(ter
 }
 
 func (c *jsiiProxy_ComputeVpnTunnel) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeVpnTunnel) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

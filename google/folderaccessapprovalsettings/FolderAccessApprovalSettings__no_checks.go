@@ -7,6 +7,10 @@ package folderaccessapprovalsettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FolderAccessApprovalSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FolderAccessApprovalSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FolderAccessApprovalSettings) validateGetStringMapAttributePa
 }
 
 func (f *jsiiProxy_FolderAccessApprovalSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FolderAccessApprovalSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package contactcenterinsightsencryptionspec
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContactCenterInsightsEncryptionSpec) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContactCenterInsightsEncryptionSpec) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContactCenterInsightsEncryptionSpec) validateGetStringMapAttr
 }
 
 func (c *jsiiProxy_ContactCenterInsightsEncryptionSpec) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContactCenterInsightsEncryptionSpec) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

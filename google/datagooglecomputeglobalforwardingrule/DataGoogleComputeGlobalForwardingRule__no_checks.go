@@ -7,6 +7,10 @@ package datagooglecomputeglobalforwardingrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeGlobalForwardingRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeGlobalForwardingRule) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeGlobalForwardingRule) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataGoogleComputeGlobalForwardingRule) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeGlobalForwardingRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

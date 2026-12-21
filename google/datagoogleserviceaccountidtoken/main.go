@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.dataGoogleServiceAccountIdToken.DataGoogleServiceAccountIdToken",
 		reflect.TypeOf((*DataGoogleServiceAccountIdToken)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
 			_jsii_.MemberProperty{JsiiProperty: "constructNodeMetadata", GoGetter: "ConstructNodeMetadata"},
@@ -38,6 +39,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "idToken", GoGetter: "IdToken"},
 			_jsii_.MemberProperty{JsiiProperty: "includeEmail", GoGetter: "IncludeEmail"},
 			_jsii_.MemberProperty{JsiiProperty: "includeEmailInput", GoGetter: "IncludeEmailInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},

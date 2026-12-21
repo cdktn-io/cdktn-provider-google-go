@@ -7,6 +7,10 @@ package blockchainnodeengineblockchainnodes
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BlockchainNodeEngineBlockchainNodes) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BlockchainNodeEngineBlockchainNodes) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BlockchainNodeEngineBlockchainNodes) validateGetStringMapAttr
 }
 
 func (b *jsiiProxy_BlockchainNodeEngineBlockchainNodes) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BlockchainNodeEngineBlockchainNodes) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

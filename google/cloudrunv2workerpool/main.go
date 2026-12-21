@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.cloudRunV2WorkerPool.CloudRunV2WorkerPool",
 		reflect.TypeOf((*CloudRunV2WorkerPool)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "annotations", GoGetter: "Annotations"},
@@ -60,6 +61,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "instanceSplits", GoGetter: "InstanceSplits"},
 			_jsii_.MemberProperty{JsiiProperty: "instanceSplitsInput", GoGetter: "InstanceSplitsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "instanceSplitStatuses", GoGetter: "InstanceSplitStatuses"},

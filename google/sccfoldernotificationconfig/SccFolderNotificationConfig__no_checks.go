@@ -7,6 +7,10 @@ package sccfoldernotificationconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccFolderNotificationConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccFolderNotificationConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccFolderNotificationConfig) validateGetStringMapAttributePar
 }
 
 func (s *jsiiProxy_SccFolderNotificationConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccFolderNotificationConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

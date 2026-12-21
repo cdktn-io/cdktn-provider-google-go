@@ -7,6 +7,10 @@ package servicedirectorynamespaceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceDirectoryNamespaceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceDirectoryNamespaceIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceDirectoryNamespaceIamPolicy) validateGetStringMapAttri
 }
 
 func (s *jsiiProxy_ServiceDirectoryNamespaceIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceDirectoryNamespaceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

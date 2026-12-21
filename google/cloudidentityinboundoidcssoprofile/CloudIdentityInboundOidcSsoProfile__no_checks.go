@@ -7,6 +7,10 @@ package cloudidentityinboundoidcssoprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudIdentityInboundOidcSsoProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudIdentityInboundOidcSsoProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudIdentityInboundOidcSsoProfile) validateGetStringMapAttri
 }
 
 func (c *jsiiProxy_CloudIdentityInboundOidcSsoProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudIdentityInboundOidcSsoProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

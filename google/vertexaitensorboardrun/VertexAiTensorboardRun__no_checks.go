@@ -7,6 +7,10 @@ package vertexaitensorboardrun
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiTensorboardRun) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiTensorboardRun) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiTensorboardRun) validateGetStringMapAttributeParamete
 }
 
 func (v *jsiiProxy_VertexAiTensorboardRun) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiTensorboardRun) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

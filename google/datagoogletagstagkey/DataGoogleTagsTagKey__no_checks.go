@@ -7,6 +7,10 @@ package datagoogletagstagkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleTagsTagKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleTagsTagKey) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleTagsTagKey) validateGetStringAttributeParameters(te
 }
 
 func (d *jsiiProxy_DataGoogleTagsTagKey) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleTagsTagKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

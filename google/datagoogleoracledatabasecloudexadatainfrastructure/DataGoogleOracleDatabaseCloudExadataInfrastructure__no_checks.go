@@ -7,6 +7,10 @@ package datagoogleoracledatabasecloudexadatainfrastructure
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleOracleDatabaseCloudExadataInfrastructure) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleOracleDatabaseCloudExadataInfrastructure) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleOracleDatabaseCloudExadataInfrastructure) validateG
 }
 
 func (d *jsiiProxy_DataGoogleOracleDatabaseCloudExadataInfrastructure) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleOracleDatabaseCloudExadataInfrastructure) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

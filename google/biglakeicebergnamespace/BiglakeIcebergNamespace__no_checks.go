@@ -7,6 +7,10 @@ package biglakeicebergnamespace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeIcebergNamespace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeIcebergNamespace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeIcebergNamespace) validateGetStringMapAttributeParamet
 }
 
 func (b *jsiiProxy_BiglakeIcebergNamespace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeIcebergNamespace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

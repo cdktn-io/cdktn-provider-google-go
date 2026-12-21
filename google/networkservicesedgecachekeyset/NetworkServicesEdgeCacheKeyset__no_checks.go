@@ -7,6 +7,10 @@ package networkservicesedgecachekeyset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesEdgeCacheKeyset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesEdgeCacheKeyset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesEdgeCacheKeyset) validateGetStringMapAttribute
 }
 
 func (n *jsiiProxy_NetworkServicesEdgeCacheKeyset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesEdgeCacheKeyset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

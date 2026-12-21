@@ -7,6 +7,10 @@ package workstationsworkstationconfigiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkstationsWorkstationConfigIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkstationsWorkstationConfigIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkstationsWorkstationConfigIamPolicy) validateGetStringMapA
 }
 
 func (w *jsiiProxy_WorkstationsWorkstationConfigIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkstationsWorkstationConfigIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

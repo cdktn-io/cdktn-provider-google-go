@@ -7,6 +7,10 @@ package datagooglebigquerydataset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleBigqueryDataset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleBigqueryDataset) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleBigqueryDataset) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataGoogleBigqueryDataset) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleBigqueryDataset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

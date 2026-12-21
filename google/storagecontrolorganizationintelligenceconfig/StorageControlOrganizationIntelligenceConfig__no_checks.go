@@ -7,6 +7,10 @@ package storagecontrolorganizationintelligenceconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageControlOrganizationIntelligenceConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageControlOrganizationIntelligenceConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageControlOrganizationIntelligenceConfig) validateGetStri
 }
 
 func (s *jsiiProxy_StorageControlOrganizationIntelligenceConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageControlOrganizationIntelligenceConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

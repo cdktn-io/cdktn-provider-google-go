@@ -7,6 +7,10 @@ package cloudrundomainmapping
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudRunDomainMapping) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunDomainMapping) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudRunDomainMapping) validateGetStringMapAttributeParameter
 }
 
 func (c *jsiiProxy_CloudRunDomainMapping) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunDomainMapping) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

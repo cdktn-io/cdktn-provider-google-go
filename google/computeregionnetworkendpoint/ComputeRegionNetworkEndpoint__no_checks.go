@@ -7,6 +7,10 @@ package computeregionnetworkendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionNetworkEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionNetworkEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionNetworkEndpoint) validateGetStringMapAttributePa
 }
 
 func (c *jsiiProxy_ComputeRegionNetworkEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionNetworkEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

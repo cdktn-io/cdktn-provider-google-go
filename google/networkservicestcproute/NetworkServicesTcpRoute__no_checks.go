@@ -7,6 +7,10 @@ package networkservicestcproute
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesTcpRoute) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesTcpRoute) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesTcpRoute) validateGetStringMapAttributeParamet
 }
 
 func (n *jsiiProxy_NetworkServicesTcpRoute) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesTcpRoute) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

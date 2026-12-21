@@ -7,6 +7,10 @@ package computerolloutplan
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRolloutPlan) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRolloutPlan) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRolloutPlan) validateGetStringMapAttributeParameters(t
 }
 
 func (c *jsiiProxy_ComputeRolloutPlan) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRolloutPlan) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

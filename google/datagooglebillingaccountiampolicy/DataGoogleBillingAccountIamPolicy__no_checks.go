@@ -7,6 +7,10 @@ package datagooglebillingaccountiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleBillingAccountIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleBillingAccountIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleBillingAccountIamPolicy) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataGoogleBillingAccountIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleBillingAccountIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

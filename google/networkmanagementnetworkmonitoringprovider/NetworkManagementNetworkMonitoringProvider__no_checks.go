@@ -7,6 +7,10 @@ package networkmanagementnetworkmonitoringprovider
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagementNetworkMonitoringProvider) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagementNetworkMonitoringProvider) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagementNetworkMonitoringProvider) validateGetString
 }
 
 func (n *jsiiProxy_NetworkManagementNetworkMonitoringProvider) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagementNetworkMonitoringProvider) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

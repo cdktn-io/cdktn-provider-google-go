@@ -7,6 +7,10 @@ package billingprojectinfo
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BillingProjectInfo) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BillingProjectInfo) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BillingProjectInfo) validateGetStringMapAttributeParameters(t
 }
 
 func (b *jsiiProxy_BillingProjectInfo) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BillingProjectInfo) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

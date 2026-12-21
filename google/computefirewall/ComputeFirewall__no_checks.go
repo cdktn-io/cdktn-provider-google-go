@@ -7,6 +7,10 @@ package computefirewall
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeFirewall) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeFirewall) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeFirewall) validateGetStringMapAttributeParameters(terr
 }
 
 func (c *jsiiProxy_ComputeFirewall) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeFirewall) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

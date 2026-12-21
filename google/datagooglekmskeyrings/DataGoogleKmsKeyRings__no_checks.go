@@ -7,6 +7,10 @@ package datagooglekmskeyrings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleKmsKeyRings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleKmsKeyRings) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleKmsKeyRings) validateGetStringAttributeParameters(t
 }
 
 func (d *jsiiProxy_DataGoogleKmsKeyRings) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleKmsKeyRings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

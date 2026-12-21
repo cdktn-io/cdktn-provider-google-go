@@ -7,6 +7,10 @@ package billingaccountiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BillingAccountIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BillingAccountIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BillingAccountIamPolicy) validateGetStringMapAttributeParamet
 }
 
 func (b *jsiiProxy_BillingAccountIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BillingAccountIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

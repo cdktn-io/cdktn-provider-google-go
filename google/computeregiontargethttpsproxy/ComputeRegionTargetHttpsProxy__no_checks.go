@@ -7,6 +7,10 @@ package computeregiontargethttpsproxy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionTargetHttpsProxy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionTargetHttpsProxy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionTargetHttpsProxy) validateGetStringMapAttributeP
 }
 
 func (c *jsiiProxy_ComputeRegionTargetHttpsProxy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionTargetHttpsProxy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

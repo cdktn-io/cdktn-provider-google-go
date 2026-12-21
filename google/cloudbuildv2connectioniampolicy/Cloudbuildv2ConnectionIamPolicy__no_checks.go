@@ -7,6 +7,10 @@ package cloudbuildv2connectioniampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_Cloudbuildv2ConnectionIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_Cloudbuildv2ConnectionIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_Cloudbuildv2ConnectionIamPolicy) validateGetStringMapAttribut
 }
 
 func (c *jsiiProxy_Cloudbuildv2ConnectionIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_Cloudbuildv2ConnectionIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

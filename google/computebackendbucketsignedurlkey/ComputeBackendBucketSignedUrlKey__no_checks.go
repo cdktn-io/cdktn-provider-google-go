@@ -7,6 +7,10 @@ package computebackendbucketsignedurlkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeBackendBucketSignedUrlKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeBackendBucketSignedUrlKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeBackendBucketSignedUrlKey) validateGetStringMapAttribu
 }
 
 func (c *jsiiProxy_ComputeBackendBucketSignedUrlKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendBucketSignedUrlKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

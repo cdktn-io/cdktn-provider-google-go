@@ -7,6 +7,10 @@ package firestorebackupschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirestoreBackupSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirestoreBackupSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirestoreBackupSchedule) validateGetStringMapAttributeParamet
 }
 
 func (f *jsiiProxy_FirestoreBackupSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirestoreBackupSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

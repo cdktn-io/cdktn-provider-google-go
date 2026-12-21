@@ -7,6 +7,10 @@ package cesexample
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CesExample) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesExample) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CesExample) validateGetStringMapAttributeParameters(terraform
 }
 
 func (c *jsiiProxy_CesExample) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesExample) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

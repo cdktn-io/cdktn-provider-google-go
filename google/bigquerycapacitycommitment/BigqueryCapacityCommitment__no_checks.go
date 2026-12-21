@@ -7,6 +7,10 @@ package bigquerycapacitycommitment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryCapacityCommitment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryCapacityCommitment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryCapacityCommitment) validateGetStringMapAttributePara
 }
 
 func (b *jsiiProxy_BigqueryCapacityCommitment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryCapacityCommitment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

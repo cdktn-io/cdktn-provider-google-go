@@ -7,6 +7,10 @@ package networkconnectivitypolicybasedroute
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectivityPolicyBasedRoute) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivityPolicyBasedRoute) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectivityPolicyBasedRoute) validateGetStringMapAttr
 }
 
 func (n *jsiiProxy_NetworkConnectivityPolicyBasedRoute) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectivityPolicyBasedRoute) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

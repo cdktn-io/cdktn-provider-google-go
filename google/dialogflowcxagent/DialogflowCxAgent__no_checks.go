@@ -7,6 +7,10 @@ package dialogflowcxagent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DialogflowCxAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DialogflowCxAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DialogflowCxAgent) validateGetStringMapAttributeParameters(te
 }
 
 func (d *jsiiProxy_DialogflowCxAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DialogflowCxAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

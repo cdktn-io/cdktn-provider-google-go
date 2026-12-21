@@ -7,6 +7,10 @@ package apigeecontrolplaneaccess
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeControlPlaneAccess) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeControlPlaneAccess) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeControlPlaneAccess) validateGetStringMapAttributeParame
 }
 
 func (a *jsiiProxy_ApigeeControlPlaneAccess) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeControlPlaneAccess) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

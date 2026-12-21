@@ -7,6 +7,10 @@ package apigeesecurityfeedback
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeSecurityFeedback) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeSecurityFeedback) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeSecurityFeedback) validateGetStringMapAttributeParamete
 }
 
 func (a *jsiiProxy_ApigeeSecurityFeedback) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeSecurityFeedback) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

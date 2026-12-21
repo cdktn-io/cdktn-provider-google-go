@@ -7,6 +7,10 @@ package geminicoderepositoryindex
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiCodeRepositoryIndex) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiCodeRepositoryIndex) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiCodeRepositoryIndex) validateGetStringMapAttributeParam
 }
 
 func (g *jsiiProxy_GeminiCodeRepositoryIndex) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiCodeRepositoryIndex) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

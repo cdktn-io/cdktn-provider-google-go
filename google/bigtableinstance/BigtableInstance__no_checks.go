@@ -7,6 +7,10 @@ package bigtableinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigtableInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigtableInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigtableInstance) validateGetStringMapAttributeParameters(ter
 }
 
 func (b *jsiiProxy_BigtableInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigtableInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

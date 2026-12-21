@@ -7,6 +7,10 @@ package saasruntimeunitkind
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SaasRuntimeUnitKind) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SaasRuntimeUnitKind) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SaasRuntimeUnitKind) validateGetStringMapAttributeParameters(
 }
 
 func (s *jsiiProxy_SaasRuntimeUnitKind) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SaasRuntimeUnitKind) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

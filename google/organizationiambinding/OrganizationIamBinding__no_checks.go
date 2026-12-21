@@ -7,6 +7,10 @@ package organizationiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OrganizationIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OrganizationIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OrganizationIamBinding) validateGetStringMapAttributeParamete
 }
 
 func (o *jsiiProxy_OrganizationIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OrganizationIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

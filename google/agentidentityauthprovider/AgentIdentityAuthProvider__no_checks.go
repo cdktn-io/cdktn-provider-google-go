@@ -7,6 +7,10 @@ package agentidentityauthprovider
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AgentIdentityAuthProvider) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AgentIdentityAuthProvider) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AgentIdentityAuthProvider) validateGetStringMapAttributeParam
 }
 
 func (a *jsiiProxy_AgentIdentityAuthProvider) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AgentIdentityAuthProvider) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

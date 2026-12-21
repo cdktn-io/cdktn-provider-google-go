@@ -7,6 +7,10 @@ package datagooglepubsubsubscription
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGooglePubsubSubscription) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGooglePubsubSubscription) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGooglePubsubSubscription) validateGetStringAttributeParam
 }
 
 func (d *jsiiProxy_DataGooglePubsubSubscription) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGooglePubsubSubscription) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

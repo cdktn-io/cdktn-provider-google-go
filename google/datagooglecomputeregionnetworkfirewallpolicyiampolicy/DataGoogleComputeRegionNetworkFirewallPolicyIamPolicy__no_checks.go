@@ -7,6 +7,10 @@ package datagooglecomputeregionnetworkfirewallpolicyiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeRegionNetworkFirewallPolicyIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeRegionNetworkFirewallPolicyIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeRegionNetworkFirewallPolicyIamPolicy) valida
 }
 
 func (d *jsiiProxy_DataGoogleComputeRegionNetworkFirewallPolicyIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeRegionNetworkFirewallPolicyIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

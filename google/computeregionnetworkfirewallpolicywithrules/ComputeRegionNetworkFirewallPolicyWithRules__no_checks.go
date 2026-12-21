@@ -7,6 +7,10 @@ package computeregionnetworkfirewallpolicywithrules
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionNetworkFirewallPolicyWithRules) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionNetworkFirewallPolicyWithRules) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionNetworkFirewallPolicyWithRules) validateGetStrin
 }
 
 func (c *jsiiProxy_ComputeRegionNetworkFirewallPolicyWithRules) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionNetworkFirewallPolicyWithRules) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

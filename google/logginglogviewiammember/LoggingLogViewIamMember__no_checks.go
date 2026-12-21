@@ -7,6 +7,10 @@ package logginglogviewiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingLogViewIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingLogViewIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingLogViewIamMember) validateGetStringMapAttributeParamet
 }
 
 func (l *jsiiProxy_LoggingLogViewIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingLogViewIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

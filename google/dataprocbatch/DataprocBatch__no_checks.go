@@ -7,6 +7,10 @@ package dataprocbatch
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocBatch) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocBatch) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocBatch) validateGetStringMapAttributeParameters(terraf
 }
 
 func (d *jsiiProxy_DataprocBatch) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocBatch) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

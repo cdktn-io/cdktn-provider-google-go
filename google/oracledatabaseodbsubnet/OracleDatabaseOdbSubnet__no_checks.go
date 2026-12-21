@@ -7,6 +7,10 @@ package oracledatabaseodbsubnet
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleDatabaseOdbSubnet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleDatabaseOdbSubnet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleDatabaseOdbSubnet) validateGetStringMapAttributeParamet
 }
 
 func (o *jsiiProxy_OracleDatabaseOdbSubnet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleDatabaseOdbSubnet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

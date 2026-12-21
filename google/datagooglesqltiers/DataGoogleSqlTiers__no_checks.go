@@ -7,6 +7,10 @@ package datagooglesqltiers
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleSqlTiers) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleSqlTiers) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleSqlTiers) validateGetStringAttributeParameters(terr
 }
 
 func (d *jsiiProxy_DataGoogleSqlTiers) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleSqlTiers) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

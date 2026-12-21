@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.dataGoogleCloudbuildTrigger.DataGoogleCloudbuildTrigger",
 		reflect.TypeOf((*DataGoogleCloudbuildTrigger)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "approvalConfig", GoGetter: "ApprovalConfig"},
 			_jsii_.MemberProperty{JsiiProperty: "bitbucketServerTriggerConfig", GoGetter: "BitbucketServerTriggerConfig"},
@@ -48,6 +49,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "ignoredFiles", GoGetter: "IgnoredFiles"},
 			_jsii_.MemberProperty{JsiiProperty: "includeBuildLogs", GoGetter: "IncludeBuildLogs"},
 			_jsii_.MemberProperty{JsiiProperty: "includedFiles", GoGetter: "IncludedFiles"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "location", GoGetter: "Location"},

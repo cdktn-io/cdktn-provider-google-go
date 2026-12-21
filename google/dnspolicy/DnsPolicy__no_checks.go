@@ -7,6 +7,10 @@ package dnspolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DnsPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DnsPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DnsPolicy) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (d *jsiiProxy_DnsPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DnsPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

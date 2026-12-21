@@ -7,6 +7,10 @@ package dataprocjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocJob) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (d *jsiiProxy_DataprocJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package geminicodetoolssetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiCodeToolsSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiCodeToolsSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiCodeToolsSetting) validateGetStringMapAttributeParamete
 }
 
 func (g *jsiiProxy_GeminiCodeToolsSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiCodeToolsSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

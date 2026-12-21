@@ -7,6 +7,10 @@ package chroniclecasestagedefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleCaseStageDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleCaseStageDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleCaseStageDefinition) validateGetStringMapAttributePa
 }
 
 func (c *jsiiProxy_ChronicleCaseStageDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleCaseStageDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package biglakehivecatalogiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeHiveCatalogIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeHiveCatalogIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeHiveCatalogIamMember) validateGetStringMapAttributePar
 }
 
 func (b *jsiiProxy_BiglakeHiveCatalogIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeHiveCatalogIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package certificatemanagerdnsauthorization
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CertificateManagerDnsAuthorization) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CertificateManagerDnsAuthorization) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CertificateManagerDnsAuthorization) validateGetStringMapAttri
 }
 
 func (c *jsiiProxy_CertificateManagerDnsAuthorization) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CertificateManagerDnsAuthorization) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

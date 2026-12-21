@@ -7,6 +7,10 @@ package securesourcemanagerinstanceiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecureSourceManagerInstanceIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecureSourceManagerInstanceIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecureSourceManagerInstanceIamBinding) validateGetStringMapAt
 }
 
 func (s *jsiiProxy_SecureSourceManagerInstanceIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecureSourceManagerInstanceIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

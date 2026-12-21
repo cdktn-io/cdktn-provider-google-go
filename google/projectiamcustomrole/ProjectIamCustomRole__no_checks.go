@@ -7,6 +7,10 @@ package projectiamcustomrole
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_ProjectIamCustomRole) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_ProjectIamCustomRole) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_ProjectIamCustomRole) validateGetStringMapAttributeParameters
 }
 
 func (p *jsiiProxy_ProjectIamCustomRole) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_ProjectIamCustomRole) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

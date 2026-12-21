@@ -7,6 +7,10 @@ package datagooglecomputebackendbucket
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeBackendBucket) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeBackendBucket) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeBackendBucket) validateGetStringAttributePar
 }
 
 func (d *jsiiProxy_DataGoogleComputeBackendBucket) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeBackendBucket) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

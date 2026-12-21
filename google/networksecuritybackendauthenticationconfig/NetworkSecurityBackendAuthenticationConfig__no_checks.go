@@ -7,6 +7,10 @@ package networksecuritybackendauthenticationconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityBackendAuthenticationConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityBackendAuthenticationConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityBackendAuthenticationConfig) validateGetString
 }
 
 func (n *jsiiProxy_NetworkSecurityBackendAuthenticationConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityBackendAuthenticationConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

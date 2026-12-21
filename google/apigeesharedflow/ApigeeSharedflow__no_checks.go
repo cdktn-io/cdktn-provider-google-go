@@ -7,6 +7,10 @@ package apigeesharedflow
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeSharedflow) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeSharedflow) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeSharedflow) validateGetStringMapAttributeParameters(ter
 }
 
 func (a *jsiiProxy_ApigeeSharedflow) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeSharedflow) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

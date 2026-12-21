@@ -7,6 +7,10 @@ package migrationcentersource
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MigrationCenterSource) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MigrationCenterSource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MigrationCenterSource) validateGetStringMapAttributeParameter
 }
 
 func (m *jsiiProxy_MigrationCenterSource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MigrationCenterSource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

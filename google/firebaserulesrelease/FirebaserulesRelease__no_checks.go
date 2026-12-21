@@ -7,6 +7,10 @@ package firebaserulesrelease
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirebaserulesRelease) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaserulesRelease) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirebaserulesRelease) validateGetStringMapAttributeParameters
 }
 
 func (f *jsiiProxy_FirebaserulesRelease) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaserulesRelease) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package publiccaexternalaccountkey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PublicCaExternalAccountKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PublicCaExternalAccountKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PublicCaExternalAccountKey) validateGetStringMapAttributePara
 }
 
 func (p *jsiiProxy_PublicCaExternalAccountKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PublicCaExternalAccountKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

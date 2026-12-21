@@ -7,6 +7,10 @@ package observabilitytracescope
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_ObservabilityTraceScope) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityTraceScope) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_ObservabilityTraceScope) validateGetStringMapAttributeParamet
 }
 
 func (o *jsiiProxy_ObservabilityTraceScope) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityTraceScope) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

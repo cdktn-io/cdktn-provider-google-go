@@ -7,6 +7,10 @@ package cloudschedulerjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudSchedulerJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudSchedulerJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudSchedulerJob) validateGetStringMapAttributeParameters(te
 }
 
 func (c *jsiiProxy_CloudSchedulerJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

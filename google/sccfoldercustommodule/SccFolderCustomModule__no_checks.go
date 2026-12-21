@@ -7,6 +7,10 @@ package sccfoldercustommodule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccFolderCustomModule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccFolderCustomModule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccFolderCustomModule) validateGetStringMapAttributeParameter
 }
 
 func (s *jsiiProxy_SccFolderCustomModule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccFolderCustomModule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

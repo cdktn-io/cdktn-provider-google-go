@@ -7,6 +7,10 @@ package designcenterspaceiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DesignCenterSpaceIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DesignCenterSpaceIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DesignCenterSpaceIamMember) validateGetStringMapAttributePara
 }
 
 func (d *jsiiProxy_DesignCenterSpaceIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DesignCenterSpaceIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

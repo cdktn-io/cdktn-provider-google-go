@@ -7,6 +7,10 @@ package datagooglevmwareenginenetwork
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleVmwareengineNetwork) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleVmwareengineNetwork) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleVmwareengineNetwork) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataGoogleVmwareengineNetwork) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleVmwareengineNetwork) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

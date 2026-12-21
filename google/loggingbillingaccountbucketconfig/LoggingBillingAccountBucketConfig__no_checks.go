@@ -7,6 +7,10 @@ package loggingbillingaccountbucketconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingBillingAccountBucketConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingBillingAccountBucketConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingBillingAccountBucketConfig) validateGetStringMapAttrib
 }
 
 func (l *jsiiProxy_LoggingBillingAccountBucketConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingBillingAccountBucketConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

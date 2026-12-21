@@ -7,6 +7,10 @@ package composeruserworkloadssecret
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComposerUserWorkloadsSecret) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComposerUserWorkloadsSecret) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComposerUserWorkloadsSecret) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_ComposerUserWorkloadsSecret) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComposerUserWorkloadsSecret) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

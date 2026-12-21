@@ -7,6 +7,10 @@ package oracledatabasecloudvmcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleDatabaseCloudVmCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleDatabaseCloudVmCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleDatabaseCloudVmCluster) validateGetStringMapAttributePa
 }
 
 func (o *jsiiProxy_OracleDatabaseCloudVmCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleDatabaseCloudVmCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

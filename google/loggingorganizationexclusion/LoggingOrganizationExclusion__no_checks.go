@@ -7,6 +7,10 @@ package loggingorganizationexclusion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingOrganizationExclusion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingOrganizationExclusion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingOrganizationExclusion) validateGetStringMapAttributePa
 }
 
 func (l *jsiiProxy_LoggingOrganizationExclusion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingOrganizationExclusion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

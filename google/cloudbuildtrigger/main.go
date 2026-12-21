@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.cloudbuildTrigger.CloudbuildTrigger",
 		reflect.TypeOf((*CloudbuildTrigger)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "approvalConfig", GoGetter: "ApprovalConfig"},
@@ -66,6 +67,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "includeBuildLogsInput", GoGetter: "IncludeBuildLogsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "includedFiles", GoGetter: "IncludedFiles"},
 			_jsii_.MemberProperty{JsiiProperty: "includedFilesInput", GoGetter: "IncludedFilesInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberProperty{JsiiProperty: "location", GoGetter: "Location"},

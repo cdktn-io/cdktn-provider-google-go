@@ -7,6 +7,10 @@ package colabruntimetemplateiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ColabRuntimeTemplateIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ColabRuntimeTemplateIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ColabRuntimeTemplateIamPolicy) validateGetStringMapAttributeP
 }
 
 func (c *jsiiProxy_ColabRuntimeTemplateIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ColabRuntimeTemplateIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

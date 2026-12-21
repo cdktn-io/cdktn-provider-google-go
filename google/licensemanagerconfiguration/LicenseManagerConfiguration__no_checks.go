@@ -7,6 +7,10 @@ package licensemanagerconfiguration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LicenseManagerConfiguration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LicenseManagerConfiguration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LicenseManagerConfiguration) validateGetStringMapAttributePar
 }
 
 func (l *jsiiProxy_LicenseManagerConfiguration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LicenseManagerConfiguration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

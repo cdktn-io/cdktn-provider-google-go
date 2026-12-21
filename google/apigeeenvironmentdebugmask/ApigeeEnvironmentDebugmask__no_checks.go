@@ -7,6 +7,10 @@ package apigeeenvironmentdebugmask
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeEnvironmentDebugmask) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeEnvironmentDebugmask) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeEnvironmentDebugmask) validateGetStringMapAttributePara
 }
 
 func (a *jsiiProxy_ApigeeEnvironmentDebugmask) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeEnvironmentDebugmask) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package hypercomputeclustercluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HypercomputeclusterCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HypercomputeclusterCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HypercomputeclusterCluster) validateGetStringMapAttributePara
 }
 
 func (h *jsiiProxy_HypercomputeclusterCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HypercomputeclusterCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

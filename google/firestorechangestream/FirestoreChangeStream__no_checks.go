@@ -7,6 +7,10 @@ package firestorechangestream
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirestoreChangeStream) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirestoreChangeStream) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirestoreChangeStream) validateGetStringMapAttributeParameter
 }
 
 func (f *jsiiProxy_FirestoreChangeStream) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirestoreChangeStream) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

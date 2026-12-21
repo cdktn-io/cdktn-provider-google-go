@@ -7,6 +7,10 @@ package vertexaifeatureonlinestore
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiFeatureOnlineStore) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiFeatureOnlineStore) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiFeatureOnlineStore) validateGetStringMapAttributePara
 }
 
 func (v *jsiiProxy_VertexAiFeatureOnlineStore) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiFeatureOnlineStore) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

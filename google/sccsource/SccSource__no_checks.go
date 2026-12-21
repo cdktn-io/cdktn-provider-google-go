@@ -7,6 +7,10 @@ package sccsource
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccSource) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccSource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccSource) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (s *jsiiProxy_SccSource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccSource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

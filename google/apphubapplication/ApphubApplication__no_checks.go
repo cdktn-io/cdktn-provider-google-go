@@ -7,6 +7,10 @@ package apphubapplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApphubApplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApphubApplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApphubApplication) validateGetStringMapAttributeParameters(te
 }
 
 func (a *jsiiProxy_ApphubApplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApphubApplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

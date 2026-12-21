@@ -7,6 +7,10 @@ package dialogflowintent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DialogflowIntent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DialogflowIntent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DialogflowIntent) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DialogflowIntent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DialogflowIntent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

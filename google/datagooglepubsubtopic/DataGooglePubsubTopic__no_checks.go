@@ -7,6 +7,10 @@ package datagooglepubsubtopic
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGooglePubsubTopic) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGooglePubsubTopic) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGooglePubsubTopic) validateGetStringAttributeParameters(t
 }
 
 func (d *jsiiProxy_DataGooglePubsubTopic) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGooglePubsubTopic) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

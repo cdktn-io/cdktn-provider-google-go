@@ -7,6 +7,10 @@ package apphubboundary
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApphubBoundary) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApphubBoundary) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApphubBoundary) validateGetStringMapAttributeParameters(terra
 }
 
 func (a *jsiiProxy_ApphubBoundary) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApphubBoundary) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

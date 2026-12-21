@@ -7,6 +7,10 @@ package filestoresnapshot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FilestoreSnapshot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FilestoreSnapshot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FilestoreSnapshot) validateGetStringMapAttributeParameters(te
 }
 
 func (f *jsiiProxy_FilestoreSnapshot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FilestoreSnapshot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

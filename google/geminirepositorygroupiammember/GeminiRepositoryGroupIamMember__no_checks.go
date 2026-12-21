@@ -7,6 +7,10 @@ package geminirepositorygroupiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiRepositoryGroupIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiRepositoryGroupIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiRepositoryGroupIamMember) validateGetStringMapAttribute
 }
 
 func (g *jsiiProxy_GeminiRepositoryGroupIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiRepositoryGroupIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

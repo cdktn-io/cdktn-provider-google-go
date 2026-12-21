@@ -7,6 +7,10 @@ package databasemigrationserviceprivateconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatabaseMigrationServicePrivateConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatabaseMigrationServicePrivateConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatabaseMigrationServicePrivateConnection) validateGetStringM
 }
 
 func (d *jsiiProxy_DatabaseMigrationServicePrivateConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatabaseMigrationServicePrivateConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

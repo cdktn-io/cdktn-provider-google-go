@@ -7,6 +7,10 @@ package filestoreinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FilestoreInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FilestoreInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FilestoreInstance) validateGetStringMapAttributeParameters(te
 }
 
 func (f *jsiiProxy_FilestoreInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FilestoreInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

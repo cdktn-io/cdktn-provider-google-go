@@ -7,6 +7,10 @@ package datacatalogentrygroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataCatalogEntryGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataCatalogEntryGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataCatalogEntryGroup) validateGetStringMapAttributeParameter
 }
 
 func (d *jsiiProxy_DataCatalogEntryGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataCatalogEntryGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

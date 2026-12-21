@@ -7,6 +7,10 @@ package spannerinstanceiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpannerInstanceIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpannerInstanceIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpannerInstanceIamMember) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_SpannerInstanceIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpannerInstanceIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

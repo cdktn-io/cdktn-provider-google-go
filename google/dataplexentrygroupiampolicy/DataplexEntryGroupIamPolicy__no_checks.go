@@ -7,6 +7,10 @@ package dataplexentrygroupiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataplexEntryGroupIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataplexEntryGroupIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataplexEntryGroupIamPolicy) validateGetStringMapAttributePar
 }
 
 func (d *jsiiProxy_DataplexEntryGroupIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataplexEntryGroupIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

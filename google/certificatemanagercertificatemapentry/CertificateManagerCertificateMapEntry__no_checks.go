@@ -7,6 +7,10 @@ package certificatemanagercertificatemapentry
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CertificateManagerCertificateMapEntry) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CertificateManagerCertificateMapEntry) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CertificateManagerCertificateMapEntry) validateGetStringMapAt
 }
 
 func (c *jsiiProxy_CertificateManagerCertificateMapEntry) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CertificateManagerCertificateMapEntry) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

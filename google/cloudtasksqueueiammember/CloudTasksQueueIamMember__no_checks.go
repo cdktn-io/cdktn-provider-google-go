@@ -7,6 +7,10 @@ package cloudtasksqueueiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudTasksQueueIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudTasksQueueIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudTasksQueueIamMember) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_CloudTasksQueueIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudTasksQueueIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

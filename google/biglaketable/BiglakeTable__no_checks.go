@@ -7,6 +7,10 @@ package biglaketable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeTable) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (b *jsiiProxy_BiglakeTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

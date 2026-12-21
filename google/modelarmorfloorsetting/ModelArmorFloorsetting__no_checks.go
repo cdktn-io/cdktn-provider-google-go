@@ -7,6 +7,10 @@ package modelarmorfloorsetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ModelArmorFloorsetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ModelArmorFloorsetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ModelArmorFloorsetting) validateGetStringMapAttributeParamete
 }
 
 func (m *jsiiProxy_ModelArmorFloorsetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ModelArmorFloorsetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

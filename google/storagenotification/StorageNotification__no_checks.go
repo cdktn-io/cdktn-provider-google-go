@@ -7,6 +7,10 @@ package storagenotification
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageNotification) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageNotification) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageNotification) validateGetStringMapAttributeParameters(
 }
 
 func (s *jsiiProxy_StorageNotification) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageNotification) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

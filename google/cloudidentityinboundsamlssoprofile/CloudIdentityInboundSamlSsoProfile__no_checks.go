@@ -7,6 +7,10 @@ package cloudidentityinboundsamlssoprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudIdentityInboundSamlSsoProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudIdentityInboundSamlSsoProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudIdentityInboundSamlSsoProfile) validateGetStringMapAttri
 }
 
 func (c *jsiiProxy_CloudIdentityInboundSamlSsoProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudIdentityInboundSamlSsoProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

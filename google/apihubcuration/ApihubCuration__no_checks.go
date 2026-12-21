@@ -7,6 +7,10 @@ package apihubcuration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApihubCuration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApihubCuration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApihubCuration) validateGetStringMapAttributeParameters(terra
 }
 
 func (a *jsiiProxy_ApihubCuration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApihubCuration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

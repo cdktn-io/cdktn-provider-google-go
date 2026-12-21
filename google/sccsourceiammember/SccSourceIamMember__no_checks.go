@@ -7,6 +7,10 @@ package sccsourceiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccSourceIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccSourceIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccSourceIamMember) validateGetStringMapAttributeParameters(t
 }
 
 func (s *jsiiProxy_SccSourceIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccSourceIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

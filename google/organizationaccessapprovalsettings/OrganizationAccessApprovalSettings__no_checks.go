@@ -7,6 +7,10 @@ package organizationaccessapprovalsettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OrganizationAccessApprovalSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OrganizationAccessApprovalSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OrganizationAccessApprovalSettings) validateGetStringMapAttri
 }
 
 func (o *jsiiProxy_OrganizationAccessApprovalSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OrganizationAccessApprovalSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

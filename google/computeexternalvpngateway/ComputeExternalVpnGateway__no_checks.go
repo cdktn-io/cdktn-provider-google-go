@@ -7,6 +7,10 @@ package computeexternalvpngateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeExternalVpnGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeExternalVpnGateway) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeExternalVpnGateway) validateGetStringMapAttributeParam
 }
 
 func (c *jsiiProxy_ComputeExternalVpnGateway) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeExternalVpnGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

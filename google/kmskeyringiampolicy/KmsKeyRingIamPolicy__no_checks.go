@@ -7,6 +7,10 @@ package kmskeyringiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KmsKeyRingIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KmsKeyRingIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KmsKeyRingIamPolicy) validateGetStringMapAttributeParameters(
 }
 
 func (k *jsiiProxy_KmsKeyRingIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KmsKeyRingIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

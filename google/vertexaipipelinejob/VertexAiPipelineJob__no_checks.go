@@ -7,6 +7,10 @@ package vertexaipipelinejob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiPipelineJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiPipelineJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiPipelineJob) validateGetStringMapAttributeParameters(
 }
 
 func (v *jsiiProxy_VertexAiPipelineJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiPipelineJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

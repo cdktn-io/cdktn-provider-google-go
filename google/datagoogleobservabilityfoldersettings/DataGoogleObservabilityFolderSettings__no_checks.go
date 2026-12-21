@@ -7,6 +7,10 @@ package datagoogleobservabilityfoldersettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleObservabilityFolderSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleObservabilityFolderSettings) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleObservabilityFolderSettings) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataGoogleObservabilityFolderSettings) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleObservabilityFolderSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

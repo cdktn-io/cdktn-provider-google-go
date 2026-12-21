@@ -7,6 +7,10 @@ package monitoringsnooze
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringSnooze) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringSnooze) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringSnooze) validateGetStringMapAttributeParameters(ter
 }
 
 func (m *jsiiProxy_MonitoringSnooze) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSnooze) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

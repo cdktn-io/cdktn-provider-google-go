@@ -7,6 +7,10 @@ package privatecacapooliambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivatecaCaPoolIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivatecaCaPoolIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivatecaCaPoolIamBinding) validateGetStringMapAttributeParam
 }
 
 func (p *jsiiProxy_PrivatecaCaPoolIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivatecaCaPoolIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

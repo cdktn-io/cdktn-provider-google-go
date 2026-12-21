@@ -7,6 +7,10 @@ package documentaiwarehousedocumentschema
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DocumentAiWarehouseDocumentSchema) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DocumentAiWarehouseDocumentSchema) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DocumentAiWarehouseDocumentSchema) validateGetStringMapAttrib
 }
 
 func (d *jsiiProxy_DocumentAiWarehouseDocumentSchema) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DocumentAiWarehouseDocumentSchema) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

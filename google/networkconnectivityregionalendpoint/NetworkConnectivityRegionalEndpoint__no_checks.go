@@ -7,6 +7,10 @@ package networkconnectivityregionalendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectivityRegionalEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivityRegionalEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectivityRegionalEndpoint) validateGetStringMapAttr
 }
 
 func (n *jsiiProxy_NetworkConnectivityRegionalEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectivityRegionalEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

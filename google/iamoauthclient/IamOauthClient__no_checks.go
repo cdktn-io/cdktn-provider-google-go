@@ -7,6 +7,10 @@ package iamoauthclient
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IamOauthClient) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IamOauthClient) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IamOauthClient) validateGetStringMapAttributeParameters(terra
 }
 
 func (i *jsiiProxy_IamOauthClient) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IamOauthClient) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

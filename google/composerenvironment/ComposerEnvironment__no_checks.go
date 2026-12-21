@@ -7,6 +7,10 @@ package composerenvironment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComposerEnvironment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComposerEnvironment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComposerEnvironment) validateGetStringMapAttributeParameters(
 }
 
 func (c *jsiiProxy_ComposerEnvironment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComposerEnvironment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

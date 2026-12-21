@@ -7,6 +7,10 @@ package cloudsecuritycomplianceframework
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudSecurityComplianceFramework) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudSecurityComplianceFramework) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudSecurityComplianceFramework) validateGetStringMapAttribu
 }
 
 func (c *jsiiProxy_CloudSecurityComplianceFramework) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSecurityComplianceFramework) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

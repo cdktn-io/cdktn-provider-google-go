@@ -7,6 +7,10 @@ package bigqueryconnectioniammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryConnectionIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryConnectionIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryConnectionIamMember) validateGetStringMapAttributePar
 }
 
 func (b *jsiiProxy_BigqueryConnectionIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryConnectionIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package clouddeploycustomtargettypeiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ClouddeployCustomTargetTypeIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ClouddeployCustomTargetTypeIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ClouddeployCustomTargetTypeIamBinding) validateGetStringMapAt
 }
 
 func (c *jsiiProxy_ClouddeployCustomTargetTypeIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ClouddeployCustomTargetTypeIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

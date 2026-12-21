@@ -7,6 +7,10 @@ package computeregionbackendservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionBackendService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionBackendService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionBackendService) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_ComputeRegionBackendService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionBackendService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

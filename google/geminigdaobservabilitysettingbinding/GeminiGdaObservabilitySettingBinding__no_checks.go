@@ -7,6 +7,10 @@ package geminigdaobservabilitysettingbinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiGdaObservabilitySettingBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiGdaObservabilitySettingBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiGdaObservabilitySettingBinding) validateGetStringMapAtt
 }
 
 func (g *jsiiProxy_GeminiGdaObservabilitySettingBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiGdaObservabilitySettingBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

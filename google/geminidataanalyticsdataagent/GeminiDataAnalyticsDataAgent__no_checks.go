@@ -7,6 +7,10 @@ package geminidataanalyticsdataagent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiDataAnalyticsDataAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiDataAnalyticsDataAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiDataAnalyticsDataAgent) validateGetStringMapAttributePa
 }
 
 func (g *jsiiProxy_GeminiDataAnalyticsDataAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiDataAnalyticsDataAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

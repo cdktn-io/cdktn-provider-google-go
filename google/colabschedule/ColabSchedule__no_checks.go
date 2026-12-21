@@ -7,6 +7,10 @@ package colabschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ColabSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ColabSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ColabSchedule) validateGetStringMapAttributeParameters(terraf
 }
 
 func (c *jsiiProxy_ColabSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ColabSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

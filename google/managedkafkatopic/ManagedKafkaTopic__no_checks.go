@@ -7,6 +7,10 @@ package managedkafkatopic
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedKafkaTopic) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedKafkaTopic) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedKafkaTopic) validateGetStringMapAttributeParameters(te
 }
 
 func (m *jsiiProxy_ManagedKafkaTopic) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedKafkaTopic) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package healthcarepipelinejob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HealthcarePipelineJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HealthcarePipelineJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HealthcarePipelineJob) validateGetStringMapAttributeParameter
 }
 
 func (h *jsiiProxy_HealthcarePipelineJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HealthcarePipelineJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

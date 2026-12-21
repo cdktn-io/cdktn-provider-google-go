@@ -7,6 +7,10 @@ package dataplextaskiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataplexTaskIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataplexTaskIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataplexTaskIamBinding) validateGetStringMapAttributeParamete
 }
 
 func (d *jsiiProxy_DataplexTaskIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataplexTaskIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

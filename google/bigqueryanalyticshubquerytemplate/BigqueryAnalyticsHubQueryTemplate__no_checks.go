@@ -7,6 +7,10 @@ package bigqueryanalyticshubquerytemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryAnalyticsHubQueryTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryAnalyticsHubQueryTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryAnalyticsHubQueryTemplate) validateGetStringMapAttrib
 }
 
 func (b *jsiiProxy_BigqueryAnalyticsHubQueryTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryAnalyticsHubQueryTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package projectdefaultserviceaccounts
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_ProjectDefaultServiceAccounts) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_ProjectDefaultServiceAccounts) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_ProjectDefaultServiceAccounts) validateGetStringMapAttributeP
 }
 
 func (p *jsiiProxy_ProjectDefaultServiceAccounts) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_ProjectDefaultServiceAccounts) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

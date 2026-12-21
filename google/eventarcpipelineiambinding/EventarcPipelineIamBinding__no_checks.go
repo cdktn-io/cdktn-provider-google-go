@@ -7,6 +7,10 @@ package eventarcpipelineiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventarcPipelineIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventarcPipelineIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventarcPipelineIamBinding) validateGetStringMapAttributePara
 }
 
 func (e *jsiiProxy_EventarcPipelineIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventarcPipelineIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

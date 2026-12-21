@@ -7,6 +7,10 @@ package appengineservicenetworksettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppEngineServiceNetworkSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppEngineServiceNetworkSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppEngineServiceNetworkSettings) validateGetStringMapAttribut
 }
 
 func (a *jsiiProxy_AppEngineServiceNetworkSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppEngineServiceNetworkSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

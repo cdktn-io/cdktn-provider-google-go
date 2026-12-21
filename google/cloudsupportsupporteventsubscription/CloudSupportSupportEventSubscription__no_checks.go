@@ -7,6 +7,10 @@ package cloudsupportsupporteventsubscription
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudSupportSupportEventSubscription) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudSupportSupportEventSubscription) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudSupportSupportEventSubscription) validateGetStringMapAtt
 }
 
 func (c *jsiiProxy_CloudSupportSupportEventSubscription) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSupportSupportEventSubscription) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagooglemonitoringappengineservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleMonitoringAppEngineService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleMonitoringAppEngineService) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleMonitoringAppEngineService) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataGoogleMonitoringAppEngineService) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleMonitoringAppEngineService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

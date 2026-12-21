@@ -7,6 +7,10 @@ package networkserviceslbrouteextension
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesLbRouteExtension) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesLbRouteExtension) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesLbRouteExtension) validateGetStringMapAttribut
 }
 
 func (n *jsiiProxy_NetworkServicesLbRouteExtension) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesLbRouteExtension) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

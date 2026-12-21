@@ -7,6 +7,10 @@ package datagooglealloydbinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleAlloydbInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleAlloydbInstance) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleAlloydbInstance) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataGoogleAlloydbInstance) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleAlloydbInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

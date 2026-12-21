@@ -7,6 +7,10 @@ package lustreinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LustreInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LustreInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LustreInstance) validateGetStringMapAttributeParameters(terra
 }
 
 func (l *jsiiProxy_LustreInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LustreInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

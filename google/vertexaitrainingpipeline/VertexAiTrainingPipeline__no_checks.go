@@ -7,6 +7,10 @@ package vertexaitrainingpipeline
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiTrainingPipeline) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiTrainingPipeline) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiTrainingPipeline) validateGetStringMapAttributeParame
 }
 
 func (v *jsiiProxy_VertexAiTrainingPipeline) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiTrainingPipeline) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

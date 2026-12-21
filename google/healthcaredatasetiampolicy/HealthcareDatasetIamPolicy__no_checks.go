@@ -7,6 +7,10 @@ package healthcaredatasetiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HealthcareDatasetIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HealthcareDatasetIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HealthcareDatasetIamPolicy) validateGetStringMapAttributePara
 }
 
 func (h *jsiiProxy_HealthcareDatasetIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HealthcareDatasetIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

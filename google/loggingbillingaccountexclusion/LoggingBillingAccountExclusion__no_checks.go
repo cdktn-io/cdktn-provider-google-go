@@ -7,6 +7,10 @@ package loggingbillingaccountexclusion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingBillingAccountExclusion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingBillingAccountExclusion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingBillingAccountExclusion) validateGetStringMapAttribute
 }
 
 func (l *jsiiProxy_LoggingBillingAccountExclusion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingBillingAccountExclusion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagoogleparametermanagerregionalparameters
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleParameterManagerRegionalParameters) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleParameterManagerRegionalParameters) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleParameterManagerRegionalParameters) validateGetStri
 }
 
 func (d *jsiiProxy_DataGoogleParameterManagerRegionalParameters) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleParameterManagerRegionalParameters) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

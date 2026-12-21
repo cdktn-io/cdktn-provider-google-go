@@ -7,6 +7,10 @@ package servicedirectorynamespaceiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceDirectoryNamespaceIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceDirectoryNamespaceIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceDirectoryNamespaceIamBinding) validateGetStringMapAttr
 }
 
 func (s *jsiiProxy_ServiceDirectoryNamespaceIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceDirectoryNamespaceIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package apihubruntimeprojectattachment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApihubRuntimeProjectAttachment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApihubRuntimeProjectAttachment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApihubRuntimeProjectAttachment) validateGetStringMapAttribute
 }
 
 func (a *jsiiProxy_ApihubRuntimeProjectAttachment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApihubRuntimeProjectAttachment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package gkehubscopeiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GkeHubScopeIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GkeHubScopeIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GkeHubScopeIamPolicy) validateGetStringMapAttributeParameters
 }
 
 func (g *jsiiProxy_GkeHubScopeIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GkeHubScopeIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package apigeedatastore
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeDatastore) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeDatastore) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeDatastore) validateGetStringMapAttributeParameters(terr
 }
 
 func (a *jsiiProxy_ApigeeDatastore) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeDatastore) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

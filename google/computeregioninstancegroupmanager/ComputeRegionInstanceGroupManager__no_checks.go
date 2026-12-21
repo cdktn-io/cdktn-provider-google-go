@@ -7,6 +7,10 @@ package computeregioninstancegroupmanager
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionInstanceGroupManager) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionInstanceGroupManager) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionInstanceGroupManager) validateGetStringMapAttrib
 }
 
 func (c *jsiiProxy_ComputeRegionInstanceGroupManager) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionInstanceGroupManager) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

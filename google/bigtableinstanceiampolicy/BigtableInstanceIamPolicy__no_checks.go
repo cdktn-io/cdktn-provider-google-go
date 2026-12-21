@@ -7,6 +7,10 @@ package bigtableinstanceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigtableInstanceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigtableInstanceIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigtableInstanceIamPolicy) validateGetStringMapAttributeParam
 }
 
 func (b *jsiiProxy_BigtableInstanceIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigtableInstanceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagooglestoragecontrolfolderintelligencefindingssummary
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleStorageControlFolderIntelligenceFindingsSummary) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleStorageControlFolderIntelligenceFindingsSummary) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleStorageControlFolderIntelligenceFindingsSummary) va
 }
 
 func (d *jsiiProxy_DataGoogleStorageControlFolderIntelligenceFindingsSummary) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleStorageControlFolderIntelligenceFindingsSummary) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

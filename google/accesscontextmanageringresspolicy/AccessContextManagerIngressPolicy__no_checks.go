@@ -7,6 +7,10 @@ package accesscontextmanageringresspolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccessContextManagerIngressPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccessContextManagerIngressPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccessContextManagerIngressPolicy) validateGetStringMapAttrib
 }
 
 func (a *jsiiProxy_AccessContextManagerIngressPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccessContextManagerIngressPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package monitoringmetricdescriptor
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringMetricDescriptor) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringMetricDescriptor) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringMetricDescriptor) validateGetStringMapAttributePara
 }
 
 func (m *jsiiProxy_MonitoringMetricDescriptor) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringMetricDescriptor) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

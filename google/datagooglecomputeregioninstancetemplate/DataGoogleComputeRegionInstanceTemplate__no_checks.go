@@ -7,6 +7,10 @@ package datagooglecomputeregioninstancetemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeRegionInstanceTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeRegionInstanceTemplate) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeRegionInstanceTemplate) validateGetStringAtt
 }
 
 func (d *jsiiProxy_DataGoogleComputeRegionInstanceTemplate) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeRegionInstanceTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

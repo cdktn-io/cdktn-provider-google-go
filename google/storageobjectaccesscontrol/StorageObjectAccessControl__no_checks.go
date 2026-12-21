@@ -7,6 +7,10 @@ package storageobjectaccesscontrol
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageObjectAccessControl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageObjectAccessControl) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageObjectAccessControl) validateGetStringMapAttributePara
 }
 
 func (s *jsiiProxy_StorageObjectAccessControl) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageObjectAccessControl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

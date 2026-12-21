@@ -7,6 +7,10 @@ package kmskeyringimportjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KmsKeyRingImportJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KmsKeyRingImportJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KmsKeyRingImportJob) validateGetStringMapAttributeParameters(
 }
 
 func (k *jsiiProxy_KmsKeyRingImportJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KmsKeyRingImportJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

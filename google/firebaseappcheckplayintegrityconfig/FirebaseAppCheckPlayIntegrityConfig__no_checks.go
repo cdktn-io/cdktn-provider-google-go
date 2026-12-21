@@ -7,6 +7,10 @@ package firebaseappcheckplayintegrityconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirebaseAppCheckPlayIntegrityConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseAppCheckPlayIntegrityConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirebaseAppCheckPlayIntegrityConfig) validateGetStringMapAttr
 }
 
 func (f *jsiiProxy_FirebaseAppCheckPlayIntegrityConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseAppCheckPlayIntegrityConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

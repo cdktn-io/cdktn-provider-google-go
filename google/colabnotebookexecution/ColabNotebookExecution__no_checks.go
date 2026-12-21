@@ -7,6 +7,10 @@ package colabnotebookexecution
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ColabNotebookExecution) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ColabNotebookExecution) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ColabNotebookExecution) validateGetStringMapAttributeParamete
 }
 
 func (c *jsiiProxy_ColabNotebookExecution) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ColabNotebookExecution) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

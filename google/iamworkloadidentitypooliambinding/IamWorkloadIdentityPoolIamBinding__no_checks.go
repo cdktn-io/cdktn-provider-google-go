@@ -7,6 +7,10 @@ package iamworkloadidentitypooliambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IamWorkloadIdentityPoolIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IamWorkloadIdentityPoolIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IamWorkloadIdentityPoolIamBinding) validateGetStringMapAttrib
 }
 
 func (i *jsiiProxy_IamWorkloadIdentityPoolIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IamWorkloadIdentityPoolIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

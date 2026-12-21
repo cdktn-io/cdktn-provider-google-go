@@ -7,6 +7,10 @@ package datalosspreventioncontentpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataLossPreventionContentPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataLossPreventionContentPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataLossPreventionContentPolicy) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DataLossPreventionContentPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataLossPreventionContentPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

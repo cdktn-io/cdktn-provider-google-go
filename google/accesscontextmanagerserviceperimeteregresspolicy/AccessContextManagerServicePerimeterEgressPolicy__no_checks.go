@@ -7,6 +7,10 @@ package accesscontextmanagerserviceperimeteregresspolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccessContextManagerServicePerimeterEgressPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccessContextManagerServicePerimeterEgressPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccessContextManagerServicePerimeterEgressPolicy) validateGet
 }
 
 func (a *jsiiProxy_AccessContextManagerServicePerimeterEgressPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccessContextManagerServicePerimeterEgressPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package secretmanagerregionalsecretiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecretManagerRegionalSecretIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecretManagerRegionalSecretIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecretManagerRegionalSecretIamBinding) validateGetStringMapAt
 }
 
 func (s *jsiiProxy_SecretManagerRegionalSecretIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecretManagerRegionalSecretIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

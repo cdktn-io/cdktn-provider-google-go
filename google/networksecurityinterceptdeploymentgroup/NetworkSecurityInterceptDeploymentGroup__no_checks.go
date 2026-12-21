@@ -7,6 +7,10 @@ package networksecurityinterceptdeploymentgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityInterceptDeploymentGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityInterceptDeploymentGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityInterceptDeploymentGroup) validateGetStringMap
 }
 
 func (n *jsiiProxy_NetworkSecurityInterceptDeploymentGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityInterceptDeploymentGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

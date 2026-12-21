@@ -7,6 +7,10 @@ package bigqueryanalyticshubdataexchangeiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryAnalyticsHubDataExchangeIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryAnalyticsHubDataExchangeIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryAnalyticsHubDataExchangeIamPolicy) validateGetStringM
 }
 
 func (b *jsiiProxy_BigqueryAnalyticsHubDataExchangeIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryAnalyticsHubDataExchangeIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package computebulkperinstanceconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeBulkPerInstanceConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeBulkPerInstanceConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeBulkPerInstanceConfig) validateGetStringMapAttributePa
 }
 
 func (c *jsiiProxy_ComputeBulkPerInstanceConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBulkPerInstanceConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

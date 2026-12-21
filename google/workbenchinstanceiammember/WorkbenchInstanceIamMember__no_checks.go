@@ -7,6 +7,10 @@ package workbenchinstanceiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkbenchInstanceIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkbenchInstanceIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkbenchInstanceIamMember) validateGetStringMapAttributePara
 }
 
 func (w *jsiiProxy_WorkbenchInstanceIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkbenchInstanceIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

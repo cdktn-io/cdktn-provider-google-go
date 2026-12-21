@@ -7,6 +7,10 @@ package iamprojectaccesspolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IamProjectAccessPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IamProjectAccessPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IamProjectAccessPolicy) validateGetStringMapAttributeParamete
 }
 
 func (i *jsiiProxy_IamProjectAccessPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IamProjectAccessPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

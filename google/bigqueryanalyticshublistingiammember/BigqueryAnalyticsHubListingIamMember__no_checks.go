@@ -7,6 +7,10 @@ package bigqueryanalyticshublistingiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryAnalyticsHubListingIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryAnalyticsHubListingIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryAnalyticsHubListingIamMember) validateGetStringMapAtt
 }
 
 func (b *jsiiProxy_BigqueryAnalyticsHubListingIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryAnalyticsHubListingIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

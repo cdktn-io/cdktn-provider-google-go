@@ -7,6 +7,10 @@ package binaryauthorizationattestor
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BinaryAuthorizationAttestor) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BinaryAuthorizationAttestor) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BinaryAuthorizationAttestor) validateGetStringMapAttributePar
 }
 
 func (b *jsiiProxy_BinaryAuthorizationAttestor) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BinaryAuthorizationAttestor) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

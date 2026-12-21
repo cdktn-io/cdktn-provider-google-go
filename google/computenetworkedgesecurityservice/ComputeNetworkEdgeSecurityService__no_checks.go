@@ -7,6 +7,10 @@ package computenetworkedgesecurityservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeNetworkEdgeSecurityService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeNetworkEdgeSecurityService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeNetworkEdgeSecurityService) validateGetStringMapAttrib
 }
 
 func (c *jsiiProxy_ComputeNetworkEdgeSecurityService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeNetworkEdgeSecurityService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

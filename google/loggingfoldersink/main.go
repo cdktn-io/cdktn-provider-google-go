@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.loggingFolderSink.LoggingFolderSink",
 		reflect.TypeOf((*LoggingFolderSink)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "bigqueryOptions", GoGetter: "BigqueryOptions"},
@@ -55,6 +56,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "includeChildren", GoGetter: "IncludeChildren"},
 			_jsii_.MemberProperty{JsiiProperty: "includeChildrenInput", GoGetter: "IncludeChildrenInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "interceptChildren", GoGetter: "InterceptChildren"},
 			_jsii_.MemberProperty{JsiiProperty: "interceptChildrenInput", GoGetter: "InterceptChildrenInput"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},

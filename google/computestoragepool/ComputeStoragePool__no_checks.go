@@ -7,6 +7,10 @@ package computestoragepool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeStoragePool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeStoragePool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeStoragePool) validateGetStringMapAttributeParameters(t
 }
 
 func (c *jsiiProxy_ComputeStoragePool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeStoragePool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

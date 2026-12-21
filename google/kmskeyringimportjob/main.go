@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.kmsKeyRingImportJob.KmsKeyRingImportJob",
 		reflect.TypeOf((*KmsKeyRingImportJob)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "attestation", GoGetter: "Attestation"},
@@ -45,6 +46,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "importJobIdInput", GoGetter: "ImportJobIdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "importMethod", GoGetter: "ImportMethod"},
 			_jsii_.MemberProperty{JsiiProperty: "importMethodInput", GoGetter: "ImportMethodInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "keyRing", GoGetter: "KeyRing"},
 			_jsii_.MemberProperty{JsiiProperty: "keyRingInput", GoGetter: "KeyRingInput"},

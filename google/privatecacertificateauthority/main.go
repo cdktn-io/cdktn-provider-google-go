@@ -15,6 +15,7 @@ func init() {
 		reflect.TypeOf((*PrivatecaCertificateAuthority)(nil)).Elem(),
 		[]_jsii_.Member{
 			_jsii_.MemberProperty{JsiiProperty: "accessUrls", GoGetter: "AccessUrls"},
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
@@ -54,6 +55,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "ignoreActiveCertificatesOnDeletion", GoGetter: "IgnoreActiveCertificatesOnDeletion"},
 			_jsii_.MemberProperty{JsiiProperty: "ignoreActiveCertificatesOnDeletionInput", GoGetter: "IgnoreActiveCertificatesOnDeletionInput"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "keySpec", GoGetter: "KeySpec"},
 			_jsii_.MemberProperty{JsiiProperty: "keySpecInput", GoGetter: "KeySpecInput"},

@@ -7,6 +7,10 @@ package bigqueryroutine
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryRoutine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryRoutine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryRoutine) validateGetStringMapAttributeParameters(terr
 }
 
 func (b *jsiiProxy_BigqueryRoutine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryRoutine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

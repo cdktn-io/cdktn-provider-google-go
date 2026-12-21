@@ -7,6 +7,10 @@ package memorystoreaclpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MemorystoreAclPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MemorystoreAclPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MemorystoreAclPolicy) validateGetStringMapAttributeParameters
 }
 
 func (m *jsiiProxy_MemorystoreAclPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MemorystoreAclPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

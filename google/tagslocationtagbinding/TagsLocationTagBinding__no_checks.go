@@ -7,6 +7,10 @@ package tagslocationtagbinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TagsLocationTagBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TagsLocationTagBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TagsLocationTagBinding) validateGetStringMapAttributeParamete
 }
 
 func (t *jsiiProxy_TagsLocationTagBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TagsLocationTagBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

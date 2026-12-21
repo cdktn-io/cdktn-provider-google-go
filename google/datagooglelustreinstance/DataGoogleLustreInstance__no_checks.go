@@ -7,6 +7,10 @@ package datagooglelustreinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleLustreInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleLustreInstance) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleLustreInstance) validateGetStringAttributeParameter
 }
 
 func (d *jsiiProxy_DataGoogleLustreInstance) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleLustreInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

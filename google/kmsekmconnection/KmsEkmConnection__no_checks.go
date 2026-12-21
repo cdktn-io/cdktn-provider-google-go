@@ -7,6 +7,10 @@ package kmsekmconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KmsEkmConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KmsEkmConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KmsEkmConnection) validateGetStringMapAttributeParameters(ter
 }
 
 func (k *jsiiProxy_KmsEkmConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KmsEkmConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

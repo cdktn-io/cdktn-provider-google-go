@@ -7,6 +7,10 @@ package iapwebregionbackendserviceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapWebRegionBackendServiceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapWebRegionBackendServiceIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapWebRegionBackendServiceIamPolicy) validateGetStringMapAttr
 }
 
 func (i *jsiiProxy_IapWebRegionBackendServiceIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapWebRegionBackendServiceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

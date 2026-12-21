@@ -7,6 +7,10 @@ package computeregionhealthcheck
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionHealthCheck) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionHealthCheck) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionHealthCheck) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_ComputeRegionHealthCheck) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionHealthCheck) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

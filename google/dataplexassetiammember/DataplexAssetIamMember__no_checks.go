@@ -7,6 +7,10 @@ package dataplexassetiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataplexAssetIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataplexAssetIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataplexAssetIamMember) validateGetStringMapAttributeParamete
 }
 
 func (d *jsiiProxy_DataplexAssetIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataplexAssetIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

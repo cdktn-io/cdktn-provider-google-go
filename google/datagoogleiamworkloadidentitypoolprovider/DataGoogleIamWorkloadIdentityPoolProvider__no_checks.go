@@ -7,6 +7,10 @@ package datagoogleiamworkloadidentitypoolprovider
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) validateGetStringA
 }
 
 func (d *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleIamWorkloadIdentityPoolProvider) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

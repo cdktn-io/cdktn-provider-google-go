@@ -7,6 +7,10 @@ package biglakeicebergtableiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeIcebergTableIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeIcebergTableIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeIcebergTableIamMember) validateGetStringMapAttributePa
 }
 
 func (b *jsiiProxy_BiglakeIcebergTableIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeIcebergTableIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

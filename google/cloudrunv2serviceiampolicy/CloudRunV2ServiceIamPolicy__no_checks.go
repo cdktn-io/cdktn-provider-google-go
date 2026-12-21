@@ -7,6 +7,10 @@ package cloudrunv2serviceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudRunV2ServiceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunV2ServiceIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudRunV2ServiceIamPolicy) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_CloudRunV2ServiceIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

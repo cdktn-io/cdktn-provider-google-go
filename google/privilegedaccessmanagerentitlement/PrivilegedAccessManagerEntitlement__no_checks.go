@@ -7,6 +7,10 @@ package privilegedaccessmanagerentitlement
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivilegedAccessManagerEntitlement) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivilegedAccessManagerEntitlement) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivilegedAccessManagerEntitlement) validateGetStringMapAttri
 }
 
 func (p *jsiiProxy_PrivilegedAccessManagerEntitlement) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivilegedAccessManagerEntitlement) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

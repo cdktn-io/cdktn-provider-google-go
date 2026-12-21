@@ -7,6 +7,10 @@ package vmwareenginecluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VmwareengineCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VmwareengineCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VmwareengineCluster) validateGetStringMapAttributeParameters(
 }
 
 func (v *jsiiProxy_VmwareengineCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VmwareengineCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

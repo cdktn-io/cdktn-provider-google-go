@@ -7,6 +7,10 @@ package computedisk
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeDisk) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeDisk) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeDisk) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (c *jsiiProxy_ComputeDisk) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeDisk) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package essentialcontactscontact
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EssentialContactsContact) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EssentialContactsContact) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EssentialContactsContact) validateGetStringMapAttributeParame
 }
 
 func (e *jsiiProxy_EssentialContactsContact) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EssentialContactsContact) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

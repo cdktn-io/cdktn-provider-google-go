@@ -7,6 +7,10 @@ package logginglogscope
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingLogScope) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingLogScope) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingLogScope) validateGetStringMapAttributeParameters(terr
 }
 
 func (l *jsiiProxy_LoggingLogScope) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingLogScope) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package computeregionresizerequest
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionResizeRequest) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionResizeRequest) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionResizeRequest) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_ComputeRegionResizeRequest) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionResizeRequest) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

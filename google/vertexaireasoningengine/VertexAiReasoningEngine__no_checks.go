@@ -7,6 +7,10 @@ package vertexaireasoningengine
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiReasoningEngine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiReasoningEngine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiReasoningEngine) validateGetStringMapAttributeParamet
 }
 
 func (v *jsiiProxy_VertexAiReasoningEngine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiReasoningEngine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package networksecuritymirroringendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityMirroringEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityMirroringEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityMirroringEndpoint) validateGetStringMapAttribu
 }
 
 func (n *jsiiProxy_NetworkSecurityMirroringEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityMirroringEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

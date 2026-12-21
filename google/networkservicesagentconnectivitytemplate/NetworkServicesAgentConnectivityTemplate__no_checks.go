@@ -7,6 +7,10 @@ package networkservicesagentconnectivitytemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesAgentConnectivityTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesAgentConnectivityTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesAgentConnectivityTemplate) validateGetStringMa
 }
 
 func (n *jsiiProxy_NetworkServicesAgentConnectivityTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesAgentConnectivityTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

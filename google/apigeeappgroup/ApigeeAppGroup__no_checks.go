@@ -7,6 +7,10 @@ package apigeeappgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeAppGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeAppGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeAppGroup) validateGetStringMapAttributeParameters(terra
 }
 
 func (a *jsiiProxy_ApigeeAppGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeAppGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

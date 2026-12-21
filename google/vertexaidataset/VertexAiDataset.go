@@ -91,6 +91,9 @@ type VertexAiDataset interface {
 	Timeouts() VertexAiDatasetTimeoutsOutputReference
 	TimeoutsInput() interface{}
 	UpdateTime() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -118,6 +121,9 @@ type VertexAiDataset interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -890,6 +896,17 @@ func VertexAiDataset_TfResourceType() *string {
 	return returns
 }
 
+func (v *jsiiProxy_VertexAiDataset) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := v.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		v,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (v *jsiiProxy_VertexAiDataset) AddMoveTarget(moveTarget *string) {
 	if err := v.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -1078,6 +1095,22 @@ func (v *jsiiProxy_VertexAiDataset) ImportFrom(id *string, provider cdktn.Terraf
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (v *jsiiProxy_VertexAiDataset) InstanceFqn(key interface{}) *string {
+	if err := v.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		v,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (v *jsiiProxy_VertexAiDataset) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

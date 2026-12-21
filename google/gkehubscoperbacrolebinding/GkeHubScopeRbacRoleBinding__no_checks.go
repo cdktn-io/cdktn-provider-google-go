@@ -7,6 +7,10 @@ package gkehubscoperbacrolebinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GkeHubScopeRbacRoleBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GkeHubScopeRbacRoleBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GkeHubScopeRbacRoleBinding) validateGetStringMapAttributePara
 }
 
 func (g *jsiiProxy_GkeHubScopeRbacRoleBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GkeHubScopeRbacRoleBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

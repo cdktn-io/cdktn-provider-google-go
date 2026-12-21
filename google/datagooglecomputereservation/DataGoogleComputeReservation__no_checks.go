@@ -7,6 +7,10 @@ package datagooglecomputereservation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeReservation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeReservation) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeReservation) validateGetStringAttributeParam
 }
 
 func (d *jsiiProxy_DataGoogleComputeReservation) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeReservation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

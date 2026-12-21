@@ -7,6 +7,10 @@ package billingbudget
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BillingBudget) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BillingBudget) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BillingBudget) validateGetStringMapAttributeParameters(terraf
 }
 
 func (b *jsiiProxy_BillingBudget) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BillingBudget) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

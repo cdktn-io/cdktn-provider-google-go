@@ -7,6 +7,10 @@ package sccprojectnotificationconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccProjectNotificationConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccProjectNotificationConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccProjectNotificationConfig) validateGetStringMapAttributePa
 }
 
 func (s *jsiiProxy_SccProjectNotificationConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccProjectNotificationConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

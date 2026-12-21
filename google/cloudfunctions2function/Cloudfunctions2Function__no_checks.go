@@ -7,6 +7,10 @@ package cloudfunctions2function
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_Cloudfunctions2Function) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_Cloudfunctions2Function) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_Cloudfunctions2Function) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_Cloudfunctions2Function) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_Cloudfunctions2Function) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

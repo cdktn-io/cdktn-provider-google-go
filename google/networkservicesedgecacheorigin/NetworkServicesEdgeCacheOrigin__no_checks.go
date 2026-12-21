@@ -7,6 +7,10 @@ package networkservicesedgecacheorigin
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesEdgeCacheOrigin) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesEdgeCacheOrigin) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesEdgeCacheOrigin) validateGetStringMapAttribute
 }
 
 func (n *jsiiProxy_NetworkServicesEdgeCacheOrigin) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesEdgeCacheOrigin) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

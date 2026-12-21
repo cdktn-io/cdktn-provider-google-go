@@ -7,6 +7,10 @@ package oracledatabaseexadbvmcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleDatabaseExadbVmCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleDatabaseExadbVmCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleDatabaseExadbVmCluster) validateGetStringMapAttributePa
 }
 
 func (o *jsiiProxy_OracleDatabaseExadbVmCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleDatabaseExadbVmCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

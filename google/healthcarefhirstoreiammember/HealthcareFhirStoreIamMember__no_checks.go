@@ -7,6 +7,10 @@ package healthcarefhirstoreiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HealthcareFhirStoreIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HealthcareFhirStoreIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HealthcareFhirStoreIamMember) validateGetStringMapAttributePa
 }
 
 func (h *jsiiProxy_HealthcareFhirStoreIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HealthcareFhirStoreIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

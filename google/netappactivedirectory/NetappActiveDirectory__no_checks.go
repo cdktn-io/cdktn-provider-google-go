@@ -7,6 +7,10 @@ package netappactivedirectory
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetappActiveDirectory) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetappActiveDirectory) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetappActiveDirectory) validateGetStringMapAttributeParameter
 }
 
 func (n *jsiiProxy_NetappActiveDirectory) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetappActiveDirectory) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

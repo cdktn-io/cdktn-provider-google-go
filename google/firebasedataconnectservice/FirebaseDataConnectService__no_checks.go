@@ -7,6 +7,10 @@ package firebasedataconnectservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirebaseDataConnectService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseDataConnectService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirebaseDataConnectService) validateGetStringMapAttributePara
 }
 
 func (f *jsiiProxy_FirebaseDataConnectService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseDataConnectService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

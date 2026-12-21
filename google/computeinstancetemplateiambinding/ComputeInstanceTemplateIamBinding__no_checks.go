@@ -7,6 +7,10 @@ package computeinstancetemplateiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeInstanceTemplateIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInstanceTemplateIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeInstanceTemplateIamBinding) validateGetStringMapAttrib
 }
 
 func (c *jsiiProxy_ComputeInstanceTemplateIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeInstanceTemplateIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package vmwareengineexternalaccessrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VmwareengineExternalAccessRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VmwareengineExternalAccessRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VmwareengineExternalAccessRule) validateGetStringMapAttribute
 }
 
 func (v *jsiiProxy_VmwareengineExternalAccessRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VmwareengineExternalAccessRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

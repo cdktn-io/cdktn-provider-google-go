@@ -7,6 +7,10 @@ package computerouternat
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRouterNat) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRouterNat) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRouterNat) validateGetStringMapAttributeParameters(ter
 }
 
 func (c *jsiiProxy_ComputeRouterNat) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRouterNat) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

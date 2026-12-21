@@ -7,6 +7,10 @@ package chroniclecaseclosedefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleCaseCloseDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleCaseCloseDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleCaseCloseDefinition) validateGetStringMapAttributePa
 }
 
 func (c *jsiiProxy_ChronicleCaseCloseDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleCaseCloseDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

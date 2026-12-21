@@ -7,6 +7,10 @@ package datagooglespannerdatabase
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleSpannerDatabase) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleSpannerDatabase) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleSpannerDatabase) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataGoogleSpannerDatabase) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleSpannerDatabase) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

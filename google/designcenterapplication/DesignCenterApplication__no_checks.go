@@ -7,6 +7,10 @@ package designcenterapplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DesignCenterApplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DesignCenterApplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DesignCenterApplication) validateGetStringMapAttributeParamet
 }
 
 func (d *jsiiProxy_DesignCenterApplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DesignCenterApplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagooglevmwareenginensxcredentials
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleVmwareengineNsxCredentials) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleVmwareengineNsxCredentials) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleVmwareengineNsxCredentials) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataGoogleVmwareengineNsxCredentials) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleVmwareengineNsxCredentials) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

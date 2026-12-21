@@ -7,6 +7,10 @@ package datagooglednskeys
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleDnsKeys) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleDnsKeys) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleDnsKeys) validateGetStringAttributeParameters(terra
 }
 
 func (d *jsiiProxy_DataGoogleDnsKeys) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleDnsKeys) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

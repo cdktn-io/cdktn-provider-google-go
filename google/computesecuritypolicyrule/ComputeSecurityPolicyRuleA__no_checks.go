@@ -7,6 +7,10 @@ package computesecuritypolicyrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeSecurityPolicyRuleA) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeSecurityPolicyRuleA) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeSecurityPolicyRuleA) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_ComputeSecurityPolicyRuleA) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeSecurityPolicyRuleA) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

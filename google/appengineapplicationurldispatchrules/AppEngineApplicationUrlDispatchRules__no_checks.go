@@ -7,6 +7,10 @@ package appengineapplicationurldispatchrules
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppEngineApplicationUrlDispatchRules) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppEngineApplicationUrlDispatchRules) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppEngineApplicationUrlDispatchRules) validateGetStringMapAtt
 }
 
 func (a *jsiiProxy_AppEngineApplicationUrlDispatchRules) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppEngineApplicationUrlDispatchRules) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

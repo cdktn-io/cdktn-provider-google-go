@@ -7,6 +7,10 @@ package computehavpngateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeHaVpnGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeHaVpnGateway) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeHaVpnGateway) validateGetStringMapAttributeParameters(
 }
 
 func (c *jsiiProxy_ComputeHaVpnGateway) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeHaVpnGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

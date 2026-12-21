@@ -7,6 +7,10 @@ package vertexaidataset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiDataset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiDataset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiDataset) validateGetStringMapAttributeParameters(terr
 }
 
 func (v *jsiiProxy_VertexAiDataset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiDataset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

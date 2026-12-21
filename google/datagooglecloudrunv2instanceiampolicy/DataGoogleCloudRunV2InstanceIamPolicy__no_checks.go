@@ -7,6 +7,10 @@ package datagooglecloudrunv2instanceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleCloudRunV2InstanceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleCloudRunV2InstanceIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleCloudRunV2InstanceIamPolicy) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataGoogleCloudRunV2InstanceIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleCloudRunV2InstanceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

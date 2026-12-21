@@ -7,6 +7,10 @@ package vertexaicacheconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiCacheConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiCacheConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiCacheConfig) validateGetStringMapAttributeParameters(
 }
 
 func (v *jsiiProxy_VertexAiCacheConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiCacheConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

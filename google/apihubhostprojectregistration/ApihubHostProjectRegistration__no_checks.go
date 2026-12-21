@@ -7,6 +7,10 @@ package apihubhostprojectregistration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApihubHostProjectRegistration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApihubHostProjectRegistration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApihubHostProjectRegistration) validateGetStringMapAttributeP
 }
 
 func (a *jsiiProxy_ApihubHostProjectRegistration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApihubHostProjectRegistration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

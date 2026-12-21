@@ -7,6 +7,10 @@ package identityplatformtenantinboundsamlconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IdentityPlatformTenantInboundSamlConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IdentityPlatformTenantInboundSamlConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IdentityPlatformTenantInboundSamlConfig) validateGetStringMap
 }
 
 func (i *jsiiProxy_IdentityPlatformTenantInboundSamlConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IdentityPlatformTenantInboundSamlConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

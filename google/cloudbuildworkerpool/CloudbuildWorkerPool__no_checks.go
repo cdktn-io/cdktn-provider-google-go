@@ -7,6 +7,10 @@ package cloudbuildworkerpool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudbuildWorkerPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudbuildWorkerPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudbuildWorkerPool) validateGetStringMapAttributeParameters
 }
 
 func (c *jsiiProxy_CloudbuildWorkerPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudbuildWorkerPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package kmsprojectautokeyconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KmsProjectAutokeyConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KmsProjectAutokeyConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KmsProjectAutokeyConfig) validateGetStringMapAttributeParamet
 }
 
 func (k *jsiiProxy_KmsProjectAutokeyConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KmsProjectAutokeyConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

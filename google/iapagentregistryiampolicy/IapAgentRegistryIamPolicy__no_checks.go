@@ -7,6 +7,10 @@ package iapagentregistryiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapAgentRegistryIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapAgentRegistryIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapAgentRegistryIamPolicy) validateGetStringMapAttributeParam
 }
 
 func (i *jsiiProxy_IapAgentRegistryIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapAgentRegistryIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

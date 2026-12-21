@@ -7,6 +7,10 @@ package monitoringservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringService) validateGetStringMapAttributeParameters(te
 }
 
 func (m *jsiiProxy_MonitoringService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

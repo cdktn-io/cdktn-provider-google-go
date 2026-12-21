@@ -7,6 +7,10 @@ package redisclusterusercreatedconnections
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RedisClusterUserCreatedConnections) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RedisClusterUserCreatedConnections) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RedisClusterUserCreatedConnections) validateGetStringMapAttri
 }
 
 func (r *jsiiProxy_RedisClusterUserCreatedConnections) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RedisClusterUserCreatedConnections) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package biglakehivedatabaseiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeHiveDatabaseIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeHiveDatabaseIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeHiveDatabaseIamPolicy) validateGetStringMapAttributePa
 }
 
 func (b *jsiiProxy_BiglakeHiveDatabaseIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeHiveDatabaseIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package monitoringcustomservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringCustomService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringCustomService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringCustomService) validateGetStringMapAttributeParamet
 }
 
 func (m *jsiiProxy_MonitoringCustomService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringCustomService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

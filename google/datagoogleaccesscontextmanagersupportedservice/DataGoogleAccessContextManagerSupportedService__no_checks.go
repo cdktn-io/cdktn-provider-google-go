@@ -7,6 +7,10 @@ package datagoogleaccesscontextmanagersupportedservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleAccessContextManagerSupportedService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleAccessContextManagerSupportedService) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleAccessContextManagerSupportedService) validateGetSt
 }
 
 func (d *jsiiProxy_DataGoogleAccessContextManagerSupportedService) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleAccessContextManagerSupportedService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package logginglinkeddataset
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingLinkedDataset) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingLinkedDataset) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingLinkedDataset) validateGetStringMapAttributeParameters
 }
 
 func (l *jsiiProxy_LoggingLinkedDataset) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingLinkedDataset) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

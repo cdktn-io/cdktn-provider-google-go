@@ -7,6 +7,10 @@ package datacatalogtagtemplateiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataCatalogTagTemplateIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataCatalogTagTemplateIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataCatalogTagTemplateIamMember) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DataCatalogTagTemplateIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataCatalogTagTemplateIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

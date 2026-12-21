@@ -7,6 +7,10 @@ package computemanagedsslcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeManagedSslCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeManagedSslCertificate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeManagedSslCertificate) validateGetStringMapAttributePa
 }
 
 func (c *jsiiProxy_ComputeManagedSslCertificate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeManagedSslCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

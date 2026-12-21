@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.iamWorkloadIdentityPool.IamWorkloadIdentityPool",
 		reflect.TypeOf((*IamWorkloadIdentityPool)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "attestationRules", GoGetter: "AttestationRules"},
@@ -51,6 +52,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "inlineCertificateIssuanceConfigInput", GoGetter: "InlineCertificateIssuanceConfigInput"},
 			_jsii_.MemberProperty{JsiiProperty: "inlineTrustConfig", GoGetter: "InlineTrustConfig"},
 			_jsii_.MemberProperty{JsiiProperty: "inlineTrustConfigInput", GoGetter: "InlineTrustConfigInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberMethod{JsiiMethod: "markWriteOnlyAttribute", GoMethod: "MarkWriteOnlyAttribute"},

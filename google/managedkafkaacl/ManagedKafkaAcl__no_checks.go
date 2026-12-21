@@ -7,6 +7,10 @@ package managedkafkaacl
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedKafkaAcl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedKafkaAcl) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedKafkaAcl) validateGetStringMapAttributeParameters(terr
 }
 
 func (m *jsiiProxy_ManagedKafkaAcl) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedKafkaAcl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

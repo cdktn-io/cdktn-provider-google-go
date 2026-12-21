@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-google.computeSubnetwork.ComputeSubnetwork",
 		reflect.TypeOf((*ComputeSubnetwork)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "allowSubnetCidrRoutesOverlap", GoGetter: "AllowSubnetCidrRoutesOverlap"},
@@ -48,6 +49,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "internalIpv6Prefix", GoGetter: "InternalIpv6Prefix"},
 			_jsii_.MemberProperty{JsiiProperty: "internalIpv6PrefixInput", GoGetter: "InternalIpv6PrefixInput"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},

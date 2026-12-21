@@ -7,6 +7,10 @@ package cesapprootagentassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CesAppRootAgentAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesAppRootAgentAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CesAppRootAgentAssociation) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_CesAppRootAgentAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesAppRootAgentAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

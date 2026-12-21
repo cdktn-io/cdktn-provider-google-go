@@ -7,6 +7,10 @@ package apihubplugininstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApihubPluginInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApihubPluginInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApihubPluginInstance) validateGetStringMapAttributeParameters
 }
 
 func (a *jsiiProxy_ApihubPluginInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApihubPluginInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

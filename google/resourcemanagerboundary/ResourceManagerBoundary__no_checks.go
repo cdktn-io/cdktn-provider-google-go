@@ -7,6 +7,10 @@ package resourcemanagerboundary
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceManagerBoundary) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceManagerBoundary) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceManagerBoundary) validateGetStringMapAttributeParamet
 }
 
 func (r *jsiiProxy_ResourceManagerBoundary) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceManagerBoundary) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

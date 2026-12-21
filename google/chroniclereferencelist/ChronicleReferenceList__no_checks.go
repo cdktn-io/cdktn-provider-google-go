@@ -7,6 +7,10 @@ package chroniclereferencelist
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleReferenceList) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleReferenceList) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleReferenceList) validateGetStringMapAttributeParamete
 }
 
 func (c *jsiiProxy_ChronicleReferenceList) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleReferenceList) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

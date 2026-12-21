@@ -7,6 +7,10 @@ package clouddeploytarget
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ClouddeployTarget) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ClouddeployTarget) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ClouddeployTarget) validateGetStringMapAttributeParameters(te
 }
 
 func (c *jsiiProxy_ClouddeployTarget) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ClouddeployTarget) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

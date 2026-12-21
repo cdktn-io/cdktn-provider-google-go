@@ -7,6 +7,10 @@ package apikeyskey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApikeysKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApikeysKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApikeysKey) validateGetStringMapAttributeParameters(terraform
 }
 
 func (a *jsiiProxy_ApikeysKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApikeysKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

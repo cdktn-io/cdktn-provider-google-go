@@ -7,6 +7,10 @@ package vmwareenginenetwork
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VmwareengineNetwork) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VmwareengineNetwork) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VmwareengineNetwork) validateGetStringMapAttributeParameters(
 }
 
 func (v *jsiiProxy_VmwareengineNetwork) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VmwareengineNetwork) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

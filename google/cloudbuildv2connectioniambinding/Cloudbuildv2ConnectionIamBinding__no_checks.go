@@ -7,6 +7,10 @@ package cloudbuildv2connectioniambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_Cloudbuildv2ConnectionIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_Cloudbuildv2ConnectionIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_Cloudbuildv2ConnectionIamBinding) validateGetStringMapAttribu
 }
 
 func (c *jsiiProxy_Cloudbuildv2ConnectionIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_Cloudbuildv2ConnectionIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

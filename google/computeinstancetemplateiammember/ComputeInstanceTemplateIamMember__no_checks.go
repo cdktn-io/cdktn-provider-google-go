@@ -7,6 +7,10 @@ package computeinstancetemplateiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeInstanceTemplateIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInstanceTemplateIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeInstanceTemplateIamMember) validateGetStringMapAttribu
 }
 
 func (c *jsiiProxy_ComputeInstanceTemplateIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeInstanceTemplateIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

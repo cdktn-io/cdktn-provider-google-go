@@ -7,6 +7,10 @@ package kmscryptokeyversion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KmsCryptoKeyVersion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KmsCryptoKeyVersion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KmsCryptoKeyVersion) validateGetStringMapAttributeParameters(
 }
 
 func (k *jsiiProxy_KmsCryptoKeyVersion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KmsCryptoKeyVersion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

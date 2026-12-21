@@ -7,6 +7,10 @@ package bigquerydatapolicyv2datapolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateGetStringMapAttribute
 }
 
 func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryDatapolicyv2DataPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

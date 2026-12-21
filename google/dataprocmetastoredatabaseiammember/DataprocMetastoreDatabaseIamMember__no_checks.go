@@ -7,6 +7,10 @@ package dataprocmetastoredatabaseiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocMetastoreDatabaseIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocMetastoreDatabaseIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocMetastoreDatabaseIamMember) validateGetStringMapAttri
 }
 
 func (d *jsiiProxy_DataprocMetastoreDatabaseIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocMetastoreDatabaseIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

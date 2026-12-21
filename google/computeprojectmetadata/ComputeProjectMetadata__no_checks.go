@@ -7,6 +7,10 @@ package computeprojectmetadata
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeProjectMetadata) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeProjectMetadata) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeProjectMetadata) validateGetStringMapAttributeParamete
 }
 
 func (c *jsiiProxy_ComputeProjectMetadata) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeProjectMetadata) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package chroniclewatchlist
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleWatchlist) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleWatchlist) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleWatchlist) validateGetStringMapAttributeParameters(t
 }
 
 func (c *jsiiProxy_ChronicleWatchlist) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleWatchlist) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

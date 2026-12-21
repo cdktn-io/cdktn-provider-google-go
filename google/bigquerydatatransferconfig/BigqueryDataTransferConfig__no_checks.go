@@ -7,6 +7,10 @@ package bigquerydatatransferconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryDataTransferConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryDataTransferConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryDataTransferConfig) validateGetStringMapAttributePara
 }
 
 func (b *jsiiProxy_BigqueryDataTransferConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryDataTransferConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

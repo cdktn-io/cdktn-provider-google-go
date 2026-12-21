@@ -7,6 +7,10 @@ package computeglobalnetworkendpointgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeGlobalNetworkEndpointGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeGlobalNetworkEndpointGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeGlobalNetworkEndpointGroup) validateGetStringMapAttrib
 }
 
 func (c *jsiiProxy_ComputeGlobalNetworkEndpointGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeGlobalNetworkEndpointGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

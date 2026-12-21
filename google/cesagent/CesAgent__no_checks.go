@@ -7,6 +7,10 @@ package cesagent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CesAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CesAgent) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (c *jsiiProxy_CesAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

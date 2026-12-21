@@ -7,6 +7,10 @@ package chronicleruledeployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleRuleDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleRuleDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleRuleDeployment) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_ChronicleRuleDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleRuleDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

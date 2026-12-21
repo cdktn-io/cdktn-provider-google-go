@@ -7,6 +7,10 @@ package vpcaccessconnector
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VpcAccessConnector) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VpcAccessConnector) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VpcAccessConnector) validateGetStringMapAttributeParameters(t
 }
 
 func (v *jsiiProxy_VpcAccessConnector) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VpcAccessConnector) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

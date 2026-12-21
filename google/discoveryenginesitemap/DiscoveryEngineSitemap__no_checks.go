@@ -7,6 +7,10 @@ package discoveryenginesitemap
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiscoveryEngineSitemap) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiscoveryEngineSitemap) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiscoveryEngineSitemap) validateGetStringMapAttributeParamete
 }
 
 func (d *jsiiProxy_DiscoveryEngineSitemap) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiscoveryEngineSitemap) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

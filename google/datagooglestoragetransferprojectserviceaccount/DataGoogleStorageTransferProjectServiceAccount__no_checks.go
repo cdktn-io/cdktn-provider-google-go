@@ -7,6 +7,10 @@ package datagooglestoragetransferprojectserviceaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleStorageTransferProjectServiceAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleStorageTransferProjectServiceAccount) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleStorageTransferProjectServiceAccount) validateGetSt
 }
 
 func (d *jsiiProxy_DataGoogleStorageTransferProjectServiceAccount) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleStorageTransferProjectServiceAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

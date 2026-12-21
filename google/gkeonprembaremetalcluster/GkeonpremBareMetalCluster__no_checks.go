@@ -7,6 +7,10 @@ package gkeonprembaremetalcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GkeonpremBareMetalCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GkeonpremBareMetalCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GkeonpremBareMetalCluster) validateGetStringMapAttributeParam
 }
 
 func (g *jsiiProxy_GkeonpremBareMetalCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GkeonpremBareMetalCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

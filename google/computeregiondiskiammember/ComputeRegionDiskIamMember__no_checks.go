@@ -7,6 +7,10 @@ package computeregiondiskiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionDiskIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionDiskIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionDiskIamMember) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_ComputeRegionDiskIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionDiskIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

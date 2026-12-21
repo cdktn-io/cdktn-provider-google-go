@@ -7,6 +7,10 @@ package monitoringnotificationchannel
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringNotificationChannel) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringNotificationChannel) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringNotificationChannel) validateGetStringMapAttributeP
 }
 
 func (m *jsiiProxy_MonitoringNotificationChannel) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringNotificationChannel) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

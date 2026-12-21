@@ -7,6 +7,10 @@ package iapwebcloudrunserviceiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapWebCloudRunServiceIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapWebCloudRunServiceIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapWebCloudRunServiceIamBinding) validateGetStringMapAttribut
 }
 
 func (i *jsiiProxy_IapWebCloudRunServiceIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapWebCloudRunServiceIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

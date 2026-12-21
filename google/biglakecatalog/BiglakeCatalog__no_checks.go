@@ -7,6 +7,10 @@ package biglakecatalog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeCatalog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeCatalog) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeCatalog) validateGetStringMapAttributeParameters(terra
 }
 
 func (b *jsiiProxy_BiglakeCatalog) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeCatalog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

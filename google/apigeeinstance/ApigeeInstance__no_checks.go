@@ -7,6 +7,10 @@ package apigeeinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeInstance) validateGetStringMapAttributeParameters(terra
 }
 
 func (a *jsiiProxy_ApigeeInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

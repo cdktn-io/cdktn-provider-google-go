@@ -7,6 +7,10 @@ package discoveryenginelicenseconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiscoveryEngineLicenseConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiscoveryEngineLicenseConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiscoveryEngineLicenseConfig) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DiscoveryEngineLicenseConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiscoveryEngineLicenseConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package geminireleasechannelsetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiReleaseChannelSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiReleaseChannelSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiReleaseChannelSetting) validateGetStringMapAttributePar
 }
 
 func (g *jsiiProxy_GeminiReleaseChannelSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiReleaseChannelSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package firebaseappcheckdevicecheckconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirebaseAppCheckDeviceCheckConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseAppCheckDeviceCheckConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirebaseAppCheckDeviceCheckConfig) validateGetStringMapAttrib
 }
 
 func (f *jsiiProxy_FirebaseAppCheckDeviceCheckConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseAppCheckDeviceCheckConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

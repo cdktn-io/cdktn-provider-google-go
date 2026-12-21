@@ -7,6 +7,10 @@ package firebaseapphostingdefaultdomain
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirebaseAppHostingDefaultDomain) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseAppHostingDefaultDomain) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirebaseAppHostingDefaultDomain) validateGetStringMapAttribut
 }
 
 func (f *jsiiProxy_FirebaseAppHostingDefaultDomain) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseAppHostingDefaultDomain) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

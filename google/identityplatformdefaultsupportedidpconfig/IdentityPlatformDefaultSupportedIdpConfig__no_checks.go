@@ -7,6 +7,10 @@ package identityplatformdefaultsupportedidpconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IdentityPlatformDefaultSupportedIdpConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IdentityPlatformDefaultSupportedIdpConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IdentityPlatformDefaultSupportedIdpConfig) validateGetStringM
 }
 
 func (i *jsiiProxy_IdentityPlatformDefaultSupportedIdpConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IdentityPlatformDefaultSupportedIdpConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package accesscontextmanagergcpuseraccessbinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccessContextManagerGcpUserAccessBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccessContextManagerGcpUserAccessBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccessContextManagerGcpUserAccessBinding) validateGetStringMa
 }
 
 func (a *jsiiProxy_AccessContextManagerGcpUserAccessBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccessContextManagerGcpUserAccessBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package projectiamauditconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_ProjectIamAuditConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_ProjectIamAuditConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_ProjectIamAuditConfig) validateGetStringMapAttributeParameter
 }
 
 func (p *jsiiProxy_ProjectIamAuditConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_ProjectIamAuditConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

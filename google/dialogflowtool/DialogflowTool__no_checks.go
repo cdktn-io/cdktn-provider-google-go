@@ -7,6 +7,10 @@ package dialogflowtool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DialogflowTool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DialogflowTool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DialogflowTool) validateGetStringMapAttributeParameters(terra
 }
 
 func (d *jsiiProxy_DialogflowTool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DialogflowTool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

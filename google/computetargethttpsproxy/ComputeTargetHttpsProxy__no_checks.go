@@ -7,6 +7,10 @@ package computetargethttpsproxy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeTargetHttpsProxy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeTargetHttpsProxy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeTargetHttpsProxy) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_ComputeTargetHttpsProxy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeTargetHttpsProxy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

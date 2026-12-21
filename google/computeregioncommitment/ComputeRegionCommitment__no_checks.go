@@ -7,6 +7,10 @@ package computeregioncommitment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionCommitment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionCommitment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionCommitment) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_ComputeRegionCommitment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionCommitment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

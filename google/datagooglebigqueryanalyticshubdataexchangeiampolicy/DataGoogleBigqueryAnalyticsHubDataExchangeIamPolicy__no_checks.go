@@ -7,6 +7,10 @@ package datagooglebigqueryanalyticshubdataexchangeiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleBigqueryAnalyticsHubDataExchangeIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleBigqueryAnalyticsHubDataExchangeIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleBigqueryAnalyticsHubDataExchangeIamPolicy) validate
 }
 
 func (d *jsiiProxy_DataGoogleBigqueryAnalyticsHubDataExchangeIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleBigqueryAnalyticsHubDataExchangeIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

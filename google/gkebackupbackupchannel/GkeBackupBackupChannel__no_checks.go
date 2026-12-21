@@ -7,6 +7,10 @@ package gkebackupbackupchannel
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GkeBackupBackupChannel) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GkeBackupBackupChannel) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GkeBackupBackupChannel) validateGetStringMapAttributeParamete
 }
 
 func (g *jsiiProxy_GkeBackupBackupChannel) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GkeBackupBackupChannel) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

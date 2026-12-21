@@ -7,6 +7,10 @@ package healthcaredicomstore
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HealthcareDicomStore) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HealthcareDicomStore) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HealthcareDicomStore) validateGetStringMapAttributeParameters
 }
 
 func (h *jsiiProxy_HealthcareDicomStore) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HealthcareDicomStore) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

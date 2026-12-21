@@ -7,6 +7,10 @@ package dialogflowsiptrunk
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DialogflowSipTrunk) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DialogflowSipTrunk) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DialogflowSipTrunk) validateGetStringMapAttributeParameters(t
 }
 
 func (d *jsiiProxy_DialogflowSipTrunk) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DialogflowSipTrunk) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

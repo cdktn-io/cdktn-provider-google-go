@@ -7,6 +7,10 @@ package sccmanagementorganizationeventthreatdetectioncustommodule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccManagementOrganizationEventThreatDetectionCustomModule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccManagementOrganizationEventThreatDetectionCustomModule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccManagementOrganizationEventThreatDetectionCustomModule) va
 }
 
 func (s *jsiiProxy_SccManagementOrganizationEventThreatDetectionCustomModule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccManagementOrganizationEventThreatDetectionCustomModule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

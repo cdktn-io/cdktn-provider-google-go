@@ -7,6 +7,10 @@ package observabilitylink
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_ObservabilityLink) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityLink) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_ObservabilityLink) validateGetStringMapAttributeParameters(te
 }
 
 func (o *jsiiProxy_ObservabilityLink) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityLink) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

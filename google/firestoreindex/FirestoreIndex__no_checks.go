@@ -7,6 +7,10 @@ package firestoreindex
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirestoreIndex) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirestoreIndex) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirestoreIndex) validateGetStringMapAttributeParameters(terra
 }
 
 func (f *jsiiProxy_FirestoreIndex) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirestoreIndex) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

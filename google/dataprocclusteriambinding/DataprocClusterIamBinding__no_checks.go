@@ -7,6 +7,10 @@ package dataprocclusteriambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocClusterIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocClusterIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocClusterIamBinding) validateGetStringMapAttributeParam
 }
 
 func (d *jsiiProxy_DataprocClusterIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocClusterIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

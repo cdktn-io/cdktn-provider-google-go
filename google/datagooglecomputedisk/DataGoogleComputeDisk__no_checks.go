@@ -7,6 +7,10 @@ package datagooglecomputedisk
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeDisk) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeDisk) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeDisk) validateGetStringAttributeParameters(t
 }
 
 func (d *jsiiProxy_DataGoogleComputeDisk) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeDisk) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

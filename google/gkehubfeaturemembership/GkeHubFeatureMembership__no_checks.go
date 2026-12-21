@@ -7,6 +7,10 @@ package gkehubfeaturemembership
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GkeHubFeatureMembership) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GkeHubFeatureMembership) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GkeHubFeatureMembership) validateGetStringMapAttributeParamet
 }
 
 func (g *jsiiProxy_GkeHubFeatureMembership) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GkeHubFeatureMembership) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

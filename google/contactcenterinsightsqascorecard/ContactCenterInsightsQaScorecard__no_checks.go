@@ -7,6 +7,10 @@ package contactcenterinsightsqascorecard
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContactCenterInsightsQaScorecard) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContactCenterInsightsQaScorecard) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContactCenterInsightsQaScorecard) validateGetStringMapAttribu
 }
 
 func (c *jsiiProxy_ContactCenterInsightsQaScorecard) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContactCenterInsightsQaScorecard) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

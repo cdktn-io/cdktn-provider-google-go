@@ -7,6 +7,10 @@ package datafusioninstanceiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataFusionInstanceIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataFusionInstanceIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataFusionInstanceIamBinding) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DataFusionInstanceIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataFusionInstanceIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

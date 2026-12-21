@@ -7,6 +7,10 @@ package spannerbackupschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpannerBackupSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpannerBackupSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpannerBackupSchedule) validateGetStringMapAttributeParameter
 }
 
 func (s *jsiiProxy_SpannerBackupSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpannerBackupSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

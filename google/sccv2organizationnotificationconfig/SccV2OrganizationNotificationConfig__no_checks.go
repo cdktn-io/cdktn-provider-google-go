@@ -7,6 +7,10 @@ package sccv2organizationnotificationconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccV2OrganizationNotificationConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccV2OrganizationNotificationConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccV2OrganizationNotificationConfig) validateGetStringMapAttr
 }
 
 func (s *jsiiProxy_SccV2OrganizationNotificationConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccV2OrganizationNotificationConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

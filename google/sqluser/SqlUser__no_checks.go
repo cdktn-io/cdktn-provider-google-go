@@ -7,6 +7,10 @@ package sqluser
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SqlUser) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SqlUser) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SqlUser) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (s *jsiiProxy_SqlUser) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SqlUser) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

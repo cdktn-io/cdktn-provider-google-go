@@ -7,6 +7,10 @@ package containeranalysisoccurrence
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAnalysisOccurrence) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAnalysisOccurrence) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAnalysisOccurrence) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_ContainerAnalysisOccurrence) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAnalysisOccurrence) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

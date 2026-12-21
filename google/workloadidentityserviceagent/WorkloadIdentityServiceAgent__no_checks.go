@@ -7,6 +7,10 @@ package workloadidentityserviceagent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkloadIdentityServiceAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkloadIdentityServiceAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkloadIdentityServiceAgent) validateGetStringMapAttributePa
 }
 
 func (w *jsiiProxy_WorkloadIdentityServiceAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkloadIdentityServiceAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

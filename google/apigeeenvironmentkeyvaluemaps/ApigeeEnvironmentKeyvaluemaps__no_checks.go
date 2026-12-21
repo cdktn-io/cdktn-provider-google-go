@@ -7,6 +7,10 @@ package apigeeenvironmentkeyvaluemaps
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeEnvironmentKeyvaluemaps) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeEnvironmentKeyvaluemaps) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeEnvironmentKeyvaluemaps) validateGetStringMapAttributeP
 }
 
 func (a *jsiiProxy_ApigeeEnvironmentKeyvaluemaps) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeEnvironmentKeyvaluemaps) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

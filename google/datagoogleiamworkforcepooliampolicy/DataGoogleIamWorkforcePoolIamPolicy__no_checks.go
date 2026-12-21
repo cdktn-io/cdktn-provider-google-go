@@ -7,6 +7,10 @@ package datagoogleiamworkforcepooliampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleIamWorkforcePoolIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleIamWorkforcePoolIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleIamWorkforcePoolIamPolicy) validateGetStringAttribu
 }
 
 func (d *jsiiProxy_DataGoogleIamWorkforcePoolIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleIamWorkforcePoolIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

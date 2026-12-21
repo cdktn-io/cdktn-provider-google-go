@@ -7,6 +7,10 @@ package bigqueryreservationassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryReservationAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryReservationAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryReservationAssignment) validateGetStringMapAttributeP
 }
 
 func (b *jsiiProxy_BigqueryReservationAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryReservationAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

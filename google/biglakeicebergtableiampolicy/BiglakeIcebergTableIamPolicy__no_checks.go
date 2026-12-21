@@ -7,6 +7,10 @@ package biglakeicebergtableiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeIcebergTableIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeIcebergTableIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeIcebergTableIamPolicy) validateGetStringMapAttributePa
 }
 
 func (b *jsiiProxy_BiglakeIcebergTableIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeIcebergTableIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

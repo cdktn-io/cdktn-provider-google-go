@@ -7,6 +7,10 @@ package loggingfolderexclusion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingFolderExclusion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingFolderExclusion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingFolderExclusion) validateGetStringMapAttributeParamete
 }
 
 func (l *jsiiProxy_LoggingFolderExclusion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingFolderExclusion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

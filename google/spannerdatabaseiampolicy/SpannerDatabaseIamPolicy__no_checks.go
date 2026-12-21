@@ -7,6 +7,10 @@ package spannerdatabaseiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SpannerDatabaseIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SpannerDatabaseIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SpannerDatabaseIamPolicy) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_SpannerDatabaseIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SpannerDatabaseIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

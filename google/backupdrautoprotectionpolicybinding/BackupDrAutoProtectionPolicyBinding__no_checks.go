@@ -7,6 +7,10 @@ package backupdrautoprotectionpolicybinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BackupDrAutoProtectionPolicyBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BackupDrAutoProtectionPolicyBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BackupDrAutoProtectionPolicyBinding) validateGetStringMapAttr
 }
 
 func (b *jsiiProxy_BackupDrAutoProtectionPolicyBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BackupDrAutoProtectionPolicyBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

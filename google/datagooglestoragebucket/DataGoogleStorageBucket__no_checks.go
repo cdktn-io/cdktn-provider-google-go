@@ -7,6 +7,10 @@ package datagooglestoragebucket
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleStorageBucket) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleStorageBucket) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleStorageBucket) validateGetStringAttributeParameters
 }
 
 func (d *jsiiProxy_DataGoogleStorageBucket) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleStorageBucket) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package vertexaiindexendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiIndexEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiIndexEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiIndexEndpoint) validateGetStringMapAttributeParameter
 }
 
 func (v *jsiiProxy_VertexAiIndexEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiIndexEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

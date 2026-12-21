@@ -7,6 +7,10 @@ package memorystoreinstancedesiredusercreatedendpoints
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MemorystoreInstanceDesiredUserCreatedEndpoints) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MemorystoreInstanceDesiredUserCreatedEndpoints) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MemorystoreInstanceDesiredUserCreatedEndpoints) validateGetSt
 }
 
 func (m *jsiiProxy_MemorystoreInstanceDesiredUserCreatedEndpoints) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MemorystoreInstanceDesiredUserCreatedEndpoints) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

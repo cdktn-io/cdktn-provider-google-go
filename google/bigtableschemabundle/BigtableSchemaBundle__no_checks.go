@@ -7,6 +7,10 @@ package bigtableschemabundle
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigtableSchemaBundle) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigtableSchemaBundle) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigtableSchemaBundle) validateGetStringMapAttributeParameters
 }
 
 func (b *jsiiProxy_BigtableSchemaBundle) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigtableSchemaBundle) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

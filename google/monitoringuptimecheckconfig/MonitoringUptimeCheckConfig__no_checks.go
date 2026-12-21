@@ -7,6 +7,10 @@ package monitoringuptimecheckconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringUptimeCheckConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringUptimeCheckConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringUptimeCheckConfig) validateGetStringMapAttributePar
 }
 
 func (m *jsiiProxy_MonitoringUptimeCheckConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringUptimeCheckConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

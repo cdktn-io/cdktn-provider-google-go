@@ -7,6 +7,10 @@ package apigeeflowhook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeFlowhook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeFlowhook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeFlowhook) validateGetStringMapAttributeParameters(terra
 }
 
 func (a *jsiiProxy_ApigeeFlowhook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeFlowhook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

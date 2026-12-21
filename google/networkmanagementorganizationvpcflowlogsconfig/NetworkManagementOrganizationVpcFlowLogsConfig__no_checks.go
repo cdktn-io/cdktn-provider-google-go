@@ -7,6 +7,10 @@ package networkmanagementorganizationvpcflowlogsconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkManagementOrganizationVpcFlowLogsConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkManagementOrganizationVpcFlowLogsConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkManagementOrganizationVpcFlowLogsConfig) validateGetSt
 }
 
 func (n *jsiiProxy_NetworkManagementOrganizationVpcFlowLogsConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkManagementOrganizationVpcFlowLogsConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

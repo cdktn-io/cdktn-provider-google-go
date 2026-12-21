@@ -7,6 +7,10 @@ package computeregioninstantsnapshot
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionInstantSnapshot) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionInstantSnapshot) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionInstantSnapshot) validateGetStringMapAttributePa
 }
 
 func (c *jsiiProxy_ComputeRegionInstantSnapshot) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionInstantSnapshot) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

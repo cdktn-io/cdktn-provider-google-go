@@ -7,6 +7,10 @@ package appengineflexibleappversion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppEngineFlexibleAppVersion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppEngineFlexibleAppVersion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppEngineFlexibleAppVersion) validateGetStringMapAttributePar
 }
 
 func (a *jsiiProxy_AppEngineFlexibleAppVersion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppEngineFlexibleAppVersion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

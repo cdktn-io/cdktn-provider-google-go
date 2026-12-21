@@ -7,6 +7,10 @@ package sccmuteconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccMuteConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccMuteConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccMuteConfig) validateGetStringMapAttributeParameters(terraf
 }
 
 func (s *jsiiProxy_SccMuteConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccMuteConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

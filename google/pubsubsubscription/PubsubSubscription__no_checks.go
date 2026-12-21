@@ -7,6 +7,10 @@ package pubsubsubscription
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PubsubSubscription) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PubsubSubscription) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PubsubSubscription) validateGetStringMapAttributeParameters(t
 }
 
 func (p *jsiiProxy_PubsubSubscription) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PubsubSubscription) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

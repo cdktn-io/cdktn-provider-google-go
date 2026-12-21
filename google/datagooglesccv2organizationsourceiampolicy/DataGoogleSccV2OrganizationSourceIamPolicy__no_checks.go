@@ -7,6 +7,10 @@ package datagooglesccv2organizationsourceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleSccV2OrganizationSourceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleSccV2OrganizationSourceIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleSccV2OrganizationSourceIamPolicy) validateGetString
 }
 
 func (d *jsiiProxy_DataGoogleSccV2OrganizationSourceIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleSccV2OrganizationSourceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

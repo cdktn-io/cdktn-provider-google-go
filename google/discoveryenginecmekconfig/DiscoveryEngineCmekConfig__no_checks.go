@@ -7,6 +7,10 @@ package discoveryenginecmekconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiscoveryEngineCmekConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiscoveryEngineCmekConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiscoveryEngineCmekConfig) validateGetStringMapAttributeParam
 }
 
 func (d *jsiiProxy_DiscoveryEngineCmekConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiscoveryEngineCmekConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

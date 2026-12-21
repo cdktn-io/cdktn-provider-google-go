@@ -7,6 +7,10 @@ package networksecurityfirewallendpointassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityFirewallEndpointAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityFirewallEndpointAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityFirewallEndpointAssociation) validateGetString
 }
 
 func (n *jsiiProxy_NetworkSecurityFirewallEndpointAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityFirewallEndpointAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

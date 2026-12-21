@@ -7,6 +7,10 @@ package documentaischemaversion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DocumentAiSchemaVersion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DocumentAiSchemaVersion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DocumentAiSchemaVersion) validateGetStringMapAttributeParamet
 }
 
 func (d *jsiiProxy_DocumentAiSchemaVersion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DocumentAiSchemaVersion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

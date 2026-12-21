@@ -7,6 +7,10 @@ package sccv2foldermuteconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccV2FolderMuteConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccV2FolderMuteConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccV2FolderMuteConfig) validateGetStringMapAttributeParameter
 }
 
 func (s *jsiiProxy_SccV2FolderMuteConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccV2FolderMuteConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package computeinterconnectattachmentgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeInterconnectAttachmentGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInterconnectAttachmentGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeInterconnectAttachmentGroup) validateGetStringMapAttri
 }
 
 func (c *jsiiProxy_ComputeInterconnectAttachmentGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeInterconnectAttachmentGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package accesscontextmanageraccesspolicyiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccessContextManagerAccessPolicyIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccessContextManagerAccessPolicyIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccessContextManagerAccessPolicyIamPolicy) validateGetStringM
 }
 
 func (a *jsiiProxy_AccessContextManagerAccessPolicyIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccessContextManagerAccessPolicyIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

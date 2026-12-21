@@ -7,6 +7,10 @@ package cloudrunv2jobiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudRunV2JobIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudRunV2JobIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudRunV2JobIamBinding) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_CloudRunV2JobIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2JobIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

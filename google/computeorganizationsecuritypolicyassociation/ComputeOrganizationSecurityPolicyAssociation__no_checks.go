@@ -7,6 +7,10 @@ package computeorganizationsecuritypolicyassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeOrganizationSecurityPolicyAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeOrganizationSecurityPolicyAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeOrganizationSecurityPolicyAssociation) validateGetStri
 }
 
 func (c *jsiiProxy_ComputeOrganizationSecurityPolicyAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeOrganizationSecurityPolicyAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

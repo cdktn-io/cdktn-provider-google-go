@@ -7,6 +7,10 @@ package computepreviewfeature
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputePreviewFeature) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputePreviewFeature) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputePreviewFeature) validateGetStringMapAttributeParameter
 }
 
 func (c *jsiiProxy_ComputePreviewFeature) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputePreviewFeature) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

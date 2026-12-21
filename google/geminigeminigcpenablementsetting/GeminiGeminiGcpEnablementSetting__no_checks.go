@@ -7,6 +7,10 @@ package geminigeminigcpenablementsetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateGetStringMapAttribu
 }
 
 func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiGeminiGcpEnablementSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

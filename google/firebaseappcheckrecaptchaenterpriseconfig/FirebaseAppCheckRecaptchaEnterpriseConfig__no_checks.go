@@ -7,6 +7,10 @@ package firebaseappcheckrecaptchaenterpriseconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirebaseAppCheckRecaptchaEnterpriseConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseAppCheckRecaptchaEnterpriseConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirebaseAppCheckRecaptchaEnterpriseConfig) validateGetStringM
 }
 
 func (f *jsiiProxy_FirebaseAppCheckRecaptchaEnterpriseConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseAppCheckRecaptchaEnterpriseConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

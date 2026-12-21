@@ -7,6 +7,10 @@ package filestorebackup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FilestoreBackup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FilestoreBackup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FilestoreBackup) validateGetStringMapAttributeParameters(terr
 }
 
 func (f *jsiiProxy_FilestoreBackup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FilestoreBackup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

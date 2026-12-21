@@ -7,6 +7,10 @@ package tagstagvalue
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TagsTagValue) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TagsTagValue) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TagsTagValue) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (t *jsiiProxy_TagsTagValue) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TagsTagValue) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

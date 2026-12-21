@@ -7,6 +7,10 @@ package iamaccessboundarypolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IamAccessBoundaryPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IamAccessBoundaryPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IamAccessBoundaryPolicy) validateGetStringMapAttributeParamet
 }
 
 func (i *jsiiProxy_IamAccessBoundaryPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IamAccessBoundaryPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

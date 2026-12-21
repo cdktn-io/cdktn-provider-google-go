@@ -7,6 +7,10 @@ package dataprocgdcapplicationenvironment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocGdcApplicationEnvironment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocGdcApplicationEnvironment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocGdcApplicationEnvironment) validateGetStringMapAttrib
 }
 
 func (d *jsiiProxy_DataprocGdcApplicationEnvironment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocGdcApplicationEnvironment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

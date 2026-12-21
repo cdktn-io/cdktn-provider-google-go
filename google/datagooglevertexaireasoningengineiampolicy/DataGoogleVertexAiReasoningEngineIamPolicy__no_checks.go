@@ -7,6 +7,10 @@ package datagooglevertexaireasoningengineiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleVertexAiReasoningEngineIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleVertexAiReasoningEngineIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleVertexAiReasoningEngineIamPolicy) validateGetString
 }
 
 func (d *jsiiProxy_DataGoogleVertexAiReasoningEngineIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleVertexAiReasoningEngineIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

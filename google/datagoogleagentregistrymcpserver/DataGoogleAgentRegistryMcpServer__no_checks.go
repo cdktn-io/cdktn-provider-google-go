@@ -7,6 +7,10 @@ package datagoogleagentregistrymcpserver
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleAgentRegistryMcpServer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleAgentRegistryMcpServer) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleAgentRegistryMcpServer) validateGetStringAttributeP
 }
 
 func (d *jsiiProxy_DataGoogleAgentRegistryMcpServer) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleAgentRegistryMcpServer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

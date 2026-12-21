@@ -7,6 +7,10 @@ package cloudassetorganizationfeed
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudAssetOrganizationFeed) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudAssetOrganizationFeed) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudAssetOrganizationFeed) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_CloudAssetOrganizationFeed) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudAssetOrganizationFeed) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

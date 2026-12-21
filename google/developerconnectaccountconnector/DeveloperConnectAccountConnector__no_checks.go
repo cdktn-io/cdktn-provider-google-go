@@ -7,6 +7,10 @@ package developerconnectaccountconnector
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DeveloperConnectAccountConnector) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DeveloperConnectAccountConnector) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DeveloperConnectAccountConnector) validateGetStringMapAttribu
 }
 
 func (d *jsiiProxy_DeveloperConnectAccountConnector) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DeveloperConnectAccountConnector) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

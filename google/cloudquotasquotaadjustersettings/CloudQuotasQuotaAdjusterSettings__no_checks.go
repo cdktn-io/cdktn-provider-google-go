@@ -7,6 +7,10 @@ package cloudquotasquotaadjustersettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudQuotasQuotaAdjusterSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudQuotasQuotaAdjusterSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudQuotasQuotaAdjusterSettings) validateGetStringMapAttribu
 }
 
 func (c *jsiiProxy_CloudQuotasQuotaAdjusterSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudQuotasQuotaAdjusterSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package artifactregistryrepository
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ArtifactRegistryRepository) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ArtifactRegistryRepository) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ArtifactRegistryRepository) validateGetStringMapAttributePara
 }
 
 func (a *jsiiProxy_ArtifactRegistryRepository) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ArtifactRegistryRepository) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

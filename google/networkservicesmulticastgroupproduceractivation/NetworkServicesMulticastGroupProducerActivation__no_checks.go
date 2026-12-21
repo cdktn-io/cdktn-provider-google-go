@@ -7,6 +7,10 @@ package networkservicesmulticastgroupproduceractivation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesMulticastGroupProducerActivation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesMulticastGroupProducerActivation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesMulticastGroupProducerActivation) validateGetS
 }
 
 func (n *jsiiProxy_NetworkServicesMulticastGroupProducerActivation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesMulticastGroupProducerActivation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagooglebiglakehivedatabaseiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleBiglakeHiveDatabaseIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleBiglakeHiveDatabaseIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleBiglakeHiveDatabaseIamPolicy) validateGetStringAttr
 }
 
 func (d *jsiiProxy_DataGoogleBiglakeHiveDatabaseIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleBiglakeHiveDatabaseIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

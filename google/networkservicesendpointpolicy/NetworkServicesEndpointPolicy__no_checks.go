@@ -7,6 +7,10 @@ package networkservicesendpointpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesEndpointPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesEndpointPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesEndpointPolicy) validateGetStringMapAttributeP
 }
 
 func (n *jsiiProxy_NetworkServicesEndpointPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesEndpointPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package monitoringslo
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringSlo) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringSlo) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringSlo) validateGetStringMapAttributeParameters(terraf
 }
 
 func (m *jsiiProxy_MonitoringSlo) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSlo) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package discoveryenginesearchengineiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiscoveryEngineSearchEngineIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiscoveryEngineSearchEngineIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiscoveryEngineSearchEngineIamMember) validateGetStringMapAtt
 }
 
 func (d *jsiiProxy_DiscoveryEngineSearchEngineIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiscoveryEngineSearchEngineIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

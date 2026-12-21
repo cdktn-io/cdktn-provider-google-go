@@ -7,6 +7,10 @@ package binaryauthorizationpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BinaryAuthorizationPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BinaryAuthorizationPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BinaryAuthorizationPolicy) validateGetStringMapAttributeParam
 }
 
 func (b *jsiiProxy_BinaryAuthorizationPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BinaryAuthorizationPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

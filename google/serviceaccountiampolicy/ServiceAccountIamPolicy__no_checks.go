@@ -7,6 +7,10 @@ package serviceaccountiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceAccountIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceAccountIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceAccountIamPolicy) validateGetStringMapAttributeParamet
 }
 
 func (s *jsiiProxy_ServiceAccountIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceAccountIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

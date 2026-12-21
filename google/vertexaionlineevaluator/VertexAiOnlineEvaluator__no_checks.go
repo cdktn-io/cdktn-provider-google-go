@@ -7,6 +7,10 @@ package vertexaionlineevaluator
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiOnlineEvaluator) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiOnlineEvaluator) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiOnlineEvaluator) validateGetStringMapAttributeParamet
 }
 
 func (v *jsiiProxy_VertexAiOnlineEvaluator) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiOnlineEvaluator) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

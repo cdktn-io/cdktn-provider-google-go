@@ -7,6 +7,10 @@ package computerouter
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRouter) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRouter) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRouter) validateGetStringMapAttributeParameters(terraf
 }
 
 func (c *jsiiProxy_ComputeRouter) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRouter) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

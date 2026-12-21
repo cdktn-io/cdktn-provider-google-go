@@ -7,6 +7,10 @@ package chronicledatatable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleDataTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleDataTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleDataTable) validateGetStringMapAttributeParameters(t
 }
 
 func (c *jsiiProxy_ChronicleDataTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleDataTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package oracledatabasegoldengateconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleDatabaseGoldengateConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleDatabaseGoldengateConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleDatabaseGoldengateConnection) validateGetStringMapAttri
 }
 
 func (o *jsiiProxy_OracleDatabaseGoldengateConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleDatabaseGoldengateConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

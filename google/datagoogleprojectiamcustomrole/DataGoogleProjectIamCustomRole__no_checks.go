@@ -7,6 +7,10 @@ package datagoogleprojectiamcustomrole
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleProjectIamCustomRole) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleProjectIamCustomRole) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleProjectIamCustomRole) validateGetStringAttributePar
 }
 
 func (d *jsiiProxy_DataGoogleProjectIamCustomRole) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleProjectIamCustomRole) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

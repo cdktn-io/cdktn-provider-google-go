@@ -7,6 +7,10 @@ package chronicleparser
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleParser) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleParser) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleParser) validateGetStringMapAttributeParameters(terr
 }
 
 func (c *jsiiProxy_ChronicleParser) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleParser) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

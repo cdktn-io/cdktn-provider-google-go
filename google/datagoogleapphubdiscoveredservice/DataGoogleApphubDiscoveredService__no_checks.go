@@ -7,6 +7,10 @@ package datagoogleapphubdiscoveredservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleApphubDiscoveredService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleApphubDiscoveredService) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleApphubDiscoveredService) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataGoogleApphubDiscoveredService) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleApphubDiscoveredService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

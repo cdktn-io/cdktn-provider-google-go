@@ -7,6 +7,10 @@ package dataplexglossaryiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataplexGlossaryIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataplexGlossaryIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataplexGlossaryIamPolicy) validateGetStringMapAttributeParam
 }
 
 func (d *jsiiProxy_DataplexGlossaryIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataplexGlossaryIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

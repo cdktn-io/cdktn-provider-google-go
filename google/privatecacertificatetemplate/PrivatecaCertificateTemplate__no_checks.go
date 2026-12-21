@@ -7,6 +7,10 @@ package privatecacertificatetemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PrivatecaCertificateTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PrivatecaCertificateTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PrivatecaCertificateTemplate) validateGetStringMapAttributePa
 }
 
 func (p *jsiiProxy_PrivatecaCertificateTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PrivatecaCertificateTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

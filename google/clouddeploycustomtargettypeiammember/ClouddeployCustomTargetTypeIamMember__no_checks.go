@@ -7,6 +7,10 @@ package clouddeploycustomtargettypeiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ClouddeployCustomTargetTypeIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ClouddeployCustomTargetTypeIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ClouddeployCustomTargetTypeIamMember) validateGetStringMapAtt
 }
 
 func (c *jsiiProxy_ClouddeployCustomTargetTypeIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ClouddeployCustomTargetTypeIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

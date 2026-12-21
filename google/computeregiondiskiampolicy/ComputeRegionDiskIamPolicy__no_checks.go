@@ -7,6 +7,10 @@ package computeregiondiskiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionDiskIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionDiskIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionDiskIamPolicy) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_ComputeRegionDiskIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionDiskIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

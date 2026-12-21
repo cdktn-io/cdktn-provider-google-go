@@ -7,6 +7,10 @@ package datagoogleoracledatabaseodbdnszone
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleOracleDatabaseOdbDnsZone) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleOracleDatabaseOdbDnsZone) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleOracleDatabaseOdbDnsZone) validateGetStringAttribut
 }
 
 func (d *jsiiProxy_DataGoogleOracleDatabaseOdbDnsZone) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleOracleDatabaseOdbDnsZone) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

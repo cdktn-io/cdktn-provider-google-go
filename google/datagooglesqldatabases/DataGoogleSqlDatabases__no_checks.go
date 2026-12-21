@@ -7,6 +7,10 @@ package datagooglesqldatabases
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleSqlDatabases) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleSqlDatabases) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleSqlDatabases) validateGetStringAttributeParameters(
 }
 
 func (d *jsiiProxy_DataGoogleSqlDatabases) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleSqlDatabases) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

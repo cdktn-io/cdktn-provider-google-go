@@ -7,6 +7,10 @@ package dataprocautoscalingpolicyiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocAutoscalingPolicyIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocAutoscalingPolicyIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocAutoscalingPolicyIamPolicy) validateGetStringMapAttri
 }
 
 func (d *jsiiProxy_DataprocAutoscalingPolicyIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocAutoscalingPolicyIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package databasemigrationserviceconnectionprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfile) validateGetStringM
 }
 
 func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatabaseMigrationServiceConnectionProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

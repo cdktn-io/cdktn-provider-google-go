@@ -7,6 +7,10 @@ package networkservicesmulticastdomain
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesMulticastDomain) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesMulticastDomain) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesMulticastDomain) validateGetStringMapAttribute
 }
 
 func (n *jsiiProxy_NetworkServicesMulticastDomain) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesMulticastDomain) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

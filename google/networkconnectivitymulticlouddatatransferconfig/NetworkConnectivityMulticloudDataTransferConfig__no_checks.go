@@ -7,6 +7,10 @@ package networkconnectivitymulticlouddatatransferconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectivityMulticloudDataTransferConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivityMulticloudDataTransferConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectivityMulticloudDataTransferConfig) validateGetS
 }
 
 func (n *jsiiProxy_NetworkConnectivityMulticloudDataTransferConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectivityMulticloudDataTransferConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

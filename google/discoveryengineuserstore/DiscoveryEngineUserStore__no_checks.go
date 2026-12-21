@@ -7,6 +7,10 @@ package discoveryengineuserstore
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiscoveryEngineUserStore) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiscoveryEngineUserStore) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiscoveryEngineUserStore) validateGetStringMapAttributeParame
 }
 
 func (d *jsiiProxy_DiscoveryEngineUserStore) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiscoveryEngineUserStore) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

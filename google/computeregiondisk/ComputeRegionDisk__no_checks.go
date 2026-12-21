@@ -7,6 +7,10 @@ package computeregiondisk
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionDisk) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionDisk) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionDisk) validateGetStringMapAttributeParameters(te
 }
 
 func (c *jsiiProxy_ComputeRegionDisk) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionDisk) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

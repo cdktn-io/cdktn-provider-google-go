@@ -7,6 +7,10 @@ package loggingorganizationsink
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingOrganizationSink) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingOrganizationSink) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingOrganizationSink) validateGetStringMapAttributeParamet
 }
 
 func (l *jsiiProxy_LoggingOrganizationSink) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingOrganizationSink) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

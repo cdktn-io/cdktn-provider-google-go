@@ -7,6 +7,10 @@ package agentregistryservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AgentRegistryService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AgentRegistryService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AgentRegistryService) validateGetStringMapAttributeParameters
 }
 
 func (a *jsiiProxy_AgentRegistryService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AgentRegistryService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

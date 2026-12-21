@@ -7,6 +7,10 @@ package observabilityprojectsettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_ObservabilityProjectSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityProjectSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_ObservabilityProjectSettings) validateGetStringMapAttributePa
 }
 
 func (o *jsiiProxy_ObservabilityProjectSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityProjectSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

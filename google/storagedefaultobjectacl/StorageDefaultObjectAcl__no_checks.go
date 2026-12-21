@@ -7,6 +7,10 @@ package storagedefaultobjectacl
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageDefaultObjectAcl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageDefaultObjectAcl) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageDefaultObjectAcl) validateGetStringMapAttributeParamet
 }
 
 func (s *jsiiProxy_StorageDefaultObjectAcl) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageDefaultObjectAcl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagooglebackupdrdatasources
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleBackupDrDataSources) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleBackupDrDataSources) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleBackupDrDataSources) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataGoogleBackupDrDataSources) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleBackupDrDataSources) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

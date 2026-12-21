@@ -7,6 +7,10 @@ package servicenetworkingpeereddnsdomain
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceNetworkingPeeredDnsDomain) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceNetworkingPeeredDnsDomain) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceNetworkingPeeredDnsDomain) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_ServiceNetworkingPeeredDnsDomain) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceNetworkingPeeredDnsDomain) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

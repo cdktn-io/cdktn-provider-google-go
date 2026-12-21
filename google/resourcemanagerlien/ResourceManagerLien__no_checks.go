@@ -7,6 +7,10 @@ package resourcemanagerlien
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceManagerLien) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceManagerLien) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceManagerLien) validateGetStringMapAttributeParameters(
 }
 
 func (r *jsiiProxy_ResourceManagerLien) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceManagerLien) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

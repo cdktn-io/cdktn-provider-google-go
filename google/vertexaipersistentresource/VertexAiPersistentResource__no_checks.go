@@ -7,6 +7,10 @@ package vertexaipersistentresource
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiPersistentResource) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiPersistentResource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiPersistentResource) validateGetStringMapAttributePara
 }
 
 func (v *jsiiProxy_VertexAiPersistentResource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiPersistentResource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

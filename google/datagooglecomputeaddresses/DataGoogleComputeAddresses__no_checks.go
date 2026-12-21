@@ -7,6 +7,10 @@ package datagooglecomputeaddresses
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeAddresses) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeAddresses) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeAddresses) validateGetStringAttributeParamet
 }
 
 func (d *jsiiProxy_DataGoogleComputeAddresses) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeAddresses) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

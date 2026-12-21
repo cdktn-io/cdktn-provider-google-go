@@ -7,6 +7,10 @@ package datagooglecomposerenvironment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComposerEnvironment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComposerEnvironment) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComposerEnvironment) validateGetStringAttributePara
 }
 
 func (d *jsiiProxy_DataGoogleComposerEnvironment) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComposerEnvironment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

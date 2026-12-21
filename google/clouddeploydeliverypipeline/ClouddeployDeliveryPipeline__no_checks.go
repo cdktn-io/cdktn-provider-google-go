@@ -7,6 +7,10 @@ package clouddeploydeliverypipeline
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ClouddeployDeliveryPipeline) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ClouddeployDeliveryPipeline) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ClouddeployDeliveryPipeline) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_ClouddeployDeliveryPipeline) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ClouddeployDeliveryPipeline) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

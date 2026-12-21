@@ -7,6 +7,10 @@ package datagooglecontainerengineversions
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleContainerEngineVersions) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleContainerEngineVersions) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleContainerEngineVersions) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataGoogleContainerEngineVersions) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleContainerEngineVersions) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

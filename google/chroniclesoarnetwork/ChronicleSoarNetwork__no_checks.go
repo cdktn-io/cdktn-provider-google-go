@@ -7,6 +7,10 @@ package chroniclesoarnetwork
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleSoarNetwork) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleSoarNetwork) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleSoarNetwork) validateGetStringMapAttributeParameters
 }
 
 func (c *jsiiProxy_ChronicleSoarNetwork) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleSoarNetwork) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

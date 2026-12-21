@@ -7,6 +7,10 @@ package networkconnectivitygroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectivityGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivityGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectivityGroup) validateGetStringMapAttributeParame
 }
 
 func (n *jsiiProxy_NetworkConnectivityGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectivityGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

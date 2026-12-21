@@ -7,6 +7,10 @@ package lookerinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LookerInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LookerInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LookerInstance) validateGetStringMapAttributeParameters(terra
 }
 
 func (l *jsiiProxy_LookerInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LookerInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

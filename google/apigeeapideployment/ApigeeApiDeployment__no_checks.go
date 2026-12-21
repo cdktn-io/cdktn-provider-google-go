@@ -7,6 +7,10 @@ package apigeeapideployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeApiDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeApiDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeApiDeployment) validateGetStringMapAttributeParameters(
 }
 
 func (a *jsiiProxy_ApigeeApiDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeApiDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

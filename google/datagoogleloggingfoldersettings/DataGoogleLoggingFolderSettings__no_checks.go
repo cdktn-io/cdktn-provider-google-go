@@ -7,6 +7,10 @@ package datagoogleloggingfoldersettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleLoggingFolderSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleLoggingFolderSettings) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleLoggingFolderSettings) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataGoogleLoggingFolderSettings) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleLoggingFolderSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

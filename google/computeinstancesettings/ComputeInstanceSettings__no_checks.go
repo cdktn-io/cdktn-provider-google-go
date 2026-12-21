@@ -7,6 +7,10 @@ package computeinstancesettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeInstanceSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInstanceSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeInstanceSettings) validateGetStringMapAttributeParamet
 }
 
 func (c *jsiiProxy_ComputeInstanceSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeInstanceSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

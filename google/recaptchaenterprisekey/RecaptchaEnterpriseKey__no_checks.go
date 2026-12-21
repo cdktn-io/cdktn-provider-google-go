@@ -7,6 +7,10 @@ package recaptchaenterprisekey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RecaptchaEnterpriseKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RecaptchaEnterpriseKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RecaptchaEnterpriseKey) validateGetStringMapAttributeParamete
 }
 
 func (r *jsiiProxy_RecaptchaEnterpriseKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RecaptchaEnterpriseKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

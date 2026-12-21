@@ -7,6 +7,10 @@ package storageanywherecache
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageAnywhereCache) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageAnywhereCache) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageAnywhereCache) validateGetStringMapAttributeParameters
 }
 
 func (s *jsiiProxy_StorageAnywhereCache) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageAnywhereCache) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

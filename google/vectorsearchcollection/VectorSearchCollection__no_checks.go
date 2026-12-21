@@ -7,6 +7,10 @@ package vectorsearchcollection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VectorSearchCollection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VectorSearchCollection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VectorSearchCollection) validateGetStringMapAttributeParamete
 }
 
 func (v *jsiiProxy_VectorSearchCollection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VectorSearchCollection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

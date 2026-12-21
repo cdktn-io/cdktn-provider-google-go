@@ -7,6 +7,10 @@ package computerouterroutepolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRouterRoutePolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRouterRoutePolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRouterRoutePolicy) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_ComputeRouterRoutePolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRouterRoutePolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

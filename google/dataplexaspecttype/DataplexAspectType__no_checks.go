@@ -7,6 +7,10 @@ package dataplexaspecttype
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataplexAspectType) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataplexAspectType) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataplexAspectType) validateGetStringMapAttributeParameters(t
 }
 
 func (d *jsiiProxy_DataplexAspectType) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataplexAspectType) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

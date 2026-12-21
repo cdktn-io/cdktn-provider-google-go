@@ -7,6 +7,10 @@ package containeranalysisnoteiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAnalysisNoteIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAnalysisNoteIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAnalysisNoteIamMember) validateGetStringMapAttribute
 }
 
 func (c *jsiiProxy_ContainerAnalysisNoteIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAnalysisNoteIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package computesslpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeSslPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeSslPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeSslPolicy) validateGetStringMapAttributeParameters(ter
 }
 
 func (c *jsiiProxy_ComputeSslPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeSslPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package storagehmackey
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageHmacKey) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageHmacKey) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageHmacKey) validateGetStringMapAttributeParameters(terra
 }
 
 func (s *jsiiProxy_StorageHmacKey) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageHmacKey) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

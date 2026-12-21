@@ -7,6 +7,10 @@ package datagooglenetworksecurityaddressgroupiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleNetworkSecurityAddressGroupIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleNetworkSecurityAddressGroupIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleNetworkSecurityAddressGroupIamPolicy) validateGetSt
 }
 
 func (d *jsiiProxy_DataGoogleNetworkSecurityAddressGroupIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleNetworkSecurityAddressGroupIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

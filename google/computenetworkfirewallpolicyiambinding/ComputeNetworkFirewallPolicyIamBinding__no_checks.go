@@ -7,6 +7,10 @@ package computenetworkfirewallpolicyiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeNetworkFirewallPolicyIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeNetworkFirewallPolicyIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeNetworkFirewallPolicyIamBinding) validateGetStringMapA
 }
 
 func (c *jsiiProxy_ComputeNetworkFirewallPolicyIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeNetworkFirewallPolicyIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

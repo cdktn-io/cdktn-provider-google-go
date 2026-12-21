@@ -7,6 +7,10 @@ package datagoogleartifactregistryrepositoryiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleArtifactRegistryRepositoryIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleArtifactRegistryRepositoryIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleArtifactRegistryRepositoryIamPolicy) validateGetStr
 }
 
 func (d *jsiiProxy_DataGoogleArtifactRegistryRepositoryIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleArtifactRegistryRepositoryIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

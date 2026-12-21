@@ -7,6 +7,10 @@ package datagoogleprivatecacertificateauthority
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGooglePrivatecaCertificateAuthority) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGooglePrivatecaCertificateAuthority) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGooglePrivatecaCertificateAuthority) validateGetStringAtt
 }
 
 func (d *jsiiProxy_DataGooglePrivatecaCertificateAuthority) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGooglePrivatecaCertificateAuthority) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

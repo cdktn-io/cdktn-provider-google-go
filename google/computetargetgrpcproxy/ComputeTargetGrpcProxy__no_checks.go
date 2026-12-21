@@ -7,6 +7,10 @@ package computetargetgrpcproxy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeTargetGrpcProxy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeTargetGrpcProxy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeTargetGrpcProxy) validateGetStringMapAttributeParamete
 }
 
 func (c *jsiiProxy_ComputeTargetGrpcProxy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeTargetGrpcProxy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

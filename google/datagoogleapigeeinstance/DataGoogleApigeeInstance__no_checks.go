@@ -7,6 +7,10 @@ package datagoogleapigeeinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleApigeeInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleApigeeInstance) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleApigeeInstance) validateGetStringAttributeParameter
 }
 
 func (d *jsiiProxy_DataGoogleApigeeInstance) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleApigeeInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

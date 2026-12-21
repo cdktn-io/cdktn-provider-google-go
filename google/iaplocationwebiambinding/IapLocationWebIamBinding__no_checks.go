@@ -7,6 +7,10 @@ package iaplocationwebiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapLocationWebIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapLocationWebIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapLocationWebIamBinding) validateGetStringMapAttributeParame
 }
 
 func (i *jsiiProxy_IapLocationWebIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapLocationWebIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

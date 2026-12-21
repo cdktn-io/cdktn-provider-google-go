@@ -7,6 +7,10 @@ package managedkafkaconnectcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ManagedKafkaConnectCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ManagedKafkaConnectCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ManagedKafkaConnectCluster) validateGetStringMapAttributePara
 }
 
 func (m *jsiiProxy_ManagedKafkaConnectCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ManagedKafkaConnectCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

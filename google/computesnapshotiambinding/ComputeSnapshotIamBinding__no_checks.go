@@ -7,6 +7,10 @@ package computesnapshotiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeSnapshotIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeSnapshotIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeSnapshotIamBinding) validateGetStringMapAttributeParam
 }
 
 func (c *jsiiProxy_ComputeSnapshotIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeSnapshotIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

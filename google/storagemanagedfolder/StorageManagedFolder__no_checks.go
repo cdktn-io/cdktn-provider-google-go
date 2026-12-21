@@ -7,6 +7,10 @@ package storagemanagedfolder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageManagedFolder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageManagedFolder) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageManagedFolder) validateGetStringMapAttributeParameters
 }
 
 func (s *jsiiProxy_StorageManagedFolder) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageManagedFolder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

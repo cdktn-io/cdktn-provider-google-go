@@ -7,6 +7,10 @@ package networksecurityaddressgroupiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityAddressGroupIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityAddressGroupIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityAddressGroupIamMember) validateGetStringMapAtt
 }
 
 func (n *jsiiProxy_NetworkSecurityAddressGroupIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityAddressGroupIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

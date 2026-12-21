@@ -7,6 +7,10 @@ package sccv2organizationsourceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccV2OrganizationSourceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccV2OrganizationSourceIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccV2OrganizationSourceIamPolicy) validateGetStringMapAttribu
 }
 
 func (s *jsiiProxy_SccV2OrganizationSourceIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccV2OrganizationSourceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

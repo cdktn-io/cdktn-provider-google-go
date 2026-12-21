@@ -7,6 +7,10 @@ package healthcareconsentstoreiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HealthcareConsentStoreIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HealthcareConsentStoreIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HealthcareConsentStoreIamBinding) validateGetStringMapAttribu
 }
 
 func (h *jsiiProxy_HealthcareConsentStoreIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HealthcareConsentStoreIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

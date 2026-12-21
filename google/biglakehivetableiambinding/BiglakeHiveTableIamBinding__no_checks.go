@@ -7,6 +7,10 @@ package biglakehivetableiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BiglakeHiveTableIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BiglakeHiveTableIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BiglakeHiveTableIamBinding) validateGetStringMapAttributePara
 }
 
 func (b *jsiiProxy_BiglakeHiveTableIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BiglakeHiveTableIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

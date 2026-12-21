@@ -7,6 +7,10 @@ package folderiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FolderIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FolderIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FolderIamBinding) validateGetStringMapAttributeParameters(ter
 }
 
 func (f *jsiiProxy_FolderIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FolderIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

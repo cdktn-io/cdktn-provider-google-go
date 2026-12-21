@@ -7,6 +7,10 @@ package datagooglecomposeruserworkloadssecret
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComposerUserWorkloadsSecret) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package iaptunneliammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapTunnelIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapTunnelIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapTunnelIamMember) validateGetStringMapAttributeParameters(t
 }
 
 func (i *jsiiProxy_IapTunnelIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapTunnelIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

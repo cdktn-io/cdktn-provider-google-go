@@ -7,6 +7,10 @@ package contactcenterinsightsanalysisrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContactCenterInsightsAnalysisRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContactCenterInsightsAnalysisRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContactCenterInsightsAnalysisRule) validateGetStringMapAttrib
 }
 
 func (c *jsiiProxy_ContactCenterInsightsAnalysisRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContactCenterInsightsAnalysisRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

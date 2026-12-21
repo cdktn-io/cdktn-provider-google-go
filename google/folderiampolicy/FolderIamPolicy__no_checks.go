@@ -7,6 +7,10 @@ package folderiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FolderIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FolderIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FolderIamPolicy) validateGetStringMapAttributeParameters(terr
 }
 
 func (f *jsiiProxy_FolderIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FolderIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

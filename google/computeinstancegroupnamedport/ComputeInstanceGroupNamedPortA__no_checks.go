@@ -7,6 +7,10 @@ package computeinstancegroupnamedport
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeInstanceGroupNamedPortA) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeInstanceGroupNamedPortA) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeInstanceGroupNamedPortA) validateGetStringMapAttribute
 }
 
 func (c *jsiiProxy_ComputeInstanceGroupNamedPortA) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeInstanceGroupNamedPortA) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

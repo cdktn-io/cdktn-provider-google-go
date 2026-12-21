@@ -7,6 +7,10 @@ package logginglogviewiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingLogViewIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingLogViewIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingLogViewIamPolicy) validateGetStringMapAttributeParamet
 }
 
 func (l *jsiiProxy_LoggingLogViewIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingLogViewIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

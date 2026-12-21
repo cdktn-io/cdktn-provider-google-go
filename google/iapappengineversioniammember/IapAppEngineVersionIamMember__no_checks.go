@@ -7,6 +7,10 @@ package iapappengineversioniammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapAppEngineVersionIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapAppEngineVersionIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapAppEngineVersionIamMember) validateGetStringMapAttributePa
 }
 
 func (i *jsiiProxy_IapAppEngineVersionIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapAppEngineVersionIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

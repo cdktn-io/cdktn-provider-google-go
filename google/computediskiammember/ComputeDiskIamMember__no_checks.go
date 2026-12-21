@@ -7,6 +7,10 @@ package computediskiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeDiskIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeDiskIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeDiskIamMember) validateGetStringMapAttributeParameters
 }
 
 func (c *jsiiProxy_ComputeDiskIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeDiskIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

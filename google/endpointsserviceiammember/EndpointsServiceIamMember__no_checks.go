@@ -7,6 +7,10 @@ package endpointsserviceiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EndpointsServiceIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EndpointsServiceIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EndpointsServiceIamMember) validateGetStringMapAttributeParam
 }
 
 func (e *jsiiProxy_EndpointsServiceIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EndpointsServiceIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

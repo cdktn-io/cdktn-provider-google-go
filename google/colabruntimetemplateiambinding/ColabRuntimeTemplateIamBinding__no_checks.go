@@ -7,6 +7,10 @@ package colabruntimetemplateiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ColabRuntimeTemplateIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ColabRuntimeTemplateIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ColabRuntimeTemplateIamBinding) validateGetStringMapAttribute
 }
 
 func (c *jsiiProxy_ColabRuntimeTemplateIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ColabRuntimeTemplateIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

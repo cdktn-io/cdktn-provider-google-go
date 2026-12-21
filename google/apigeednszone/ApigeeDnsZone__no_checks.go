@@ -7,6 +7,10 @@ package apigeednszone
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_ApigeeDnsZone) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_ApigeeDnsZone) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_ApigeeDnsZone) validateGetStringMapAttributeParameters(terraf
 }
 
 func (a *jsiiProxy_ApigeeDnsZone) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_ApigeeDnsZone) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

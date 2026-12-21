@@ -7,6 +7,10 @@ package securitypostureposture
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecurityposturePosture) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecurityposturePosture) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecurityposturePosture) validateGetStringMapAttributeParamete
 }
 
 func (s *jsiiProxy_SecurityposturePosture) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecurityposturePosture) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

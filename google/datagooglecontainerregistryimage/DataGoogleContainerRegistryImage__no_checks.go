@@ -7,6 +7,10 @@ package datagooglecontainerregistryimage
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleContainerRegistryImage) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleContainerRegistryImage) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleContainerRegistryImage) validateGetStringAttributeP
 }
 
 func (d *jsiiProxy_DataGoogleContainerRegistryImage) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleContainerRegistryImage) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package discoveryenginesearchengineiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DiscoveryEngineSearchEngineIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DiscoveryEngineSearchEngineIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DiscoveryEngineSearchEngineIamPolicy) validateGetStringMapAtt
 }
 
 func (d *jsiiProxy_DiscoveryEngineSearchEngineIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DiscoveryEngineSearchEngineIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

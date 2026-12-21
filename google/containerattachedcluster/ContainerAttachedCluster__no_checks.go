@@ -7,6 +7,10 @@ package containerattachedcluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAttachedCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAttachedCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAttachedCluster) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_ContainerAttachedCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAttachedCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

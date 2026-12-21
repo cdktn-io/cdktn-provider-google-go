@@ -7,6 +7,10 @@ package sccmanagementorganizationsecurityhealthanalyticscustommodule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccManagementOrganizationSecurityHealthAnalyticsCustomModule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccManagementOrganizationSecurityHealthAnalyticsCustomModule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccManagementOrganizationSecurityHealthAnalyticsCustomModule)
 }
 
 func (s *jsiiProxy_SccManagementOrganizationSecurityHealthAnalyticsCustomModule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccManagementOrganizationSecurityHealthAnalyticsCustomModule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

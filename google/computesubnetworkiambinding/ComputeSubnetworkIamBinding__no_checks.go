@@ -7,6 +7,10 @@ package computesubnetworkiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeSubnetworkIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeSubnetworkIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeSubnetworkIamBinding) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_ComputeSubnetworkIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeSubnetworkIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

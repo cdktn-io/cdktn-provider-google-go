@@ -7,6 +7,10 @@ package servicedirectoryendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceDirectoryEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceDirectoryEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceDirectoryEndpoint) validateGetStringMapAttributeParame
 }
 
 func (s *jsiiProxy_ServiceDirectoryEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceDirectoryEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

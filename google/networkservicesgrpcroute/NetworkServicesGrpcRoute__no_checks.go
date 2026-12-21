@@ -7,6 +7,10 @@ package networkservicesgrpcroute
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesGrpcRoute) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesGrpcRoute) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesGrpcRoute) validateGetStringMapAttributeParame
 }
 
 func (n *jsiiProxy_NetworkServicesGrpcRoute) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesGrpcRoute) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

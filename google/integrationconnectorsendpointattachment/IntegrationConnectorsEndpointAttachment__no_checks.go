@@ -7,6 +7,10 @@ package integrationconnectorsendpointattachment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IntegrationConnectorsEndpointAttachment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IntegrationConnectorsEndpointAttachment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IntegrationConnectorsEndpointAttachment) validateGetStringMap
 }
 
 func (i *jsiiProxy_IntegrationConnectorsEndpointAttachment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IntegrationConnectorsEndpointAttachment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

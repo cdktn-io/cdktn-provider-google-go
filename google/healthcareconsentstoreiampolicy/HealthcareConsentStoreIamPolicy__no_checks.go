@@ -7,6 +7,10 @@ package healthcareconsentstoreiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (h *jsiiProxy_HealthcareConsentStoreIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (h *jsiiProxy_HealthcareConsentStoreIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (h *jsiiProxy_HealthcareConsentStoreIamPolicy) validateGetStringMapAttribut
 }
 
 func (h *jsiiProxy_HealthcareConsentStoreIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (h *jsiiProxy_HealthcareConsentStoreIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

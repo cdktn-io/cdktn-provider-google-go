@@ -7,6 +7,10 @@ package endpointsserviceiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EndpointsServiceIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EndpointsServiceIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EndpointsServiceIamBinding) validateGetStringMapAttributePara
 }
 
 func (e *jsiiProxy_EndpointsServiceIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EndpointsServiceIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

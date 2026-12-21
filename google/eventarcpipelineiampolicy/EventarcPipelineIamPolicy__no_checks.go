@@ -7,6 +7,10 @@ package eventarcpipelineiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventarcPipelineIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventarcPipelineIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventarcPipelineIamPolicy) validateGetStringMapAttributeParam
 }
 
 func (e *jsiiProxy_EventarcPipelineIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventarcPipelineIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

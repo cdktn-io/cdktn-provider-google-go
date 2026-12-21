@@ -7,6 +7,10 @@ package datagooglenetblockipranges
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleNetblockIpRanges) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleNetblockIpRanges) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleNetblockIpRanges) validateGetStringAttributeParamet
 }
 
 func (d *jsiiProxy_DataGoogleNetblockIpRanges) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleNetblockIpRanges) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

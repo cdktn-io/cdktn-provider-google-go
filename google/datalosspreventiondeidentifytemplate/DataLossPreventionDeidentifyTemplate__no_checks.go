@@ -7,6 +7,10 @@ package datalosspreventiondeidentifytemplate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataLossPreventionDeidentifyTemplate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataLossPreventionDeidentifyTemplate) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataLossPreventionDeidentifyTemplate) validateGetStringMapAtt
 }
 
 func (d *jsiiProxy_DataLossPreventionDeidentifyTemplate) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataLossPreventionDeidentifyTemplate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package appenginedomainmapping
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppEngineDomainMapping) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppEngineDomainMapping) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppEngineDomainMapping) validateGetStringMapAttributeParamete
 }
 
 func (a *jsiiProxy_AppEngineDomainMapping) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppEngineDomainMapping) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

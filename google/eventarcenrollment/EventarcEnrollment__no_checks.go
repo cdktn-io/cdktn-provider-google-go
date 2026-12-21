@@ -7,6 +7,10 @@ package eventarcenrollment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventarcEnrollment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventarcEnrollment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventarcEnrollment) validateGetStringMapAttributeParameters(t
 }
 
 func (e *jsiiProxy_EventarcEnrollment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventarcEnrollment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagoogleredisclusteraclpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleRedisClusterAclPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleRedisClusterAclPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleRedisClusterAclPolicy) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataGoogleRedisClusterAclPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleRedisClusterAclPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

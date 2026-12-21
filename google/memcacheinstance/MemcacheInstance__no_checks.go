@@ -7,6 +7,10 @@ package memcacheinstance
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MemcacheInstance) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MemcacheInstance) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MemcacheInstance) validateGetStringMapAttributeParameters(ter
 }
 
 func (m *jsiiProxy_MemcacheInstance) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MemcacheInstance) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagooglecomputeserviceattachment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeServiceAttachment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeServiceAttachment) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeServiceAttachment) validateGetStringAttribut
 }
 
 func (d *jsiiProxy_DataGoogleComputeServiceAttachment) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeServiceAttachment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

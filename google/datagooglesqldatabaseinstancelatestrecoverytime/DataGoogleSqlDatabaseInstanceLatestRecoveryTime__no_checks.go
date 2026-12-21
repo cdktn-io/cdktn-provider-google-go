@@ -7,6 +7,10 @@ package datagooglesqldatabaseinstancelatestrecoverytime
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleSqlDatabaseInstanceLatestRecoveryTime) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleSqlDatabaseInstanceLatestRecoveryTime) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleSqlDatabaseInstanceLatestRecoveryTime) validateGetS
 }
 
 func (d *jsiiProxy_DataGoogleSqlDatabaseInstanceLatestRecoveryTime) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleSqlDatabaseInstanceLatestRecoveryTime) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

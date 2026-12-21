@@ -7,6 +7,10 @@ package datagoogleoracledatabaseexascaledbstoragevaults
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleOracleDatabaseExascaleDbStorageVaults) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleOracleDatabaseExascaleDbStorageVaults) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleOracleDatabaseExascaleDbStorageVaults) validateGetS
 }
 
 func (d *jsiiProxy_DataGoogleOracleDatabaseExascaleDbStorageVaults) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleOracleDatabaseExascaleDbStorageVaults) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

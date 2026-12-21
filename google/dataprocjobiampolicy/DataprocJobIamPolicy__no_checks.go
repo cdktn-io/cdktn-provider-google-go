@@ -7,6 +7,10 @@ package dataprocjobiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocJobIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocJobIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocJobIamPolicy) validateGetStringMapAttributeParameters
 }
 
 func (d *jsiiProxy_DataprocJobIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocJobIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

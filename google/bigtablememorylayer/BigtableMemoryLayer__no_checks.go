@@ -7,6 +7,10 @@ package bigtablememorylayer
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigtableMemoryLayer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigtableMemoryLayer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigtableMemoryLayer) validateGetStringMapAttributeParameters(
 }
 
 func (b *jsiiProxy_BigtableMemoryLayer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigtableMemoryLayer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

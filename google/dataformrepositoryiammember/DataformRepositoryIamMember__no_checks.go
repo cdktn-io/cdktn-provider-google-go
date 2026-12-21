@@ -7,6 +7,10 @@ package dataformrepositoryiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataformRepositoryIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataformRepositoryIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataformRepositoryIamMember) validateGetStringMapAttributePar
 }
 
 func (d *jsiiProxy_DataformRepositoryIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataformRepositoryIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package alloydbuser
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AlloydbUser) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AlloydbUser) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AlloydbUser) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (a *jsiiProxy_AlloydbUser) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AlloydbUser) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package accesscontextmanageraccesslevelcondition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccessContextManagerAccessLevelCondition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccessContextManagerAccessLevelCondition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccessContextManagerAccessLevelCondition) validateGetStringMa
 }
 
 func (a *jsiiProxy_AccessContextManagerAccessLevelCondition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccessContextManagerAccessLevelCondition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package computerouterpeer
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRouterPeer) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRouterPeer) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRouterPeer) validateGetStringMapAttributeParameters(te
 }
 
 func (c *jsiiProxy_ComputeRouterPeer) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRouterPeer) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

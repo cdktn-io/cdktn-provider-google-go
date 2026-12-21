@@ -7,6 +7,10 @@ package datapipelinepipeline
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataPipelinePipeline) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataPipelinePipeline) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataPipelinePipeline) validateGetStringMapAttributeParameters
 }
 
 func (d *jsiiProxy_DataPipelinePipeline) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataPipelinePipeline) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

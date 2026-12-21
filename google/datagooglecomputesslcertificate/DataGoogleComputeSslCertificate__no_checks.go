@@ -7,6 +7,10 @@ package datagooglecomputesslcertificate
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleComputeSslCertificate) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleComputeSslCertificate) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleComputeSslCertificate) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataGoogleComputeSslCertificate) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleComputeSslCertificate) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package projectiammember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_ProjectIamMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_ProjectIamMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_ProjectIamMember) validateGetStringMapAttributeParameters(ter
 }
 
 func (p *jsiiProxy_ProjectIamMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_ProjectIamMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

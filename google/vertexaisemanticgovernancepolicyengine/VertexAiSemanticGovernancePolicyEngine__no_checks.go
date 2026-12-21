@@ -7,6 +7,10 @@ package vertexaisemanticgovernancepolicyengine
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiSemanticGovernancePolicyEngine) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiSemanticGovernancePolicyEngine) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiSemanticGovernancePolicyEngine) validateGetStringMapA
 }
 
 func (v *jsiiProxy_VertexAiSemanticGovernancePolicyEngine) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiSemanticGovernancePolicyEngine) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

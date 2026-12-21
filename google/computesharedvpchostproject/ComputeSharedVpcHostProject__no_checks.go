@@ -7,6 +7,10 @@ package computesharedvpchostproject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeSharedVpcHostProject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeSharedVpcHostProject) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeSharedVpcHostProject) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_ComputeSharedVpcHostProject) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeSharedVpcHostProject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package networksecuritygatewaysecuritypolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityGatewaySecurityPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityGatewaySecurityPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityGatewaySecurityPolicy) validateGetStringMapAtt
 }
 
 func (n *jsiiProxy_NetworkSecurityGatewaySecurityPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityGatewaySecurityPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

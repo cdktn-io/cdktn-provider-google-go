@@ -7,6 +7,10 @@ package dnsoutboundendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DnsOutboundEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DnsOutboundEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DnsOutboundEndpoint) validateGetStringMapAttributeParameters(
 }
 
 func (d *jsiiProxy_DnsOutboundEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DnsOutboundEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datagooglehealthcaredicomstoreiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleHealthcareDicomStoreIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleHealthcareDicomStoreIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleHealthcareDicomStoreIamPolicy) validateGetStringAtt
 }
 
 func (d *jsiiProxy_DataGoogleHealthcareDicomStoreIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleHealthcareDicomStoreIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

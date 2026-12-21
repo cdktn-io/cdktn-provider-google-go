@@ -7,6 +7,10 @@ package computeaddress
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeAddress) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeAddress) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeAddress) validateGetStringMapAttributeParameters(terra
 }
 
 func (c *jsiiProxy_ComputeAddress) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeAddress) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

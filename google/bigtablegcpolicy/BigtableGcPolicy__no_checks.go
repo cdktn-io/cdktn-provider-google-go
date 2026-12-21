@@ -7,6 +7,10 @@ package bigtablegcpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigtableGcPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigtableGcPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigtableGcPolicy) validateGetStringMapAttributeParameters(ter
 }
 
 func (b *jsiiProxy_BigtableGcPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigtableGcPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

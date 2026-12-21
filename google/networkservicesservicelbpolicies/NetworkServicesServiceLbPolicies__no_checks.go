@@ -7,6 +7,10 @@ package networkservicesservicelbpolicies
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesServiceLbPolicies) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesServiceLbPolicies) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesServiceLbPolicies) validateGetStringMapAttribu
 }
 
 func (n *jsiiProxy_NetworkServicesServiceLbPolicies) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesServiceLbPolicies) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

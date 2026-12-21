@@ -7,6 +7,10 @@ package iaptunneldestgroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IapTunnelDestGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IapTunnelDestGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IapTunnelDestGroup) validateGetStringMapAttributeParameters(t
 }
 
 func (i *jsiiProxy_IapTunnelDestGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IapTunnelDestGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package networkconnectivityinternalrange
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectivityInternalRange) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivityInternalRange) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectivityInternalRange) validateGetStringMapAttribu
 }
 
 func (n *jsiiProxy_NetworkConnectivityInternalRange) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectivityInternalRange) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

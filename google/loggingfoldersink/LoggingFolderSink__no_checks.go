@@ -7,6 +7,10 @@ package loggingfoldersink
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LoggingFolderSink) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoggingFolderSink) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LoggingFolderSink) validateGetStringMapAttributeParameters(te
 }
 
 func (l *jsiiProxy_LoggingFolderSink) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LoggingFolderSink) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package networkconnectivitytransport
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkConnectivityTransport) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkConnectivityTransport) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkConnectivityTransport) validateGetStringMapAttributePa
 }
 
 func (n *jsiiProxy_NetworkConnectivityTransport) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkConnectivityTransport) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

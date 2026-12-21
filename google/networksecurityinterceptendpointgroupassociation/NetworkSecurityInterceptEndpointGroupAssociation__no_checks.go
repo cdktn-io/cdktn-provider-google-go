@@ -7,6 +7,10 @@ package networksecurityinterceptendpointgroupassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityInterceptEndpointGroupAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityInterceptEndpointGroupAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityInterceptEndpointGroupAssociation) validateGet
 }
 
 func (n *jsiiProxy_NetworkSecurityInterceptEndpointGroupAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityInterceptEndpointGroupAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package monitoringdashboard
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MonitoringDashboard) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MonitoringDashboard) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MonitoringDashboard) validateGetStringMapAttributeParameters(
 }
 
 func (m *jsiiProxy_MonitoringDashboard) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

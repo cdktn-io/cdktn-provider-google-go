@@ -7,6 +7,10 @@ package computeregiondiskiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeRegionDiskIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeRegionDiskIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeRegionDiskIamBinding) validateGetStringMapAttributePar
 }
 
 func (c *jsiiProxy_ComputeRegionDiskIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeRegionDiskIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

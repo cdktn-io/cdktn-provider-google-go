@@ -7,6 +7,10 @@ package oracledatabasecloudexadatainfrastructure
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OracleDatabaseCloudExadataInfrastructure) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OracleDatabaseCloudExadataInfrastructure) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OracleDatabaseCloudExadataInfrastructure) validateGetStringMa
 }
 
 func (o *jsiiProxy_OracleDatabaseCloudExadataInfrastructure) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OracleDatabaseCloudExadataInfrastructure) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

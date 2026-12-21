@@ -7,6 +7,10 @@ package networkserviceslbedgeextension
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesLbEdgeExtension) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesLbEdgeExtension) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesLbEdgeExtension) validateGetStringMapAttribute
 }
 
 func (n *jsiiProxy_NetworkServicesLbEdgeExtension) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesLbEdgeExtension) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

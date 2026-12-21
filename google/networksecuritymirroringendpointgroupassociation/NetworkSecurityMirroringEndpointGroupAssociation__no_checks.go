@@ -7,6 +7,10 @@ package networksecuritymirroringendpointgroupassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkSecurityMirroringEndpointGroupAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkSecurityMirroringEndpointGroupAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkSecurityMirroringEndpointGroupAssociation) validateGet
 }
 
 func (n *jsiiProxy_NetworkSecurityMirroringEndpointGroupAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkSecurityMirroringEndpointGroupAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

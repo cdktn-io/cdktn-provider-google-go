@@ -7,6 +7,10 @@ package cesapp
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CesApp) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesApp) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CesApp) validateGetStringMapAttributeParameters(terraformAttr
 }
 
 func (c *jsiiProxy_CesApp) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesApp) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package parametermanagerparameterversion
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_ParameterManagerParameterVersion) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_ParameterManagerParameterVersion) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_ParameterManagerParameterVersion) validateGetStringMapAttribu
 }
 
 func (p *jsiiProxy_ParameterManagerParameterVersion) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_ParameterManagerParameterVersion) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

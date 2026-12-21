@@ -7,6 +7,10 @@ package dataprocmetastoreserviceiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocMetastoreServiceIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocMetastoreServiceIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocMetastoreServiceIamBinding) validateGetStringMapAttri
 }
 
 func (d *jsiiProxy_DataprocMetastoreServiceIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocMetastoreServiceIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

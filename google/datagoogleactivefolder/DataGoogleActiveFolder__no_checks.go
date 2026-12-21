@@ -7,6 +7,10 @@ package datagoogleactivefolder
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleActiveFolder) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleActiveFolder) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleActiveFolder) validateGetStringAttributeParameters(
 }
 
 func (d *jsiiProxy_DataGoogleActiveFolder) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleActiveFolder) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package sourcereporepositoryiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SourcerepoRepositoryIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SourcerepoRepositoryIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SourcerepoRepositoryIamPolicy) validateGetStringMapAttributeP
 }
 
 func (s *jsiiProxy_SourcerepoRepositoryIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SourcerepoRepositoryIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

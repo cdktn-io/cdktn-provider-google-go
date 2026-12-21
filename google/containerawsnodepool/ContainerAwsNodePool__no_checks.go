@@ -7,6 +7,10 @@ package containerawsnodepool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAwsNodePool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAwsNodePool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAwsNodePool) validateGetStringMapAttributeParameters
 }
 
 func (c *jsiiProxy_ContainerAwsNodePool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAwsNodePool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package cloudbuildbitbucketserverconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CloudbuildBitbucketServerConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CloudbuildBitbucketServerConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CloudbuildBitbucketServerConfig) validateGetStringMapAttribut
 }
 
 func (c *jsiiProxy_CloudbuildBitbucketServerConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudbuildBitbucketServerConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

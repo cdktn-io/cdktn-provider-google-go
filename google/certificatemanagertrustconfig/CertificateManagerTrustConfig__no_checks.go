@@ -7,6 +7,10 @@ package certificatemanagertrustconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CertificateManagerTrustConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CertificateManagerTrustConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CertificateManagerTrustConfig) validateGetStringMapAttributeP
 }
 
 func (c *jsiiProxy_CertificateManagerTrustConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CertificateManagerTrustConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

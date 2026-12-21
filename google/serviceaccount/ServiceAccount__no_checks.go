@@ -7,6 +7,10 @@ package serviceaccount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceAccount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceAccount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceAccount) validateGetStringMapAttributeParameters(terra
 }
 
 func (s *jsiiProxy_ServiceAccount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceAccount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

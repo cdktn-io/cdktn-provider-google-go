@@ -7,6 +7,10 @@ package firebaseremoteconfigremoteconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirebaseRemoteConfigRemoteConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirebaseRemoteConfigRemoteConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirebaseRemoteConfigRemoteConfig) validateGetStringMapAttribu
 }
 
 func (f *jsiiProxy_FirebaseRemoteConfigRemoteConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirebaseRemoteConfigRemoteConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

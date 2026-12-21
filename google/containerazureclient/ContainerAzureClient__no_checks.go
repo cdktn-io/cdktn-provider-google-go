@@ -7,6 +7,10 @@ package containerazureclient
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAzureClient) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAzureClient) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAzureClient) validateGetStringMapAttributeParameters
 }
 
 func (c *jsiiProxy_ContainerAzureClient) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAzureClient) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

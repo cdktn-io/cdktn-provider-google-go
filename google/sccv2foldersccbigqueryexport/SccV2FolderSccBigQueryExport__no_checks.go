@@ -7,6 +7,10 @@ package sccv2foldersccbigqueryexport
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccV2FolderSccBigQueryExport) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccV2FolderSccBigQueryExport) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccV2FolderSccBigQueryExport) validateGetStringMapAttributePa
 }
 
 func (s *jsiiProxy_SccV2FolderSccBigQueryExport) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccV2FolderSccBigQueryExport) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

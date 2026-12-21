@@ -7,6 +7,10 @@ package secretmanagerregionalsecretmanagedrotation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecretManagerRegionalSecretManagedRotation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecretManagerRegionalSecretManagedRotation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecretManagerRegionalSecretManagedRotation) validateGetString
 }
 
 func (s *jsiiProxy_SecretManagerRegionalSecretManagedRotation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecretManagerRegionalSecretManagedRotation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

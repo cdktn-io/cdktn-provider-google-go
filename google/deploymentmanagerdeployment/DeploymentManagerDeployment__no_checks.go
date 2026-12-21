@@ -7,6 +7,10 @@ package deploymentmanagerdeployment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DeploymentManagerDeployment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DeploymentManagerDeployment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DeploymentManagerDeployment) validateGetStringMapAttributePar
 }
 
 func (d *jsiiProxy_DeploymentManagerDeployment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DeploymentManagerDeployment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

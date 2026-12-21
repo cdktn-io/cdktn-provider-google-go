@@ -7,6 +7,10 @@ package datagooglebiglakeicebergtableiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleBiglakeIcebergTableIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleBiglakeIcebergTableIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleBiglakeIcebergTableIamPolicy) validateGetStringAttr
 }
 
 func (d *jsiiProxy_DataGoogleBiglakeIcebergTableIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleBiglakeIcebergTableIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

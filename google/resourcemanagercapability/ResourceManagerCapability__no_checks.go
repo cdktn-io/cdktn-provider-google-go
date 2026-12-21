@@ -7,6 +7,10 @@ package resourcemanagercapability
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResourceManagerCapability) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResourceManagerCapability) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResourceManagerCapability) validateGetStringMapAttributeParam
 }
 
 func (r *jsiiProxy_ResourceManagerCapability) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResourceManagerCapability) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

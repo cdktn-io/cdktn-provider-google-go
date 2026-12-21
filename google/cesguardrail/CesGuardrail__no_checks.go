@@ -7,6 +7,10 @@ package cesguardrail
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CesGuardrail) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CesGuardrail) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CesGuardrail) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (c *jsiiProxy_CesGuardrail) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CesGuardrail) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

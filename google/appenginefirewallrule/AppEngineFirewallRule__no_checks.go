@@ -7,6 +7,10 @@ package appenginefirewallrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppEngineFirewallRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppEngineFirewallRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppEngineFirewallRule) validateGetStringMapAttributeParameter
 }
 
 func (a *jsiiProxy_AppEngineFirewallRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppEngineFirewallRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package contactcenterinsightsautolabelingrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContactCenterInsightsAutoLabelingRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContactCenterInsightsAutoLabelingRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContactCenterInsightsAutoLabelingRule) validateGetStringMapAt
 }
 
 func (c *jsiiProxy_ContactCenterInsightsAutoLabelingRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContactCenterInsightsAutoLabelingRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

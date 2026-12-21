@@ -7,6 +7,10 @@ package dataplexmetadatafeed
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataplexMetadataFeed) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataplexMetadataFeed) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataplexMetadataFeed) validateGetStringMapAttributeParameters
 }
 
 func (d *jsiiProxy_DataplexMetadataFeed) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataplexMetadataFeed) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

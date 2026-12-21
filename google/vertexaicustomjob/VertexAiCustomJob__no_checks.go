@@ -7,6 +7,10 @@ package vertexaicustomjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VertexAiCustomJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VertexAiCustomJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VertexAiCustomJob) validateGetStringMapAttributeParameters(te
 }
 
 func (v *jsiiProxy_VertexAiCustomJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiCustomJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package chronicledataaccessscope
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleDataAccessScope) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleDataAccessScope) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleDataAccessScope) validateGetStringMapAttributeParame
 }
 
 func (c *jsiiProxy_ChronicleDataAccessScope) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleDataAccessScope) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

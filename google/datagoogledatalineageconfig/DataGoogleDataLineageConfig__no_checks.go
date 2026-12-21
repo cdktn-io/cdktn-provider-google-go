@@ -7,6 +7,10 @@ package datagoogledatalineageconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleDataLineageConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleDataLineageConfig) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleDataLineageConfig) validateGetStringAttributeParame
 }
 
 func (d *jsiiProxy_DataGoogleDataLineageConfig) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleDataLineageConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

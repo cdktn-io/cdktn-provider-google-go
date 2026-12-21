@@ -7,6 +7,10 @@ package datagooglegkehubmembershipbinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleGkeHubMembershipBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleGkeHubMembershipBinding) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleGkeHubMembershipBinding) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataGoogleGkeHubMembershipBinding) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleGkeHubMembershipBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

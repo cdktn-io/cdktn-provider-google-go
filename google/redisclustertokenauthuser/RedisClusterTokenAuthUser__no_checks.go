@@ -7,6 +7,10 @@ package redisclustertokenauthuser
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RedisClusterTokenAuthUser) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RedisClusterTokenAuthUser) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RedisClusterTokenAuthUser) validateGetStringMapAttributeParam
 }
 
 func (r *jsiiProxy_RedisClusterTokenAuthUser) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RedisClusterTokenAuthUser) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

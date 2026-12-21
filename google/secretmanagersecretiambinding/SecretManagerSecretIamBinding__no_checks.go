@@ -7,6 +7,10 @@ package secretmanagersecretiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecretManagerSecretIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecretManagerSecretIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecretManagerSecretIamBinding) validateGetStringMapAttributeP
 }
 
 func (s *jsiiProxy_SecretManagerSecretIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecretManagerSecretIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

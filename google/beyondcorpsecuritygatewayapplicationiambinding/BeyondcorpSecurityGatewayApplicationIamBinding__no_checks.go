@@ -7,6 +7,10 @@ package beyondcorpsecuritygatewayapplicationiambinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BeyondcorpSecurityGatewayApplicationIamBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BeyondcorpSecurityGatewayApplicationIamBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BeyondcorpSecurityGatewayApplicationIamBinding) validateGetSt
 }
 
 func (b *jsiiProxy_BeyondcorpSecurityGatewayApplicationIamBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BeyondcorpSecurityGatewayApplicationIamBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

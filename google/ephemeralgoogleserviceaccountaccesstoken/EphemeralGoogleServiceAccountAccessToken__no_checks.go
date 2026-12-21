@@ -7,6 +7,10 @@ package ephemeralgoogleserviceaccountaccesstoken
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EphemeralGoogleServiceAccountAccessToken) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EphemeralGoogleServiceAccountAccessToken) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }

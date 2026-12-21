@@ -7,6 +7,10 @@ package observabilityfoldersettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_ObservabilityFolderSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_ObservabilityFolderSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_ObservabilityFolderSettings) validateGetStringMapAttributePar
 }
 
 func (o *jsiiProxy_ObservabilityFolderSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_ObservabilityFolderSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

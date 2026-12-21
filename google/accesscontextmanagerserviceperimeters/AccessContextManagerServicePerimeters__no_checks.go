@@ -7,6 +7,10 @@ package accesscontextmanagerserviceperimeters
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccessContextManagerServicePerimeters) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccessContextManagerServicePerimeters) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccessContextManagerServicePerimeters) validateGetStringMapAt
 }
 
 func (a *jsiiProxy_AccessContextManagerServicePerimeters) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccessContextManagerServicePerimeters) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

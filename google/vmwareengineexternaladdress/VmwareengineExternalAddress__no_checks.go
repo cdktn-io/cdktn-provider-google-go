@@ -7,6 +7,10 @@ package vmwareengineexternaladdress
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VmwareengineExternalAddress) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (v *jsiiProxy_VmwareengineExternalAddress) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (v *jsiiProxy_VmwareengineExternalAddress) validateGetStringMapAttributePar
 }
 
 func (v *jsiiProxy_VmwareengineExternalAddress) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VmwareengineExternalAddress) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

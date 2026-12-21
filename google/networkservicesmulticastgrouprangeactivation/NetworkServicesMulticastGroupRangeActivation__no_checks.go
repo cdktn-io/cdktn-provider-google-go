@@ -7,6 +7,10 @@ package networkservicesmulticastgrouprangeactivation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesMulticastGroupRangeActivation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesMulticastGroupRangeActivation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesMulticastGroupRangeActivation) validateGetStri
 }
 
 func (n *jsiiProxy_NetworkServicesMulticastGroupRangeActivation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesMulticastGroupRangeActivation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

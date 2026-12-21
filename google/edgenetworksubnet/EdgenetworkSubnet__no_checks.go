@@ -7,6 +7,10 @@ package edgenetworksubnet
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EdgenetworkSubnet) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EdgenetworkSubnet) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EdgenetworkSubnet) validateGetStringMapAttributeParameters(te
 }
 
 func (e *jsiiProxy_EdgenetworkSubnet) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EdgenetworkSubnet) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

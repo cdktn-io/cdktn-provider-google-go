@@ -7,6 +7,10 @@ package datagooglevpcaccessconnector
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleVpcAccessConnector) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleVpcAccessConnector) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleVpcAccessConnector) validateGetStringAttributeParam
 }
 
 func (d *jsiiProxy_DataGoogleVpcAccessConnector) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleVpcAccessConnector) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package computetargetpool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComputeTargetPool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComputeTargetPool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComputeTargetPool) validateGetStringMapAttributeParameters(te
 }
 
 func (c *jsiiProxy_ComputeTargetPool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeTargetPool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package chroniclecasetagdefinition
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ChronicleCaseTagDefinition) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ChronicleCaseTagDefinition) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ChronicleCaseTagDefinition) validateGetStringMapAttributePara
 }
 
 func (c *jsiiProxy_ChronicleCaseTagDefinition) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ChronicleCaseTagDefinition) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

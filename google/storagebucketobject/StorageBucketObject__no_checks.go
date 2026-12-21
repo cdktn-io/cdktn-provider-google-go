@@ -7,6 +7,10 @@ package storagebucketobject
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageBucketObject) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageBucketObject) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageBucketObject) validateGetStringMapAttributeParameters(
 }
 
 func (s *jsiiProxy_StorageBucketObject) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageBucketObject) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

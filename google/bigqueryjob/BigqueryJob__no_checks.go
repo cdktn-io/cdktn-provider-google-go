@@ -7,6 +7,10 @@ package bigqueryjob
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryJob) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryJob) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryJob) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (b *jsiiProxy_BigqueryJob) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryJob) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

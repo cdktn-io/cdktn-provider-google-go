@@ -7,6 +7,10 @@ package networkservicesmesh
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NetworkServicesMesh) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NetworkServicesMesh) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NetworkServicesMesh) validateGetStringMapAttributeParameters(
 }
 
 func (n *jsiiProxy_NetworkServicesMesh) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NetworkServicesMesh) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

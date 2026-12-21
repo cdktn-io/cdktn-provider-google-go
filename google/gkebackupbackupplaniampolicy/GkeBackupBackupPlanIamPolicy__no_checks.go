@@ -7,6 +7,10 @@ package gkebackupbackupplaniampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GkeBackupBackupPlanIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GkeBackupBackupPlanIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GkeBackupBackupPlanIamPolicy) validateGetStringMapAttributePa
 }
 
 func (g *jsiiProxy_GkeBackupBackupPlanIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GkeBackupBackupPlanIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

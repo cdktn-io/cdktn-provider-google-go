@@ -7,6 +7,10 @@ package dataflowconfigstoresetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataflowConfigStoreSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataflowConfigStoreSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataflowConfigStoreSetting) validateGetStringMapAttributePara
 }
 
 func (d *jsiiProxy_DataflowConfigStoreSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataflowConfigStoreSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

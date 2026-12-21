@@ -7,6 +7,10 @@ package geminiloggingsetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GeminiLoggingSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GeminiLoggingSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GeminiLoggingSetting) validateGetStringMapAttributeParameters
 }
 
 func (g *jsiiProxy_GeminiLoggingSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GeminiLoggingSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

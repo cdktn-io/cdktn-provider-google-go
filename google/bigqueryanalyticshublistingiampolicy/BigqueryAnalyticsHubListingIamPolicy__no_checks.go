@@ -7,6 +7,10 @@ package bigqueryanalyticshublistingiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BigqueryAnalyticsHubListingIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BigqueryAnalyticsHubListingIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BigqueryAnalyticsHubListingIamPolicy) validateGetStringMapAtt
 }
 
 func (b *jsiiProxy_BigqueryAnalyticsHubListingIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BigqueryAnalyticsHubListingIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

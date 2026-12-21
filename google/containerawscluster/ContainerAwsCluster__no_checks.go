@@ -7,6 +7,10 @@ package containerawscluster
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ContainerAwsCluster) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ContainerAwsCluster) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ContainerAwsCluster) validateGetStringMapAttributeParameters(
 }
 
 func (c *jsiiProxy_ContainerAwsCluster) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ContainerAwsCluster) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

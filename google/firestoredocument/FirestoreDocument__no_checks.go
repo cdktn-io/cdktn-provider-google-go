@@ -7,6 +7,10 @@ package firestoredocument
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FirestoreDocument) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FirestoreDocument) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FirestoreDocument) validateGetStringMapAttributeParameters(te
 }
 
 func (f *jsiiProxy_FirestoreDocument) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FirestoreDocument) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

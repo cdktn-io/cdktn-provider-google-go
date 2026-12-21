@@ -7,6 +7,10 @@ package datagooglemonitoringnotificationchannel
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleMonitoringNotificationChannel) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleMonitoringNotificationChannel) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleMonitoringNotificationChannel) validateGetStringAtt
 }
 
 func (d *jsiiProxy_DataGoogleMonitoringNotificationChannel) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleMonitoringNotificationChannel) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package pubsubsubscriptioniampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PubsubSubscriptionIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PubsubSubscriptionIamPolicy) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PubsubSubscriptionIamPolicy) validateGetStringMapAttributePar
 }
 
 func (p *jsiiProxy_PubsubSubscriptionIamPolicy) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PubsubSubscriptionIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

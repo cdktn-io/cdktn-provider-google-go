@@ -7,6 +7,10 @@ package storageinsightsdatasetconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_StorageInsightsDatasetConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_StorageInsightsDatasetConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_StorageInsightsDatasetConfig) validateGetStringMapAttributePa
 }
 
 func (s *jsiiProxy_StorageInsightsDatasetConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_StorageInsightsDatasetConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

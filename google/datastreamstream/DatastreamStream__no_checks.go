@@ -7,6 +7,10 @@ package datastreamstream
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DatastreamStream) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DatastreamStream) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DatastreamStream) validateGetStringMapAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DatastreamStream) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DatastreamStream) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

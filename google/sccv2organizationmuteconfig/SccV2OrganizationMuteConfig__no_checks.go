@@ -7,6 +7,10 @@ package sccv2organizationmuteconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SccV2OrganizationMuteConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SccV2OrganizationMuteConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SccV2OrganizationMuteConfig) validateGetStringMapAttributePar
 }
 
 func (s *jsiiProxy_SccV2OrganizationMuteConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SccV2OrganizationMuteConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

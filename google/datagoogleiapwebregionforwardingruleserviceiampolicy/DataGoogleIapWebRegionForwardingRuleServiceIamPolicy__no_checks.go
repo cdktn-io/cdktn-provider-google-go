@@ -7,6 +7,10 @@ package datagoogleiapwebregionforwardingruleserviceiampolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleIapWebRegionForwardingRuleServiceIamPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleIapWebRegionForwardingRuleServiceIamPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleIapWebRegionForwardingRuleServiceIamPolicy) validat
 }
 
 func (d *jsiiProxy_DataGoogleIapWebRegionForwardingRuleServiceIamPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleIapWebRegionForwardingRuleServiceIamPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

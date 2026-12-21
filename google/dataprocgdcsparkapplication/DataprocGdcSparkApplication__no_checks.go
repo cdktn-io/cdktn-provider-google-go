@@ -7,6 +7,10 @@ package dataprocgdcsparkapplication
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataprocGdcSparkApplication) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataprocGdcSparkApplication) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataprocGdcSparkApplication) validateGetStringMapAttributePar
 }
 
 func (d *jsiiProxy_DataprocGdcSparkApplication) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataprocGdcSparkApplication) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

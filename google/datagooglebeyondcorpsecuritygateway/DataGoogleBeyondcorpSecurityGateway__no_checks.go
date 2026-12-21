@@ -7,6 +7,10 @@ package datagooglebeyondcorpsecuritygateway
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataGoogleBeyondcorpSecurityGateway) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataGoogleBeyondcorpSecurityGateway) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataGoogleBeyondcorpSecurityGateway) validateGetStringAttribu
 }
 
 func (d *jsiiProxy_DataGoogleBeyondcorpSecurityGateway) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataGoogleBeyondcorpSecurityGateway) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
