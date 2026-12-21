@@ -1,0 +1,101 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+//go:build no_runtime_type_checking
+
+package computebackendservice
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetNumberAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetStringAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validatePutRequestHeadersParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validatePutResponseHeadersParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetEnableParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetInternalValueParameters(val *ComputeBackendServiceLogConfig) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetOptionalFieldsParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetOptionalModeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetSampleRateParameters(val *float64) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_ComputeBackendServiceLogConfigOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func validateNewComputeBackendServiceLogConfigOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
+	return nil
+}
+

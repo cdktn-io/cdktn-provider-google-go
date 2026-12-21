@@ -1,0 +1,149 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+//go:build no_runtime_type_checking
+
+package monitoringdashboard
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (m *jsiiProxy_MonitoringDashboard) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateAddMoveTargetParameters(moveTarget *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateAddOverrideParameters(path *string, value interface{}) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetNumberAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetStringAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateInstanceFqnParameters(key interface{}) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateMarkWriteOnlyAttributeParameters(value interface{}) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateMoveFromIdParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateMoveToParameters(moveTarget *string, index interface{}) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateMoveToIdParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateOverrideLogicalIdParameters(newLogicalId *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validatePutTimeoutsParameters(value *MonitoringDashboardTimeouts) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringDashboard) validateRegisterProviderFeatureUsageParameters(feature cdktn.ProviderFeature) error {
+	return nil
+}
+
+func validateMonitoringDashboard_GenerateConfigForImportParameters(scope constructs.Construct, importToId *string, importFromId *string) error {
+	return nil
+}
+
+func validateMonitoringDashboard_IsConstructParameters(x interface{}) error {
+	return nil
+}
+
+func validateMonitoringDashboard_IsTerraformElementParameters(x interface{}) error {
+	return nil
+}
+
+func validateMonitoringDashboard_IsTerraformResourceParameters(x interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetConnectionParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetCountParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetDashboardJsonParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetDeletionPolicyParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetLifecycleParameters(val *cdktn.TerraformResourceLifecycle) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetProjectParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringDashboard) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func validateNewMonitoringDashboardParameters(scope constructs.Construct, id *string, config *MonitoringDashboardConfig) error {
+	return nil
+}
+

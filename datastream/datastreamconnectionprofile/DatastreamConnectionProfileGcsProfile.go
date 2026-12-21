@@ -1,0 +1,17 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package datastreamconnectionprofile
+
+
+type DatastreamConnectionProfileGcsProfile struct {
+	// The Cloud Storage bucket name.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/datastream_connection_profile#bucket DatastreamConnectionProfile#bucket}
+	Bucket *string `field:"required" json:"bucket" yaml:"bucket"`
+	// The root path inside the Cloud Storage bucket.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/datastream_connection_profile#root_path DatastreamConnectionProfile#root_path}
+	RootPath *string `field:"optional" json:"rootPath" yaml:"rootPath"`
+}
+

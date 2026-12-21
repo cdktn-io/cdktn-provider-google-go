@@ -1,4 +1,4 @@
-module github.com/cdktn-io/cdktn-provider-google-go/google/v22
+module github.com/cdktn-io/cdktn-provider-google-go/google/v23
 
 go 1.26
 

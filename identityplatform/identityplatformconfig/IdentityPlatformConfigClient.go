@@ -1,0 +1,13 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package identityplatformconfig
+
+
+type IdentityPlatformConfigClient struct {
+	// permissions block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/identity_platform_config#permissions IdentityPlatformConfig#permissions}
+	Permissions *IdentityPlatformConfigClientPermissions `field:"optional" json:"permissions" yaml:"permissions"`
+}
+

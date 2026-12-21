@@ -1,0 +1,89 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+//go:build no_runtime_type_checking
+
+package cloudrunv2service
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetNumberAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetStringAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validatePutNetworkInterfacesParameters(value interface{}) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateSetConnectorParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateSetEgressParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateSetInternalValueParameters(val *CloudRunV2ServiceTemplateVpcAccess) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudRunV2ServiceTemplateVpcAccessOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func validateNewCloudRunV2ServiceTemplateVpcAccessOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
+	return nil
+}
+

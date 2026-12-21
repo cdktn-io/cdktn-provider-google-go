@@ -1,0 +1,15 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package monitoringalertpolicy
+
+
+type MonitoringAlertPolicyAlertStrategyNotificationRateLimit struct {
+	// Not more than one notification per period.
+	//
+	// A duration in seconds with up to nine fractional digits, terminated by 's'. Example "60.5s".
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/monitoring_alert_policy#period MonitoringAlertPolicy#period}
+	Period *string `field:"optional" json:"period" yaml:"period"`
+}
+

@@ -1,0 +1,37 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+//go:build no_runtime_type_checking
+
+package vertexaiendpoint
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (v *jsiiProxy_VertexAiEndpointDeployedModelsList) validateAllWithMapKeyParameters(mapKeyAttributeName *string) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiEndpointDeployedModelsList) validateGetParameters(index *float64) error {
+	return nil
+}
+
+func (v *jsiiProxy_VertexAiEndpointDeployedModelsList) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiEndpointDeployedModelsList) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiEndpointDeployedModelsList) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_VertexAiEndpointDeployedModelsList) validateSetWrapsSetParameters(val *bool) error {
+	return nil
+}
+
+func validateNewVertexAiEndpointDeployedModelsListParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) error {
+	return nil
+}
+

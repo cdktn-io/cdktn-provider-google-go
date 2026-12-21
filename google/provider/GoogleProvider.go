@@ -5,11 +5,11 @@ package provider
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-google-go/google/v22/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-google-go/google/v23/jsii"
 
 	"github.com/aws/constructs-go/constructs/v10"
-	"github.com/cdktn-io/cdktn-provider-google-go/google/v22/provider/internal"
-	"github.com/cdktn-io/cdktn-provider-google-go/google/v22/providerfunctions"
+	"github.com/cdktn-io/cdktn-provider-google-go/google/v23/provider/internal"
+	"github.com/cdktn-io/cdktn-provider-google-go/google/v23/providerfunctions"
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 

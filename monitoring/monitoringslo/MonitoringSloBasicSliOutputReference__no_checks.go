@@ -1,0 +1,97 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+//go:build no_runtime_type_checking
+
+package monitoringslo
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetNumberAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetStringAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validatePutAvailabilityParameters(value *MonitoringSloBasicSliAvailability) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validatePutLatencyParameters(value *MonitoringSloBasicSliLatency) error {
+	return nil
+}
+
+func (m *jsiiProxy_MonitoringSloBasicSliOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetInternalValueParameters(val *MonitoringSloBasicSli) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetLocationParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetMethodParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func (j *jsiiProxy_MonitoringSloBasicSliOutputReference) validateSetVersionParameters(val *[]*string) error {
+	return nil
+}
+
+func validateNewMonitoringSloBasicSliOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
+	return nil
+}
+

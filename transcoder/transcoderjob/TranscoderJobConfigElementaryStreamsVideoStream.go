@@ -1,0 +1,13 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package transcoderjob
+
+
+type TranscoderJobConfigElementaryStreamsVideoStream struct {
+	// h264 block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/transcoder_job#h264 TranscoderJob#h264}
+	H264 *TranscoderJobConfigElementaryStreamsVideoStreamH264 `field:"optional" json:"h264" yaml:"h264"`
+}
+

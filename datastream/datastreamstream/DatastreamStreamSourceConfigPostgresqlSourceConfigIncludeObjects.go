@@ -1,0 +1,13 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package datastreamstream
+
+
+type DatastreamStreamSourceConfigPostgresqlSourceConfigIncludeObjects struct {
+	// postgresql_schemas block.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/datastream_stream#postgresql_schemas DatastreamStream#postgresql_schemas}
+	PostgresqlSchemas interface{} `field:"required" json:"postgresqlSchemas" yaml:"postgresqlSchemas"`
+}
+

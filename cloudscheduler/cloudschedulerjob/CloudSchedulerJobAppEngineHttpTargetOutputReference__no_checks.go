@@ -1,0 +1,97 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+//go:build no_runtime_type_checking
+
+package cloudschedulerjob
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetNumberAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetStringAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validatePutAppEngineRoutingParameters(value *CloudSchedulerJobAppEngineHttpTargetAppEngineRouting) error {
+	return nil
+}
+
+func (c *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetBodyParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetHeadersParameters(val *map[string]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetHttpMethodParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetInternalValueParameters(val *CloudSchedulerJobAppEngineHttpTarget) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetRelativeUriParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_CloudSchedulerJobAppEngineHttpTargetOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func validateNewCloudSchedulerJobAppEngineHttpTargetOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
+	return nil
+}
+

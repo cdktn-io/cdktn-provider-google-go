@@ -1,0 +1,13 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package gkehubfeature
+
+
+type GkeHubFeatureSpecClusterupgradePostConditions struct {
+	// Amount of time to "soak" after a rollout has been finished before marking it COMPLETE. Cannot exceed 30 days.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/gke_hub_feature#soaking GkeHubFeature#soaking}
+	Soaking *string `field:"required" json:"soaking" yaml:"soaking"`
+}
+

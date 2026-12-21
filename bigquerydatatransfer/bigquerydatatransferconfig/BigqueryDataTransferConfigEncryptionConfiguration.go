@@ -1,0 +1,13 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package bigquerydatatransferconfig
+
+
+type BigqueryDataTransferConfigEncryptionConfiguration struct {
+	// The name of the KMS key used for encrypting BigQuery data.
+	//
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google/8.12.0/docs/resources/bigquery_data_transfer_config#kms_key_name BigqueryDataTransferConfig#kms_key_name}
+	KmsKeyName *string `field:"required" json:"kmsKeyName" yaml:"kmsKeyName"`
+}
+
